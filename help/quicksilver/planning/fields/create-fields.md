@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 46%
 ---
 <!--
@@ -246,6 +246,13 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
 1. Haga clic en el espacio de trabajo para cuyos registros desee crear campos.
 
    Se abre el espacio de trabajo y se muestran los tipos de registro.
+
+   >[!TIP]
+   >
+   >No puede crear campos para tipos de registro global en sus espacios de trabajo secundarios <!--in the Production environment-->.
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. Haga clic en la tarjeta de un tipo de registro.
 

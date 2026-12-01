@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
 source-wordcount: '781'
 ht-degree: 6%
@@ -186,6 +186,17 @@ Ocurren lo siguiente:
   >
   >No puede editar el aspecto, la configuración adicional ni los campos originales del nuevo tipo de registro. Sólo se puede editar el tipo de registro y todos sus campos y configuraciones originales desde el espacio de trabajo original.
   >
+
+  <!--
+      At release, change the note above with this:
+      >[!NOTE]
+      >
+      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
+      >
+      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
+      >
+      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+      -->
 
 1. (Opcional) Pase el ratón sobre el icono de tipo de registro global ![Icono de registro global en el espacio de trabajo secundario](assets/global-icon-secondary-workspace.png) para ver el nombre del espacio de trabajo original desde el que se agregó el tipo de registro.
 1. (Opcional) Haga clic en y, a continuación, arrastre y suelte el tipo de registro recién añadido en cualquier sección del espacio de trabajo.
