@@ -3,9 +3,9 @@ user-guide-title: Guía de Workfront
 user-guide-description: Utilice los siguientes documentos, tutoriales y recursos adicionales para aprender a implementar y utilizar Adobe Workfront de forma eficaz en su organización.
 role: User
 feature-set: Workfront
-source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14779'
 ht-degree: 90%
 ---
 # Guía de Workfront {#using}
@@ -1028,6 +1028,7 @@ ht-degree: 90%
     * [Notificaciones: información sobre el trabajo que se me ha asignado](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [Notificaciones: información diversa](workfront-basics/using-notifications/notifications-misc-information.md)
     * [Notificaciones: solicitudes que he realizado](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [Notificaciones: Aprobaciones unificadas](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * Conceder y solicitar permisos a objetos {#grant-request-object-permissions}
     * [Conceder y solicitar permisos a objetos: índice de artículos](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [Información general sobre los permisos de uso compartido en objetos](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)
@@ -2691,7 +2692,7 @@ ht-degree: 90%
     * [Configure y utilice las aplicaciones OAuth 2 personalizadas de la organización mediante el flujo JWT](wf-api/api/oauth-app-jwt-flow.md)
     * [Configure y utilice las aplicaciones OAuth 2 personalizadas de su organización mediante el flujo PKCE](wf-api/api/oauth-app-pkce-flow.md)
     * [Obsolescencia de la API interna](wf-api/api/deprecation-api-internal.md)
-    * [Novedades de la versión 22 de la API](/help/quicksilver/wf-api/api/new-api-version-22.md)
+    * [Novedades de la versión 22](/help/quicksilver/wf-api/api/new-api-version-22.md) de la API
     * [Novedades de la versión 21 de la API](/help/quicksilver/wf-api/api/new-api-version-21.md)
     * [Novedades de la versión 20 de la API](/help/quicksilver/wf-api/api/new-api-version-20.md)
     * [Novedades de la versión 19 de la API](wf-api/api/new-api-version-19.md)
