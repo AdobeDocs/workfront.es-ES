@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 80%
@@ -68,7 +68,7 @@ Para obtener información acerca de cómo asociar aprobaciones con trabajo en Wo
   <tr> 
    <td role="rowheader">Licencia de Adobe Workfront</td> 
    <td>
-   <p></p>Contribuir o superior</p>
+   <p></p>Ligero o superior</p>
    <p>Revisión o superior</p>
    </td> 
   </tr> 
