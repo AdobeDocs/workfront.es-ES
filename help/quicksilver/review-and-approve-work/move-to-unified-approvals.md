@@ -6,10 +6,10 @@ description: Comprenda qué sucede con los flujos de trabajo de aprobación de d
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
-ht-degree: 3%
+ht-degree: 4%
 ---
 # Paso de aprobaciones de documentos heredados a aprobaciones unificadas
 
@@ -41,7 +41,7 @@ Las aprobaciones en vuelo creadas en aprobaciones de documentos heredadas siguen
 ## Prepárese para el traslado
 
 * Comparta el artículo [Introducción a la revisión y aprobación unificadas](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md) con los usuarios finales.
-* Revise los escenarios de Workfront Fusion existentes. Si utiliza aprobaciones de documentos heredados con la revisión, consulte [Actualizar escenarios de Workfront Fusion para una revisión y aprobación unificadas](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md) antes de llevar a los equipos al almacenamiento en la nube de Adobe.
+* Revise los escenarios de Workfront Fusion existentes. Si utiliza aprobaciones de documentos heredados con la revisión, consulte [Actualizar escenarios de Workfront Fusion para una revisión y aprobación unificadas](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md) antes de llevar a los equipos al almacenamiento en la nube de Adobe.
 * Configure un tablero de revisión y aprobación en Paneles de lienzo para reemplazar cualquier informe de aprobación heredado. Consulte [Crear un panel de revisión y aprobación](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md) para obtener más información.
 
 
