@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 46%
@@ -362,7 +362,7 @@ Puede añadir hasta 500 campos (o columnas) en una vista de tabla.
      * Última modificación realizada por
      * ID de registro
    * Los campos de fórmula y los campos de búsqueda tienen los acumuladores que corresponden a su formato de campo.
-   * Los agregadores muestran los resultados al calcular todos los registros cargados en la pantalla y no todos los registros disponibles.
+   * Los agregadores <!--column-level <span class="preview">or group-level</span>--> muestran los resultados al calcular todos los registros cargados en la pantalla y no todos los registros disponibles.
 
 
 
