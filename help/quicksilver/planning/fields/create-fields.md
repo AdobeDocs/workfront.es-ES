@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 46%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=es ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -246,6 +246,13 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
 1. Haga clic en el espacio de trabajo para cuyos registros desee crear campos.
 
    Se abre el espacio de trabajo y se muestran los tipos de registro.
+
+   >[!TIP]
+   >
+   >No puede crear campos para tipos de registro global en sus espacios de trabajo secundarios <!--in the Production environment-->.
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. Haga clic en la tarjeta de un tipo de registro.
 
@@ -656,7 +663,7 @@ Para obtener más información, consulte [Información general sobre campos de f
    >
    >* Puede hacer referencia a un campo que esté hasta 4 campos (y objetos) fuera del tipo de registro actual. Por ejemplo, si está creando un campo de fórmula para un tipo de registro Actividad (1) y la actividad está conectada al tipo de registro Campaña (2) que está conectado a un proyecto Workfront (3), puede hacer referencia al campo Presupuesto del proyecto (4) en la fórmula que está creando para el tipo de registro Actividad.
    >
-   >![Se quitaron cuatro campos del presupuesto del proyecto de ejemplo de fórmula &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Se quitaron cuatro campos del presupuesto del proyecto de ejemplo de fórmula ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Haga clic en **Maximizar** para abrir el cuadro Fórmula en un área más grande.

@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
-ht-degree: 2%
+source-wordcount: '1974'
+ht-degree: 3%
 ---
 # Información general sobre el tipo de registro entre espacios de trabajo
-
-
 
 <span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
 
@@ -128,6 +126,7 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
   * Posibilidad de conexión desde otros espacios de trabajo
   * Creación y administración de formularios de solicitud
   * Creación y administración de automatizaciones
+  * Crear y administrar reglas empresariales
 
 * Los siguientes registros se muestran en el espacio de trabajo principal de un tipo de registro global:
 
@@ -135,7 +134,7 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
   * Registros agregados a partir de tipos de registros globales en los espacios de trabajo secundarios donde se agregaron
 
     Los registros que agregue desde un espacio de trabajo secundario se acumulan y se muestran en el espacio de trabajo principal. Todos los miembros del espacio de trabajo principal original obtienen permisos de Vista para ellos y los registros sólo son visibles para ellos desde el espacio de trabajo principal, incluso cuando no tienen permisos para el espacio de trabajo secundario.
-* Existen los siguientes escenarios para qué tipo de permisos tiene en los registros mostrados en el espacio de trabajo principal, según desde dónde se agregaron:
+* Existen los siguientes escenarios para el tipo de permisos que tiene para los registros mostrados en el espacio de trabajo principal, según desde dónde se agregaron:
 
   * Tiene los mismos permisos para los registros creados en el espacio de trabajo principal que para el espacio de trabajo y para el tipo de registro global original.
   * Tiene los mismos permisos para los registros creados en un espacio de trabajo secundario que para el espacio de trabajo secundario y para el tipo de registro global de ese espacio.
@@ -160,6 +159,8 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
 
   Los administradores del espacio de trabajo secundario no pueden modificar la configuración de campos de los campos configurados en el espacio de trabajo original. Sólo los administradores del espacio de trabajo original pueden modificar la configuración de campos del espacio de trabajo original.
 
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+
 ### Consideraciones sobre los tipos de registros globales en un espacio de trabajo secundario
 
 * Los colaboradores secundarios del espacio de trabajo obtienen permiso de contribución para el tipo de registro global en el espacio de trabajo de su equipo. Pueden agregar y administrar registros desde el espacio de trabajo secundario.
@@ -170,7 +171,7 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
 
   * Elimínelo.
 
-    Al eliminar el tipo de registro de un espacio de trabajo secundario, solo se elimina de este. Los registros y campos que se le han agregado desde el espacio de trabajo secundario también se eliminan del espacio secundario. Los registros añadidos en el espacio secundario permanecen en el espacio de trabajo principal. Esto no elimina el tipo de registro de su espacio de trabajo original ni de ningún otro espacio de trabajo secundario donde se haya agregado.
+    Al eliminar el tipo de registro de un espacio de trabajo secundario, solo se elimina de este. Los registros que se le agregan desde el espacio de trabajo secundario también se eliminan del espacio secundario. Los registros añadidos en el espacio secundario permanecen en el espacio de trabajo principal. Esto no elimina el tipo de registro de su espacio de trabajo original ni de ningún otro espacio de trabajo secundario donde se haya agregado.
 
     Para obtener más información, vea [Eliminar tipos de registros](/help/quicksilver/planning/architecture/delete-record-types.md).
 
@@ -186,16 +187,30 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
 
     Para obtener más información, consulte [Compartir vistas](/help/quicksilver/planning/access/share-views.md).
 
+  <div class="preview">
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
+  * Crear y administrar reglas empresariales
+
+    Las reglas de negocio agregadas a un tipo de registro en el espacio de trabajo secundario sólo se aplican a los registros de este espacio de trabajo.
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
+
+
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
