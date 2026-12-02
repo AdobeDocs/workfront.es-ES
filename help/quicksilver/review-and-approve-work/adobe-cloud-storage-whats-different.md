@@ -6,9 +6,9 @@ description: Comprenda las principales diferencias en los objetos de almacenamie
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Diferencias en el almacenamiento en la nube de Adobe
@@ -39,7 +39,7 @@ El mayor cambio diario con el almacenamiento en la nube de Adobe es el nuevo ár
 | [Permisos de documentos](#document-permissions) | Los documentos heredan los permisos del proyecto, la tarea o el problema al que están vinculados. | No puede compartir ni establecer permisos en documentos individuales. Puede administrar todo el acceso a través del modal de uso compartido de objetos en Workfront, que se coloca en cascada en las carpetas de documentos generadas por el sistema. |
 | [Asignación de permisos de objeto](#object-permissions-mapping) | Los permisos de Administrar y Contribuir se asignan a Editar y compartir en Frame.io. Ver asignaciones de Solo comentario. | Los permisos se administran en Workfront. Tanto los usuarios de Administrar como los de Contribute obtienen la capacidad de compartir contenido externo en Frame.io. |
 | [Visor de revisión y aprobación](#review-and-approval-viewer) | El visor Frame.io reemplaza al visor de revisión de Workfront. | Se incluye para todos los usuarios de Workfront, incluidos los usuarios externos asignados a una revisión o aprobación. Admite marcado, comentarios con marca de tiempo, historial de versiones, móvil, más de 40 formatos y archivos de hasta 500 GB. |
-| [Reglas de nomenclatura de objetos](#object-naming-rules) | Se aplican reglas de nomenclatura estrictas: nombres únicos dentro de un portafolio o proyecto, sin caracteres especiales, sin punto final ni espacio y un límite de 255 caracteres. | Workfront cambia automáticamente el nombre de los objetos cuando surgen conflictos. Audite las plantillas que generan nuevos nombres y estructura de proyecto. |
+| [Reglas de nomenclatura de objetos](#object-naming-rules) | Se aplican reglas de nomenclatura estrictas: nombres únicos dentro de un portafolio o proyecto, sin caracteres especiales, sin punto final ni espacio y un límite de 255 caracteres. | Workfront cambia automáticamente el nombre de los caracteres no válidos de los nombres de portafolio y proyecto. Muestra un error para programas, tareas, problemas y solicitudes. Audite las plantillas que generan nuevos nombres y estructura de proyecto. |
 | [Portabilidad del objeto](#object-portability) | En la mayoría de los casos, solo se pueden mover, copiar y convertir objetos entre modelos de almacenamiento similares. | Puede convertir un objeto heredado al almacenamiento en la nube de Adobe en tres casos específicos. Los documentos y las carpetas de documentos no se mueven del almacenamiento heredado durante la conversión. |
 | [Funciones no disponibles](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, el visualizador de documentos de Workfront, los documentos favoritos y los documentos de solicitud no forman parte de la experiencia. | Los objetos heredados conservan estas funciones. Workfront Proof no recibirá nuevas inversiones y se retirará en una versión futura. |
 | [Cuota de almacenamiento](#storage-quota) | El almacenamiento se agrupa para proyectos de Workfront heredados y proyectos de almacenamiento en la nube de Adobe a 60 GB por usuario con licencia sin tapa dura. | Los administradores del sistema pueden ver el uso del almacenamiento en la página Información del cliente en Configuración. |
@@ -111,7 +111,7 @@ Las siguientes reglas se aplican a los proyectos de Adobe Cloud Storage:
 | Caracteres finales | Los programas, portafolios, proyectos, plantillas, tareas, problemas y carpetas de documentos no pueden tener nombres que terminen con un punto o un espacio. |
 | Límite de longitud de nombre | Los nombres de objeto están limitados a 255 caracteres. |
 
-Si un nombre entra en conflicto con estas reglas, Workfront cambia automáticamente el nombre del objeto para resolver el conflicto.
+Si introduce caracteres no válidos en el nombre de un portafolio o proyecto, Workfront cambiará automáticamente el nombre. Si introduce caracteres no válidos en un nombre de programa, tarea, problema o solicitud, Workfront muestra un error.
 
 >[!TIP]
 >
