@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1396'
-ht-degree: 6%
+source-wordcount: '1479'
+ht-degree: 7%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
 
@@ -34,11 +34,11 @@ ht-degree: 6%
 
 # Información general sobre los permisos de uso compartido en Planificación de Workfront de Adobe
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -305,6 +305,12 @@ Puede conceder los siguientes permisos a los valores de campo compartiendo un ca
 | Ver | ✓ | ✓ |
 
 Los usuarios deben tener al menos permisos de visualización en el tipo de registro para acceder a los campos.
+
+<div class="preview">
+
+Es posible que se requiera un acceso adicional a los datos financieros en el nivel de acceso de un usuario para acceder a los campos de tipo de moneda. Para obtener más información, consulte [Crear campos](/help/quicksilver/planning/fields/create-fields.md).
+
+</div>
 
 ### Permisos para vistas
 

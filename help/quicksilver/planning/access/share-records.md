@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
-ht-degree: 7%
+source-wordcount: '2139'
+ht-degree: 6%
 ---
 <!--update metadata with real information at release-->
 
 # Compartir registros
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>\
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -151,18 +151,17 @@ Cuando los usuarios tienen permisos de contribución para un espacio de trabajo 
 * No se puede compartir un registro con un usuario que no tenga permisos para el área de trabajo o el tipo de registro.
 
   Si comparte un registro con alguien que no está en el área de trabajo, se agregará automáticamente al área de trabajo.
+* Cuando alguien comparte el vínculo a un registro con un usuario y este no concede permisos para ver el registro, puede solicitar permisos para verlo. Si el usuario es miembro del área de trabajo en la que se encuentra el registro, la solicitud se dirigirá al propietario del registro. Si el usuario no es miembro del área de trabajo donde se encuentra el registro, su solicitud de permiso se dirigirá al administrador del área de trabajo.
+* Los usuarios reciben notificaciones por correo electrónico y en la aplicación cuando se cambia su permiso para un registro, no solo cuando se comparte un registro por primera vez con ellos.
 * El acceso de un usuario al registro se determina mediante la combinación de las tres opciones siguientes:
 
   * Sus permisos se heredan del tipo de registro y del espacio de trabajo
   * Permisos agregados individualmente en el cuadro para compartir registros
-  * **Todos los usuarios del área de trabajo pueden ver**.
+  * La opción **Todos los usuarios del área de trabajo pueden ver** (que está seleccionada de forma predeterminada), lo que hace que todos los usuarios del área de trabajo puedan ver el registro
 
-    Esto hace que todos los usuarios del espacio de trabajo puedan ver el registro
+    O
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">Solo las personas invitadas pueden tener acceso **, lo que permite restringir el acceso al registro a personas específicas.** Los usuarios deben estar en el espacio de trabajo para que se les invite a compartir registros.  </span>
 
 * Al compartir un registro con un usuario, se agregan con el mismo permiso que tienen en el tipo de registro de forma predeterminada.
 
@@ -180,6 +179,14 @@ Cuando los usuarios tienen permisos de contribución para un espacio de trabajo 
   Por ejemplo, si un registro se comparte con un usuario con permisos de visualización y su grupo con acceso de administración, recibirá permisos de administración en el registro.
 
 * Si un campo de fórmula o un campo de búsqueda de un registro conectado se basa en un campo de un registro en el que no tiene permisos, verá el cálculo correcto de los factores del registro a los que no puede tener acceso de otro modo.
+
+* Cuando los usuarios no tienen permisos para un registro, también se producen las siguientes situaciones:
+
+  * <span class="preview">Si la herencia de permisos está desactivada y la opción **Solo las personas invitadas pueden tener acceso** está seleccionada y el usuario no se agrega individualmente, no tendrá acceso.</span>
+  * En los campos de conexión, los registros restringidos no aparecen en el selector y solo se muestran los registros que el usuario puede ver.
+  * Si otra persona ya ha conectado un registro restringido, el usuario no lo verá. Al hacer clic en el campo, se muestra un icono con un mensaje que indica que los elementos restringidos están conectados.
+  * Un filtro que utiliza un registro restringido muestra &quot;Registro restringido&quot; en lugar de su nombre.
+  * El campo Agrupación por una conexión muestra &quot;Registro restringido&quot; en el encabezado del grupo.
 
   <!--
    Not possible: 
@@ -234,15 +241,10 @@ Como administrador del espacio de trabajo, puede ajustar permisos a registros in
    >
    >No puede compartir permisos a registros que se agregan en diferentes espacios de trabajo. Cuando comparte registros de forma masiva, todos los registros deben crearse en el mismo espacio de trabajo.
 
-1. (Opcional) La opción **Todos los usuarios del área de trabajo pueden ver** está seleccionada de forma predeterminada.  Todos los usuarios que tienen **View** o permisos superiores en el área de trabajo y el tipo de registro tienen los mismos permisos para el registro. No puede restringir permisos para todos los usuarios con acceso al espacio de trabajo.
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. (Opcional y condicional) En el entorno de producción, la opción **Todos los usuarios del espacio de trabajo pueden ver** está seleccionada de forma predeterminada.  Todos los usuarios que tienen **View** o permisos superiores en el área de trabajo y el tipo de registro tienen los mismos permisos para el registro. No puede restringir permisos para todos los usuarios con acceso al espacio de trabajo.
+1. <span class="preview"> (opcional y condicional) En el entorno de vista previa, expanda el menú desplegable **Todos en el área de trabajo pueden ver** (que está seleccionado de forma predeterminada) y seleccione **Solo las personas invitadas pueden acceder a**. A continuación, agregue los nombres de las personas, los equipos, los roles, los grupos o las empresas en el cuadro **Conceder acceso a este registro** y especifique el nivel de acceso. </span>
+   <span class="preview">Nadie en el área de trabajo tendrá acceso al registro de manera predeterminada y sólo las personas que especifique aquí tendrán acceso al registro. </span>
+   <span class="preview">Los usuarios con los que comparte un registro deben tener permisos de acceso al área de trabajo y al tipo de registro. </span>
 
 1. (Opcional) Haga clic en los avatares de los usuarios en la opción **Permisos heredados de** para ver los usuarios, equipos, grupos, empresas o roles de trabajo que heredan los permisos del área de trabajo. <!--logged bug to move "Permissions" to lowercase-->
 

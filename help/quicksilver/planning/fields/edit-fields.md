@@ -32,10 +32,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
-ht-degree: 43%
+source-wordcount: '1083'
+ht-degree: 42%
 ---
 # Editar configuración de campo
 
@@ -51,7 +51,11 @@ ht-degree: 43%
 
 Puede editar la configuración de los campos existentes en Adobe Workfront Planning.
 
-Para obtener información sobre la creación de campos de Planificación de Workfront de Adobe, consulte [Creación de campos](/help/quicksilver/planning/fields/create-fields.md).
+Editar campos es similar a crearlos. Para obtener información sobre la creación de campos de Planificación de Workfront de Adobe, consulte [Creación de campos](/help/quicksilver/planning/fields/create-fields.md).
+
+>[!NOTE]
+>
+>Parte de la información sobre los campos no se puede editar después de crear y guardar el campo.
 
 En este artículo se describe cómo editar la configuración de los campos de Planificación de Workfront. Para obtener información sobre cómo editar los valores de campo de los registros, consulte [Edición de registros](/help/quicksilver/planning/records/edit-records.md).
 

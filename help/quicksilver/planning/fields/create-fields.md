@@ -32,10 +32,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '5688'
-ht-degree: 46%
+source-wordcount: '6309'
+ht-degree: 41%
 ---
 <!--
 Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=es ??
@@ -249,9 +249,9 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
 
    >[!TIP]
    >
-   >No puede crear campos para tipos de registro global en sus espacios de trabajo secundarios <!--in the Production environment-->.
+   >No se pueden crear campos para tipos de registros globales en sus espacios de trabajo secundarios en el entorno Producción.
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">Puede crear campos para un tipo de registro global en el espacio de trabajo secundario en el entorno de vista previa. Los campos que son locales de un espacio de trabajo secundario solo son visibles desde ese espacio de trabajo. </span>
 
 
 1. Haga clic en la tarjeta de un tipo de registro.
@@ -309,12 +309,9 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
 
    >[!IMPORTANT]
    >
-   >No se puede cambiar el tipo de campo después de guardarlo.
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* No se puede cambiar el tipo de campo después de guardarlo.
+   >
+   >* Puede utilizar cualquier palabra clave que pueda estar relacionada con cualquiera de los nombres de tipo de campo. Por ejemplo, si se busca &quot;Presupuesto&quot;, se mostrará el tipo de campo Número o Moneda.
 
 1. Siga añadiendo cada campo, tal como se describe en las secciones siguientes.
 1. (Opcional y condicional) Después de agregar un campo, pase el ratón sobre el nombre del campo en el encabezado de columna de la vista de tabla y haga clic en el menú desplegable **Más**; a continuación, seleccione **Editar campo** para editar el campo.
@@ -340,9 +337,9 @@ Los campos de texto de una sola línea capturan información alfanumérica limit
    * **Nombre**: El nombre del campo, tal como aparecerá en una tabla o en la página Detalles del registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descripción**: información adicional sobre el campo. La descripción de un campo se muestra cuando pasa el ratón sobre el encabezado de columna del campo en una tabla o cuando hace clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**Hacer que los valores de este campo sean únicos para todos los registros**: Active esta configuración si desea que los valores de campo de todos los registros de este tipo sean únicos. Por ejemplo, si este campo almacena un identificador de texto único como código de serie, el código debe ser único para cada registro. Si el campo se importa en un espacio de registro secundario de un tipo de registro global, la restricción de campo también se aplica en el espacio de trabajo secundario. Sin embargo, los valores sólo están restringidos para registros que pertenecen al mismo espacio de trabajo. A medida que crea o edita registros, los valores duplicados se resaltan con una advertencia. La advertencia se aplica a todos los registros, independientemente de cómo los cree o edite (manualmente, importándolos, utilizando el formulario de solicitud o el servidor MCP de Workfront). </span>
+
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 1. Haga clic en **Crear**.
 
    El nuevo campo de una sola línea se añade como una columna al tipo de registro y sus valores se pueden asociar con registros.
@@ -369,6 +366,7 @@ Los campos de párrafo capturan información alfanumérica adicional sobre un re
 1. Añada la siguiente información en la pestaña **Nuevo campo**:
    * **Nombre**: El nombre del campo, tal como aparecerá en una tabla o en la página Detalles del registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descripción**: información adicional sobre el campo. La descripción de un campo se muestra al pasar el ratón por encima de la columna del campo en una tabla o al hacer clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 1. Haga clic en **Crear**.
 
    El nuevo campo de párrafo se añade como una columna al tipo de registro y sus valores se pueden asociar con registros.
@@ -425,6 +423,7 @@ Puede utilizar un campo de selección múltiple para capturar información adici
    > ![Mostrar alternancia de valor](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Opcional) Utilice los valores de opción en sus llamadas de API y otras integraciones.
+1. Actualice el campo **Acceso al campo** para indicar los permisos que desea que tengan otros usuarios en este campo.
 
 ### Selección única {#single-select}
 
@@ -475,6 +474,7 @@ Los campos de selección única capturan información adicional en cualquier for
    > ![Mostrar alternancia de valor](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Opcional) Utilice los valores de opción en sus llamadas de API y otras integraciones.
+1. Actualice el **acceso al campo** para indicar los permisos que desea que tengan otros usuarios en este campo.
 
 ### Fecha {#date}
 
@@ -494,13 +494,14 @@ Puede utilizar un campo de fecha para capturar información adicional en formato
      * **Corto**: 9/6/26
      * **Medium**: 9 de junio de 2026
      * **Long** 9 de junio de 2026
-     * **Incluir hora**: seleccione esta opción si desea incluir una marca de tiempo. De forma predeterminada, esta opción no está seleccionada. No se puede incluir un tiempo después de guardar el campo.
+     * **Incluir hora**: Select utiliza esta opción si deseas incluir una marca de tiempo. De forma predeterminada, esta opción no está seleccionada. No se puede incluir un tiempo después de guardar el campo.
 
    * Seleccione entre las siguientes opciones:
 
      * **24hr**: Por ejemplo: 18:00
      * **12hr**: Por ejemplo: 6:00 PM
-     * **Mostrar la misma zona horaria a todos los usuarios** y, a continuación, seleccionar **Zona horaria**: seleccione esta opción si desea mostrar la misma marca de tiempo para todas las personas que vean el campo, independientemente de la zona horaria del usuario. La zona horaria seleccionada se añade al encabezado de columna de este campo.
+     * **Mostrar la misma zona horaria a todos los usuarios** y, a continuación, seleccionar **Zona horaria**: utilice Select si desea mostrar la misma marca de tiempo para todas las personas que vean el campo, independientemente de la zona horaria del usuario. La zona horaria seleccionada se añade al encabezado de columna de este campo.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 
 1. Haga clic en **Crear**.
 
@@ -525,11 +526,12 @@ Los tipos de campo numéricos capturan información en formato numérico.
 
    * **Nombre**: Nombre del campo tal como aparecerá en una tabla o en la página de registro.
    * **Descripción**: información adicional sobre el campo. La descripción de un campo se muestra al pasar el ratón por encima de la columna del campo en una tabla o al hacer clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**Hacer que los valores de este campo sean únicos para todos los registros**: Active esta configuración si desea que los valores de campo de todos los registros de este tipo sean únicos. Por ejemplo, si este campo almacena un identificador de número único como un número de serie, el número debe ser único para cada registro. Si el campo se importa en un espacio de registro secundario de un tipo de registro global, la restricción de campo también se aplica en el espacio de trabajo secundario. Sin embargo, los valores sólo están restringidos para registros que pertenecen al mismo espacio de trabajo. A medida que crea o edita registros, los valores duplicados se resaltan con una advertencia. La advertencia se aplica a todos los registros, independientemente de cómo los cree o edite (manualmente, importándolos, utilizando el formulario de solicitud o el servidor MCP de Workfront). </span>
+
    * **Precisión**: el número de decimales que desee registrar para el campo. Se pueden mostrar hasta 6 decimales.
    * **Permitir números negativos**: seleccione esta opción si desea permitir números negativos en este campo. Esta opción está desactivada de forma predeterminada.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 
    >[!NOTE]
    >
@@ -569,6 +571,7 @@ Los tipos de campo de porcentaje capturan información en un formato numérico s
      * **Número**: el valor porcentual se muestra como un número seguido del signo de porcentaje.
      * **Barra**: El valor porcentual se muestra como una barra junto al número de porcentaje. El color de relleno de la barra indica el valor porcentual. Esta es la selección predeterminada.
      * **Círculo**: el valor porcentual se muestra como el contorno de un círculo junto al número porcentual. El color de relleno del contorno del círculo indica el valor porcentual.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 
    >[!NOTE]
    >
@@ -597,9 +600,27 @@ Los tipos de campo Divisa capturan información en un formato de número precedi
 1. Añada la siguiente información en la pestaña **Nuevo campo**:
    * **Nombre**: Nombre del campo tal como aparecerá en una tabla o en la página de registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descripción**: información adicional sobre el campo. La descripción de un campo se muestra al pasar el ratón por encima de la columna del campo en una tabla o al hacer clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
-   * **Divisa**: el tipo de divisa que desea mostrar en este campo. Esta es una lista de divisas según la Organización Internacional de Normalización (ISO).
+   * **Divisa**: el tipo de divisa que desea mostrar en este campo. Esta es una lista de monedas según la Organización Internacional de Normalización (ISO).
    * **Precisión**: el número de decimales que desea registrar para el campo. Se pueden mostrar hasta seis decimales.
+
+   <div class="preview">
+
+   * **Tipo de acceso a datos financieros**: Select proporciona la opción para el tipo de acceso a datos financieros que los usuarios deben tener en su nivel de acceso para poder ver o editar este campo. Select desde las siguientes opciones;
+
+     * **No se requieren permisos**: no necesitarán acceso a datos financieros para acceder a este campo.
+     * **General**: si tienen **Ver finanzas generales**, pueden ver el campo; si tienen **Editar finanzas generales**, pueden editar los valores de campo.
+     * **Facturación**: si tienen **Ver tarifas de facturación**, pueden ver el campo; si tienen **Editar tarifas de facturación**, pueden editar los valores de campo.
+     * **Costo**: si tienen **Ver tarifas de costo**, pueden ver el campo; si tienen **Editar tarifas de costo**, pueden editar los valores de campo.
+
+     >[!NOTE]
+     >
+     >Solo los campos de tipo Moneda requieren permisos para datos financieros. Para obtener más información, consulte [Conceder acceso a datos financieros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+   </div>
+
    * **Permitir números negativos**: seleccione esta opción si desea permitir valores de divisa negativos en este campo. Esta opción está desactivada de forma predeterminada.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 
    >[!NOTE]
    >
@@ -620,6 +641,7 @@ Puede utilizar el tipo de campo Casilla de verificación para añadir una sola o
 1. Añada la siguiente información en la pestaña **Nuevo campo**:
    * **Nombre**: Nombre del campo tal como aparecerá en una tabla o en la página de registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descripción**: información adicional sobre el campo. La descripción de un campo se muestra al pasar el ratón por encima de la columna del campo en una tabla o al hacer clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 1. Haga clic en **Crear**.
 
    El nuevo campo de casilla de verificación se añade como una columna al tipo de registro y sus valores se pueden asociar con registros.
@@ -639,6 +661,7 @@ Para obtener más información, consulte [Información general sobre campos de f
    * **Nombre**: escriba un nombre para el nuevo campo.
    * **Descripción**: agregue información sobre el nuevo campo. La descripción de un campo se muestra al pasar el ratón por encima de la columna del campo en una tabla o al hacer clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
    * **Fórmula**: empiece a escribir al menos un carácter para tener acceso a una expresión y selecciónela cuando se muestre en la lista.
+   * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 
 1. Haga clic en la expresión seleccionada para mostrar la definición y ver su formato.
 
@@ -734,6 +757,8 @@ Puede utilizar el tipo de campo Personas para agregar un usuario a un registro. 
    >
    >Al desactivar usuarios seleccionados como predeterminados en esta configuración, se conservan los nombres de los usuarios como predeterminados. No quita el usuario desactivado del valor del campo y no hay indicación para otros de que el usuario haya sido desactivado.
 
+1. Actualice el campo **Acceso al campo** para indicar los permisos que desea que tengan otros usuarios en este campo.
+
 1. Haga clic en **Crear**.
 
    El nuevo campo de tipo Personas se añade como una columna al tipo de registro y sus valores se pueden asociar con registros.
@@ -777,7 +802,7 @@ Puede utilizar el tipo de campo Fecha de creación para añadir la fecha en la q
      * **Largo**: 16 de mayo de 2023
      * **Europeo**: 16/5/2023
      * **ISO**: 16-5-2023
-   * **Incluir hora**: seleccione esta opción si desea incluir una marca de tiempo. De forma predeterminada, esta opción no está seleccionada. No se puede incluir un tiempo después de guardar el campo.
+   * **Incluir hora**: Select utiliza esta opción si deseas incluir una marca de tiempo. De forma predeterminada, esta opción no está seleccionada. No se puede incluir un tiempo después de guardar el campo.
 
      Seleccione entre las siguientes opciones:
 
@@ -826,7 +851,7 @@ Puede utilizar el tipo de campo Fecha de la última modificación para añadir l
      * **Largo**: 16 de mayo de 2023
      * **Europeo**: 16/5/2023
      * **ISO**: 16-5-2023
-   * **Incluir hora**: seleccione esta opción si desea incluir una marca de tiempo. De forma predeterminada, esta opción no está seleccionada. No se puede incluir un tiempo después de guardar el campo.
+   * **Incluir hora**: Select utiliza esta opción si deseas incluir una marca de tiempo. De forma predeterminada, esta opción no está seleccionada. No se puede incluir un tiempo después de guardar el campo.
 
      Seleccione entre las siguientes opciones:
 

@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 6%
+source-wordcount: '973'
+ht-degree: 5%
 ---
 
 # Establecer permisos predeterminados para los registros
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>\
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 {{planning-important-intro}}
 
@@ -104,6 +102,11 @@ Tenga en cuenta lo siguiente al configurar los permisos de registro predetermina
 
 ## Configuración de permisos de registro predeterminados para un espacio de trabajo
 
+>[!IMPORTANT]
+>
+><span class="preview">Ya no es posible configurar los permisos de registro predeterminados para un área de trabajo en el entorno de vista previa.</span>
+
+
 1. Vaya a un área de trabajo > **Más** menú ![Más menú](assets/more-menu.png) > **Configuración** > **Tipos de registro**.
 
    ![Área de configuración de tipos de registros de Workspace](assets/workspace-record-types-settings-area.png)
@@ -129,6 +132,10 @@ Tenga en cuenta lo siguiente al configurar los permisos de registro predetermina
 
 ## Configurar permisos de registro predeterminados para un tipo de registro
 
+En función del entorno que utilice para acceder a los registros, la configuración de los permisos de registro predeterminados para un tipo de registro es diferente.
+
+### Configurar permisos de registro predeterminados para un tipo de registro en Producción
+
 1. Vaya a un tipo de registro > **Más** menú ![Más menú](assets/more-menu.png) > **Configuración** > **Configuración de registro**.
 
    ![Ficha Configuración de registro en el área Configuración de tipo de registro](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -146,3 +153,27 @@ Tenga en cuenta lo siguiente al configurar los permisos de registro predetermina
    >* Sólo se pueden seleccionar entidades que ya tengan permisos de contribución o gestión para el tipo de registro.
 
    Los cambios se guardan automáticamente. Una vez guardada, la regla se aplica inmediatamente y se aplica automáticamente a todos los registros creados para ese tipo de registro a partir de ahora.
+
+
+<div class="preview">
+
+### Configuración de permisos de registro predeterminados para un tipo de registro en Vista previa
+
+1. Vaya a un tipo de registro > **Más** menú ![Más menú](assets/more-menu.png) > **Configuración** > **Configuración de registro**.
+
+   ![Ficha Configuración de registro en el área Configuración de tipo de registro](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **Todas las personas con acceso al tipo de registro pueden ver** en el menú desplegable de permisos para que todos tengan acceso a la vista de todos los registros de este tipo de registro.
+1. (Opcional) Anule la selección de la configuración **Desactivado** para **Permisos heredados** del tipo de registro. Ningún usuario heredará permisos del tipo de registro cuando se anule su selección.
+
+   Los creadores de registros siempre tienen permisos para administrar sus registros.
+
+1. En el menú desplegable de permisos, seleccione **Solo las personas invitadas pueden acceder a** y, a continuación, agregue usuarios, grupos, equipos, roles o compañías en el campo **Personas de Select**.
+1. Ajuste los permisos para cada entidad agregada.
+
+   >[!NOTE]
+   >
+   >El creador de registros siempre se incluye y no se puede quitar.
+
+   Los cambios se guardan automáticamente. Una vez guardada, la regla se aplica inmediatamente y se aplica automáticamente a todos los registros creados para ese tipo de registro a partir de ahora.
+
+</div>

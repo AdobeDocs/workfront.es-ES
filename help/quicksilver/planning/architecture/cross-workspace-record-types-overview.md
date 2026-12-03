@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
-ht-degree: 3%
+source-wordcount: '2078'
+ht-degree: 2%
 ---
 # Información general sobre el tipo de registro entre espacios de trabajo
 
@@ -153,13 +153,15 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
 
 * Los campos creados para un tipo de registro global desde el espacio de trabajo original son visibles desde todos los espacios de trabajo donde se agrega el tipo de registro.
 
+  Se pueden añadir hasta 500 campos a un tipo de registro en el espacio de trabajo principal.
+
   Solo se puede editar la configuración de campo desde el espacio de trabajo original.
 
   La configuración de los campos creados en el espacio de trabajo original es de sólo lectura en los espacios de trabajo secundarios para todos los miembros, independientemente de sus permisos en el espacio de trabajo secundario.
 
   Los administradores del espacio de trabajo secundario no pueden modificar la configuración de campos de los campos configurados en el espacio de trabajo original. Sólo los administradores del espacio de trabajo original pueden modificar la configuración de campos del espacio de trabajo original.
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">Los campos creados para los tipos de registros globales en sus espacios de trabajo secundarios no son visibles en el espacio de trabajo principal.</span>
 
 ### Consideraciones sobre los tipos de registros globales en un espacio de trabajo secundario
 
@@ -193,18 +195,17 @@ El tipo de registro configurado para ser global tiene las siguientes propiedades
 
     Las reglas de negocio agregadas a un tipo de registro en el espacio de trabajo secundario sólo se aplican a los registros de este espacio de trabajo.
 
+  * Añadir campos nuevos
+
+    Los campos solo existen en el espacio de trabajo secundario y no son visibles en ningún otro espacio de trabajo.
+
+    Puede añadir hasta 100 campos locales a un tipo de registro en el espacio de trabajo secundario.
+
+    Una vista compartida desde el espacio de trabajo secundario no será accesible en ningún otro espacio de trabajo si contiene campos creados en esos espacios de trabajo.
+
+    Solo los campos creados en el espacio de trabajo principal son visibles en otros espacios de trabajo.
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 

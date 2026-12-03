@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '3174'
+source-wordcount: '3191'
 ht-degree: 8%
 ---
 # Editar registros
@@ -84,6 +84,12 @@ O
 <tr> 
    <td role="rowheader"><p>Licencia de planificación de Adobe</p></td> 
    <td><p>Estándar de planificación</p>
+   </td> 
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>Configuración de licencias de Adobe Workfront</p></td> 
+   <td><p><span class="preview">Debe tener acceso de edición a los datos financieros para editar los campos de tipo de moneda</span></p>
    </td> 
   </tr> 
   <tr> 
@@ -278,7 +284,7 @@ Para obtener más información, consulte [Crear registros](/help/quicksilver/pla
    * Haga clic en el encabezado de una columna para seleccionarla y copiarla. A continuación, haga clic en el encabezado de otra columna y pegue el contenido de la columna copiada. Las columnas deben contener tipos de campo similares.
    * Con la tecla Mayús pulsada, haga clic en para seleccionar varias filas de una tabla, copie la información de las filas seleccionadas y, a continuación, haga clic en una fila diferente y pegue la información seleccionada en la nueva fila y en las filas siguientes. Esto no es posible en el entorno de vista previa.
    * Copie la información de una celda, seleccione varias celdas y pegue la misma información en varias celdas. Puede seleccionar varias celdas y pegar la misma información en varias celdas de filas y columnas adyacentes.
-   * Seleccione la esquina inferior derecha de una celda existente que contiene la información que desea copiar y, a continuación, arrástrela y suéltela sobre las celdas adyacentes en las que desee pegar la misma información. Todas las celdas deben contener el mismo tipo de información.
+   * Select hace clic en la esquina inferior derecha de una celda existente que contiene la información que desea copiar. A continuación, arrástrela y suéltela sobre las celdas adyacentes en las que desee pegar la misma información. Todas las celdas deben contener el mismo tipo de información.
 
      ![Esquina inferior derecha arrastrable para copiar y pegar en la vista de tabla](assets/dragable-lower-right-corner-for-copy-paste-in-table-view.png)
 
@@ -286,7 +292,7 @@ Para obtener más información, consulte [Crear registros](/help/quicksilver/pla
 
      * Campos de personas. Solo se admiten campos con un valor.
      * Campos de texto.
-     * Seleccione campos.
+     * Campos de Select.
      * Campos de número, porcentaje y moneda.
 
    No puede copiar información de un origen externo y pegarla en ningún otro tipo de campo, incluidos los campos de conexión de Workfront u otras aplicaciones.

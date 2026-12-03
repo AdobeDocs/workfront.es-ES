@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5111'
-ht-degree: 32%
+source-wordcount: '5209'
+ht-degree: 31%
 ---
 # Administrar la vista de cronología
 
@@ -239,7 +239,7 @@ Para administrar una vista de cronología:
 
    * Haga clic en los iconos izquierdo y derecho de la esquina superior izquierda o utilice el desplazamiento horizontal para moverse hacia atrás y hacia adelante en la cronología. Al actualizar la página, se conserva el lapso de tiempo seleccionado.
    * Haga clic en **Hoy** en la esquina superior derecha para centrar la cronología en la fecha de hoy.
-   * Seleccione una de las siguientes opciones del menú desplegable lapso de tiempo para actualizar los incrementos de tiempo y actualizar la vista:
+   * Select cuenta con una de las siguientes opciones del menú desplegable lapso de tiempo para actualizar los incrementos de tiempo y actualizar la vista:
 
      * **Year**: muestra trimestres y meses con indicación de año.
      * **Trimestre**: muestra meses y semanas con indicación de trimestre.
@@ -332,13 +332,13 @@ Tenga en cuenta lo siguiente al trabajar con filtros en la vista de cronología:
 Para agregar un filtro a una vista de cronología:
 
 1. Cree una vista de escala de tiempo para una página de tipo de registro, tal como se describe en el artículo [Administrar vistas de registros](/help/quicksilver/planning/views/manage-record-views.md).
-1. Seleccione una vista de escala de tiempo y haga clic en **Filtros** en la esquina superior izquierda de la tabla.
+1. Select una vista de escala de tiempo y, a continuación, haga clic en **Filtros** en la esquina superior izquierda de la tabla.
 1. <span class>(Condicional) Si agregó una estructura de desglose a la vista de cronología, expanda el tipo de registro en la primera lista desplegable del cuadro de filtro. Es el tipo de registro cuya vista de escala de tiempo se está mostrando. </span>
 1. Haga clic en **Añadir condición** y añada la siguiente información:
 
-   * **Seleccione un campo** para buscar un campo y selecciónelo en la lista.
+   * **Select creó un campo** para buscar un campo y seleccionarlo en la lista.
 
-   * **Seleccione una opción** (o un modificador de filtro) para definir qué tipo de condición debe cumplir el campo.
+   * **Select tiene una opción** (o un modificador de filtro) para definir qué tipo de condición debe cumplir el campo.
 
      En la tabla siguiente se muestran los modificadores disponibles para cada tipo de campo.
 
@@ -468,7 +468,7 @@ Para añadir una agrupación en la vista de cronología:
 1. (Opcional) Haga clic en **Agregar condición** para agregar hasta tres campos para agrupar por.
 1. (Opcional y condicional) Según el tipo de campo por el que haya seleccionado agrupar, seleccione una de las siguientes opciones de clasificación para ordenar las agrupaciones en orden ascendente o descendente:
 
-   * **A -> Z** o **Z -> A** para Seleccionar campos, Campos de texto, Campos de párrafo, Registros u objetos conectados, Campos de personas
+   * **A -> Z** o **Z -> A** para campos de Select, campos de texto, campos de párrafo, registros u objetos conectados, campos de personas
    * **0 -> 9** o **9 -> 0** para los campos Número, Moneda o Porcentaje.
    * **más antiguo -> más reciente** o **más reciente -> más antiguo** para los campos de fecha
 
@@ -549,7 +549,7 @@ Para agregar un orden en la vista de cronología:
 
    ![Ordenar en la cronología con orden de agrupación](assets/sort-in-timeline.png)
 1. En el menú desplegable, seleccione **Ordenar registros** y, a continuación, haga clic en un campo enumerado en la lista **Comenzar con un campo sugerido** o haga clic en **Elegir un campo diferente**; a continuación, busque un campo y haga clic en él cuando se muestre en la lista.
-1. Seleccione la dirección en la que desea aplicar la ordenación de registros (alfabético, descendente inverso, etc.).
+1. Select indica la dirección en la que desea aplicar la ordenación de registros (alfabético, descendente inverso, etc.).
 
    Por ejemplo, la ordenación de un campo de texto podría ser A -> Z o Z -> A.
 
@@ -565,7 +565,7 @@ Para agregar un orden en la vista de cronología:
    >[!TIP]
    >
    >Si no hay agrupaciones aplicadas a la vista de escala de tiempo, la opción **Ordenar agrupaciones** no está disponible.
-1. (Opcional) Seleccione la dirección en la que desea aplicar la ordenación de agrupación (alfabético, descendente inverso, etc.). La dirección en la que se aplica un orden depende del formato del campo seleccionado.
+1. (Opcional) Select indica la dirección en la que desea aplicar la ordenación de agrupación (alfabético, descendente inverso, etc.). La dirección en la que se aplica un orden depende del formato del campo seleccionado.
 1. (Condicional) Haga clic en **Restablecer todo** para restablecer la dirección de ordenación si la modificó a partir del valor predeterminado.
 1. Para reordenar el orden de los campos, haga clic en **Agrupación** en la barra de herramientas y reordene las agrupaciones. El orden de los campos de ordenación también cambia.
 1. (Opcional) Para quitar la ordenación de grupos, quite los grupos de la vista de escala de tiempo.
@@ -678,6 +678,22 @@ Actualice la configuración de la vista de cronología para indicar qué informa
 
 1. (Opcional) Si está usando la opción **Desglose**, repita los pasos que comienzan con el paso 4 para cada registro conectado que se muestre en la cronología.
 
+1. <span class="preview">Haz clic en **Vacaciones y eventos**. Si el administrador de Workfront agregó calendarios de vacaciones y eventos al sistema, seleccione los calendarios que desee ver en la cronología.</span>
+
+1. <span class="preview">Elija entre lo siguiente:</span>
+
+   * <span class="preview">Select **Eventos personalizados** para ver eventos</span>
+   * <span class="preview">Select usa un calendario en **Vacaciones** para ver las vacaciones de ese país</span>
+
+   <span class="preview">Ambas opciones están seleccionadas de forma predeterminada, si están disponibles.</span>
+
+1. <span class="preview">(Condicional y opcional) Si es administrador del sistema, haga clic en una de las siguientes opciones para ir al área Configuración y configurar eventos o calendarios de vacaciones:</span>
+
+   * <span class="preview">**Editar calendarios de eventos**</span>
+   * <span class="preview">**Editar calendarios de vacaciones**</span>
+
+   Para obtener más información, vea [Configurar trimestres personalizados para Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
+
 1. Haga clic en **Guardar**.
 
    Los registros se muestran en la vista de cronología con las especificaciones seleccionadas.
@@ -715,13 +731,13 @@ Para obtener más información, consulte [Conectar tipos de registros](/help/qui
 
 1. Cree una vista de cronología para un tipo de registro, tal y como se describe en el artículo [Administración de vistas de registros](/help/quicksilver/planning/views/manage-record-views.md).
 1. En los modos **Estándar** o **Compacto**, haga clic en **Desglose** en la esquina superior derecha de la vista de la escala de tiempo.
-1. Expanda el cuadro **Seleccionar un tipo de registro vinculado** y seleccione un tipo de registro conectado. <!--add a new screen shot - submitted a bug to remove the "the"-->
+1. Expanda el cuadro **Select a tipo de registro vinculado** y seleccione un tipo de registro conectado. <!--add a new screen shot - submitted a bug to remove the "the"-->
 
    ![Selector de desglose y botón en la vista de cronología](assets/breakdown-picker-and-button-on-timeline.png)
 
    >[!TIP]
    >
-   >    Si no tiene ningún registro conectado o si los registros conectados no tienen al menos dos campos de fecha, la casilla **Seleccionar un tipo de registro vinculado** no está disponible.
+   >    Si no tiene ningún registro conectado, o si los registros conectados no tienen al menos dos campos de fecha, la casilla **Select a linked record type** no está disponible.
 
 1. Elija **fecha de inicio** y **campo de fecha de finalización**.
 
@@ -746,7 +762,7 @@ Para obtener más información, consulte [Conectar tipos de registros](/help/qui
 
    >[!TIP]
    >
-   >Seleccione **No volver a mostrar esto** en el **Cambiar a la vista estándar?** antes de cambiar de vista.
+   >Select **No volver a mostrar esto** en **Cambiar a la vista estándar?** antes de cambiar de vista.
    >
    >Esta preferencia solo se recuerda en el navegador actual. Si cambia de explorador o de equipo, tendrá que volver a seleccionar esta preferencia.
    >
