@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
-ht-degree: 32%
+source-wordcount: '653'
+ht-degree: 29%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
 
@@ -51,9 +51,10 @@ En la tabla siguiente se muestran los límites de la cantidad de objetos que se 
 | Número de espacios de trabajo de una instancia de Workfront | Ilimitado* |
 | Número de secciones de un espacio de trabajo | 50 |
 | Número de tipos de registro para un espacio de trabajo | 100 (incluye los tipos de registro de todas las secciones y los que se crean al utilizar una plantilla de espacio de trabajo) |
-| Número de registros para un tipo de registro | 25.000 |
-| Número de registros de un espacio de trabajo | Selección de planificación: 25 000 <br> Prime de planificación: 500 000 <br> Ultimate de planificación: 1 000 000 |
-| Número de registros totales de una instancia de Workfront Planning | Selección de Planning: 500.000 <br> Prime de Planning: 2.000.000 <br> Ultimate de Planning: Unlimited |
+| Número de registros para un tipo de registro en Producción | 25,000 |
+| <span class="preview">Número de registros para un tipo de registro en vista previa</span> | <span class="preview">Planning Select: 25.000 <br> Planning Prime: 50.000 <br> Planning Ultimate: 100.000</span> |
+| Número de registros de un espacio de trabajo | Planning Select: 25 000 <br> Planning Prime: 500 000 <br> Planning Ultimate: 1 000 000 |
+| Número de registros totales de una instancia de Workfront Planning | Planning Select: 500.000 <br> Planning Prime: 2.000.000 <br> Planning Ultimate: Unlimited |
 | Número de campos para un tipo de registro o taxonomía | 500 |
 | Número de caracteres de un campo de texto de una sola línea | 1.000 caracteres |
 | Número de caracteres de un campo de párrafo | 10.000 caracteres |
@@ -78,6 +79,10 @@ En la tabla siguiente se muestran los límites de la cantidad de objetos que se 
 | <span class="preview">Número de campos de búsqueda por tipo de registro</span> | 40 |
 | <span class="preview">Número de campos de búsqueda de texto largo por tipo de registro</span> | 5 |
 | <span class="preview">Número de caracteres en el valor de una sola celda de campo de búsqueda de texto largo (en la vista de tabla)</span> | 50 000 caracteres |
+| <span class="preview">Número de espacios de trabajo en los que se puede importar un tipo de registro global en </span> | 100 |
+| <span class="preview">Número de campos que un tipo de registro global puede tener </span> | <span class="preview">500 en el espacio de trabajo original principal <br> 100 campos locales en todos los demás espacios de trabajo secundarios</span> |
+
+
 
 * Recomendamos no tener demasiados espacios de trabajo, ya que podrían resultar difíciles de administrar y los flujos de trabajo podrían estar demasiado fragmentados.
 

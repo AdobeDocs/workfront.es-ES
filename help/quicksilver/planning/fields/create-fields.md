@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
-ht-degree: 43%
+source-wordcount: '6309'
+ht-degree: 41%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=es ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -249,9 +249,9 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
 
    >[!TIP]
    >
-   >No puede crear campos para tipos de registro global en sus espacios de trabajo secundarios <!--in the Production environment-->.
+   >No se pueden crear campos para tipos de registros globales en sus espacios de trabajo secundarios en el entorno Producción.
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">Puede crear campos para un tipo de registro global en el espacio de trabajo secundario en el entorno de vista previa. Los campos que son locales de un espacio de trabajo secundario solo son visibles desde ese espacio de trabajo. </span>
 
 
 1. Haga clic en la tarjeta de un tipo de registro.
@@ -309,12 +309,9 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
 
    >[!IMPORTANT]
    >
-   >No se puede cambiar el tipo de campo después de guardarlo.
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* No se puede cambiar el tipo de campo después de guardarlo.
+   >
+   >* Puede utilizar cualquier palabra clave que pueda estar relacionada con cualquiera de los nombres de tipo de campo. Por ejemplo, si se busca &quot;Presupuesto&quot;, se mostrará el tipo de campo Número o Moneda.
 
 1. Siga añadiendo cada campo, tal como se describe en las secciones siguientes.
 1. (Opcional y condicional) Después de agregar un campo, pase el ratón sobre el nombre del campo en el encabezado de columna de la vista de tabla y haga clic en el menú desplegable **Más**; a continuación, seleccione **Editar campo** para editar el campo.
@@ -603,8 +600,25 @@ Los tipos de campo Divisa capturan información en un formato de número precedi
 1. Añada la siguiente información en la pestaña **Nuevo campo**:
    * **Nombre**: Nombre del campo tal como aparecerá en una tabla o en la página de registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descripción**: información adicional sobre el campo. La descripción de un campo se muestra al pasar el ratón por encima de la columna del campo en una tabla o al hacer clic en el icono de información situado junto al nombre del campo en la página de detalles del registro.
-   * **Divisa**: el tipo de divisa que desea mostrar en este campo. Esta es una lista de divisas según la Organización Internacional de Normalización (ISO).
+   * **Divisa**: el tipo de divisa que desea mostrar en este campo. Esta es una lista de monedas según la Organización Internacional de Normalización (ISO).
    * **Precisión**: el número de decimales que desea registrar para el campo. Se pueden mostrar hasta seis decimales.
+
+   <div class="preview">
+
+   * **Tipo de acceso a datos financieros**: Select proporciona la opción para el tipo de acceso a datos financieros que los usuarios deben tener en su nivel de acceso para poder ver o editar este campo. Select desde las siguientes opciones;
+
+     * **No se requieren permisos**: no necesitarán acceso a datos financieros para acceder a este campo.
+     * **General**: si tienen **Ver finanzas generales**, pueden ver el campo; si tienen **Editar finanzas generales**, pueden editar los valores de campo.
+     * **Facturación**: si tienen **Ver tarifas de facturación**, pueden ver el campo; si tienen **Editar tarifas de facturación**, pueden editar los valores de campo.
+     * **Costo**: si tienen **Ver tarifas de costo**, pueden ver el campo; si tienen **Editar tarifas de costo**, pueden editar los valores de campo.
+
+     >[!NOTE]
+     >
+     >Solo los campos de tipo Moneda requieren permisos para datos financieros. Para obtener más información, consulte [Conceder acceso a datos financieros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+   </div>
+
    * **Permitir números negativos**: seleccione esta opción si desea permitir valores de divisa negativos en este campo. Esta opción está desactivada de forma predeterminada.
    * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
 
@@ -672,7 +686,7 @@ Para obtener más información, consulte [Información general sobre campos de f
    >
    >* Puede hacer referencia a un campo que esté hasta 4 campos (y objetos) fuera del tipo de registro actual. Por ejemplo, si está creando un campo de fórmula para un tipo de registro Actividad (1) y la actividad está conectada al tipo de registro Campaña (2) que está conectado a un proyecto Workfront (3), puede hacer referencia al campo Presupuesto del proyecto (4) en la fórmula que está creando para el tipo de registro Actividad.
    >
-   >![Se quitaron cuatro campos del presupuesto del proyecto de ejemplo de fórmula &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Se quitaron cuatro campos del presupuesto del proyecto de ejemplo de fórmula ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Haga clic en **Maximizar** para abrir el cuadro Fórmula en un área más grande.
