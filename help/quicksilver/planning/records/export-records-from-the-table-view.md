@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 7%
 ---
 # Exportar registros desde la vista de tabla
@@ -172,10 +172,10 @@ Tenga en cuenta lo siguiente al exportar la vista de tabla:
 
 Para exportar información desde la vista de tabla o un tipo de registro:
 
-1. Vaya a una página de tipo de registro y haga clic en una ficha de vista de tabla.
+1. Vaya a una página de tipo de registro y haga clic en una vista de tabla en el menú desplegable ver.
 1. Realice una de las siguientes acciones:
 
-   * Pase el ratón sobre el nombre de la pestaña de la vista de tabla, luego haga clic en el menú **Más** ![Menú más](assets/more-menu.png) a la derecha del nombre de la vista y luego haga clic en **Exportar**.
+   * Pase el ratón sobre el nombre de la vista de tabla, luego haga clic en el menú **Más** ![Menú más](assets/more-menu.png) a la derecha del nombre de la vista y luego haga clic en **Exportar**.
 
    ![Menú Más en una vista](assets/view-more-menu-with-duplicate-option.png)
 
@@ -183,7 +183,7 @@ Para exportar información desde la vista de tabla o un tipo de registro:
 
    ![Botón Compartir con tipo de registro y ver opciones de uso compartido](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. Seleccione uno de los siguientes formatos:
+1. Select tiene uno de los siguientes formatos:
 
    * **Excel**
    * **CSV**

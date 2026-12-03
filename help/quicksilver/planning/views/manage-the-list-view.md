@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 1%
 ---
 
@@ -127,6 +127,10 @@ Para obtener más información acerca de los requisitos de acceso de Workfront, 
 
 ## Administración de una vista de lista {#manage-a-list-view}
 
+>[!NOTE]
+>
+>No todas las áreas que se muestran con una vista de lista tienen todos los elementos descritos en esta sección.
+
 Las vistas de lista de Workfront Planning son similares a las listas mejoradas de Workfront. La mayoría de los elementos de las vistas mejoradas también existen en las vistas de lista de Workfront Planning.
 
 Para obtener más información, consulte [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >Las vistas se comparten en todo el sistema. Si crea una vista Proyectos para un tipo de registro, puede verla en otros tipos de registro que muestran proyectos conectados.
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">Puede crear secciones personalizadas para sus vistas. Para obtener más información, consulte [Administrar vistas de registros](/help/quicksilver/planning/views/manage-record-views.md). </span>
 
-   1. Pase el ratón sobre el nombre de una vista existente y haga clic en el menú **Más** ![Menú más](assets/more-menu.png); a continuación, haga clic en una de las siguientes opciones:
-      * **Cambiar nombre**, para asignar un nuevo nombre a la vista
-      * **Compartir**, para compartir la vista con otros. Cuando alguien comparte una vista con usted, esta se muestra en el área de **Vistas compartidas** del menú desplegable de vistas.
-      * **Eliminar**, para eliminar la vista.
-      * **Copie con preferencias** <span class="preview"><!--or **Copy with my changes**</span>-->, para copiar la vista con los cambios realizados en lugar de copiar la vista original que se compartió con usted. Esto solo está disponible en Vistas del sistema y Vistas compartidas.
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. Pase el ratón sobre el nombre de una vista existente y haga clic en el menú **Más** ![Menú más](assets/more-menu.png); a continuación, dependiendo del tipo de vistas al que esté accediendo, haga clic en una de las siguientes opciones:
+      * **Cambiar nombre**, para asignar un nuevo nombre a la vista. Esto solo está disponible para **Mis vistas**.
+      * **Compartir**, para compartir la vista con otros. Cuando alguien comparte una vista con usted, esta se muestra en el área de **Vistas compartidas** del menú desplegable de vistas. Disponible para **Mis vistas** y **Vistas compartidas**.
+      * **Eliminar**, para eliminar la vista. No disponible para **Vistas del sistema**.
+      * <span class="preview">**Copiar**, para copiar la vista.</span>
+      * **Copiar con preferencias** <span class="preview">o **Copiar con mis cambios**</span>, para copiar la vista con los cambios que realizó en lugar de copiar la vista original que se compartió con usted. Esto solo está disponible en **Vistas del sistema** y **Vistas compartidas**.
+      * <span class="preview">Mover a sección para mover la vista a una sección existente o a una nueva que haya creado. Para obtener más información, consulte [Administrar vistas de registros](/help/quicksilver/planning/views/manage-record-views.md). </span>
+
+
 
       >[!NOTE]
       >
@@ -280,7 +287,7 @@ Removed - more direct steps below:
          El formato se aplica inmediatamente a la vista de lista.
          Hay un punto azul al lado del icono **Formato de celdas** para indicar que la vista tiene un formato especial aplicado.
 
-   1. (Opcional) Haga clic en el icono **Agrupación** ![Icono de agrupación](assets/grouping-icon.png) para agrupar los elementos de la lista por un campo común. Seleccione una de las opciones o utilice la barra de búsqueda para buscar un campo.
+   1. (Opcional) Haga clic en el icono **Agrupación** ![Icono de agrupación](assets/grouping-icon.png) para agrupar los elementos de la lista por un campo común. Select una de las opciones o utilice la barra de búsqueda para buscar un campo.
 
       El campo debe ser una columna de la lista para poder agrupar por él. No todos los tipos de campo se pueden usar para agrupaciones.
 
@@ -318,7 +325,7 @@ Removed - more direct steps below:
 
    O
 
-   Seleccione uno o varios elementos, observe la barra de acciones situada en la parte inferior de la lista y, a continuación, haga clic en uno de los siguientes, cuando esté disponible.
+   Select muestra uno o más elementos, observa la barra de acciones al final de la lista y luego haz clic en uno de los siguientes, cuando esté disponible.
 
    Según el área desde la que acceda a la vista de lista, haga clic en una de las siguientes opciones:
 

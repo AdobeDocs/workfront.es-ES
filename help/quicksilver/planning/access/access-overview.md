@@ -30,21 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
-ht-degree: 14%
+source-wordcount: '1272'
+ht-degree: 12%
 ---
 # Información general de acceso a Planificación de Workfront de Adobe
 
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 >[!IMPORTANT]
 >
@@ -128,11 +128,17 @@ Debe tener el siguiente acceso para utilizar Workfront Planning:
    <tr>
    <td role="rowheader"><p>Plantilla de diseño</p></td>
    <td> 
-   <p>Los usuarios y administradores de Planning Standard tienen las áreas de Planning habilitadas de forma predeterminada.</p>
-   <p> A los usuarios con una licencia Workflow Light o Planning Contributor se les debe asignar una plantilla de diseño que incluya la opción Planning en las áreas siguientes:</p>
-   <ul><li>Menú principal</li>
-   <li>Panel izquierdo de proyectos, portafolios y programas</li>
-   </ul>   
+   <p>En el entorno de producción:</p>
+   <ul><li>Los usuarios y administradores de Workflow Standard tienen las áreas de Planning habilitadas de forma predeterminada</li>
+   <li><p> A los usuarios con una licencia de Colaborador o de Workflow Light se les debe asignar una plantilla de diseño que incluya la opción Planificación en el menú principal y en el panel izquierdo de proyectos, portafolios y programas</li></ul>
+
+<div class="preview">
+
+<p>En el entorno de vista previa:</p>
+   <ul><li>Los usuarios y administradores de Planning Standard tienen las áreas de Planning habilitadas de forma predeterminada</li>
+   <li><p> A los usuarios con una licencia de luz de planificación o de colaborador se les debe asignar una plantilla de diseño que incluya la opción de planificación en el menú principal y en el panel izquierdo de proyectos, portafolios y programas</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -209,19 +215,43 @@ Para obtener información acerca de cómo afectan los tipos de licencia a los ni
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-Los usuarios estándar y los administradores del sistema tienen habilitadas las áreas de Planning de forma predeterminada en las siguientes áreas:
+Se dan los siguientes escenarios:
 
-* Menú principal
-* Panel izquierdo de proyectos, portafolios o programas
+* En el entorno de producción:
 
-El administrador del sistema debe agregarle las áreas de Planning si tiene cualquier otra licencia de Workfront y necesita contribuir al trabajo de Workfront Planning.
+  * Los usuarios con una licencia de Workflow Standard o System Administrator tienen las áreas de Planning habilitadas de forma predeterminada en las siguientes áreas:
 
-El administrador puede añadir la opción de planificación a las siguientes áreas modificando y asignándole una plantilla de diseño:
+    * Menú principal
+    * Panel izquierdo de proyectos, portafolios o programas
 
-* Menú principal
-* Landing page
-* Panel izquierdo para proyectos, portafolios y programas
-* Fijadores
+  * Para el resto de los usuarios con licencia del flujo de trabajo, el administrador de Workfront puede añadir la opción de Planning a las siguientes áreas modificando y asignándole una plantilla de diseño:
+
+    * Menú principal
+    * Landing page
+    * Panel izquierdo para proyectos, portafolios y programas
+    * Fijadores
+
+<div class="preview">
+
+* En el entorno de vista previa, la licencia del flujo de trabajo no determina el acceso a Planning. En su lugar, los siguientes usuarios pueden tener el siguiente acceso a Planning, según su licencia de Planning y sus plantillas de diseño asignadas:
+
+  * El acceso de todos los usuarios a Planning está determinado por la plantilla de diseño asignada. Si tiene áreas de Planning incluidas en la plantilla de diseño asignada, tendrá acceso a Planning, independientemente de su licencia de Planning.
+  * Si los usuarios no tienen asignada una plantilla de diseño, Workfront determina quién tiene acceso a las áreas de Planning en función de su licencia de Planning:
+
+    * Los usuarios con una licencia de Planning Standard o System Administrator tienen las áreas de Planning habilitadas de forma predeterminada en las siguientes áreas:
+
+      * Menú principal
+      * Panel izquierdo de proyectos, portafolios o programas
+
+    * Todos los demás usuarios con licencia de Planning no tienen acceso de Planning de forma predeterminada. Se les debe asignar una plantilla de diseño que incluya acceso a las áreas siguientes:
+
+      * Menú principal
+      * Landing page
+      * Panel izquierdo para proyectos, portafolios y programas
+      * Fijadores
+
+
+</div>
 
 Para agregar o quitar áreas de Workfront Planning de los usuarios de la instancia de Workfront:
 
