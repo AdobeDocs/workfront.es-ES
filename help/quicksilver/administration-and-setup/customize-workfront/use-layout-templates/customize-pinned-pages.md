@@ -32,12 +32,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
-ht-degree: 62%
+source-wordcount: '531'
+ht-degree: 61%
 ---
 # Personalización de las páginas ancladas con una plantilla de diseño
+
+{{preview-fast-release-general}}
 
 En una plantilla de diseño, puede anclar las páginas que desea que los usuarios tengan siempre disponibles en la parte superior de Adobe Workfront. Pueden ser páginas a las que se accede a través del ![icono del menú principal](assets/main-menu-icon-left-nav.png) o paneles.
 
@@ -88,7 +90,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 1. En el menú desplegable que aparece, realice una de las siguientes acciones:
 
-   * Seleccione entre las siguientes áreas:
+   * Select desde las siguientes áreas:
 
      * Calendarios
      * Paneles de control
@@ -109,6 +111,11 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
      * Usuarios
      * Modelos
      * Planificación
+     * <span class="preview">Aplicación personalizada</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">Las aplicaciones personalizadas deben crearse por separado antes de que estén disponibles como opciones del menú principal. Para obtener más información, consulte [Crear una aplicación personalizada para Workfront con Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).</span>
 
      >[!IMPORTANT]
      >
@@ -120,18 +127,21 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
      >
      >* Para obtener información acerca de Workfront Planning, consulte [Introducción a Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
-   * Haga clic en **Agregar panel**
-     * Escriba un nombre descriptivo en el campo <!--**Quick link name**-->**Nombre personalizado**
-     * Seleccione un tablero en el campo **Agregar un tablero** <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->
+   * Haga clic en **Agregar panel**.
+     * Escriba un nombre descriptivo en el campo **Nombre de vínculo rápido**.
+     * Select el tipo de panel y, a continuación, elija un panel.
      * Haga clic en **Add**.
 
 1. Repita el paso anterior para anclar cualquier otra página.
 
-1. (Opcional) Para mover un fijador, pase el ratón sobre el fijador y haga clic en el icono del menú Más ![Icono de Más](assets/more-icon.png) junto al nombre del fijador. A continuación, haga clic en **Mover a la izquierda** o **Mover a la derecha** para desplazar el fijador en la dirección elegida, o bien haga clic en **Mover al frente** para desplazar el fijador a la posición más a la izquierda.
+1. (Opcional) Para cambiar el nombre, reordenar y quitar páginas ancladas:
 
-1. (Opcional) Para cambiar el nombre de un fijador, pase el ratón sobre el fijador y haga clic en el icono del menú Más ![Icono de Más](assets/more-icon.png) junto al nombre del fijador. A continuación, haga clic en **Cambiar el nombre del fijador**. Escriba un nombre nuevo y luego haga clic en **Guardar**.
+   1. Haga clic en el icono del menú Más ![Icono de Más](assets/more-icon.png) en la fila de anclajes y seleccione **Administrar anclajes**.
+   1. En el cuadro **Administrar anclajes**, realice una o más de las siguientes acciones:
 
-1. (Opcional) Para eliminar un fijador, pase el ratón sobre el fijador y haga clic en el icono del menú Más ![Icono de Más](assets/more-icon.png) junto al nombre del fijador. A continuación, haga clic en **Eliminar fijador**.
+      * Haga clic en el icono **Editar** para cambiar el nombre de una página anclada. Escriba el nuevo nombre y haga clic en el icono de marca de verificación para confirmar.
+      * Arrastre y suelte las páginas ancladas en el orden en que desee que aparezcan.
+      * Haga clic en el icono **Eliminar** para eliminar una página anclada de la lista.
 
 1. Siga personalizando la plantilla de diseño. Puede hacer clic en **Aplicar** en cualquier momento para guardar el progreso.
 
