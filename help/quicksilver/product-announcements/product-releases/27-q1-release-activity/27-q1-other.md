@@ -4,9 +4,9 @@ description: Otras mejoras durante el lapso de tiempo del primer trimestre de 20
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 654328db7759fdbcf472017936b565ce17f10a54
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1060'
 ht-degree: 3%
 ---
 
@@ -15,6 +15,76 @@ ht-degree: 3%
 Esta página describe las mejoras realizadas con la versión del primer trimestre de 2027 en el entorno de vista previa. Estas mejoras estarán disponibles en el entorno de producción, como se ha indicado.
 
 Para obtener una lista de todos los cambios disponibles en este punto del ciclo de la versión del primer trimestre de 2027, consulte [Información general de la versión del primer trimestre de 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Botones Nuevo y Exportar rediseñados en listas mejoradas
+
+>[!NOTE]
+>
+>Vista previa: 3 de diciembre de 2026
+>Versión rápida de producción: 17 de diciembre de 2026
+>Producción para todos: 21 de enero de 2027
+
+El texto y los iconos de los botones Nuevo, Añadir y Exportar se han ajustado para que coincidan, a fin de lograr una experiencia de usuario más coherente en todo Workfront. Ahora hay disponible un nuevo botón azul para las funciones Nuevo y Agregar para agregar o crear elementos en una lista, y junto a él hay disponible un nuevo botón Exportar con una etiqueta además de un icono.
+
+Para obtener más información, consulte [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+## Agregar secciones personalizadas para organizar las vistas mejoradas
+
+>[!NOTE]
+>
+>Vista previa: 3 de diciembre de 2026
+>Versión rápida de producción: 17 de diciembre de 2026
+>Producción para todos: 21 de enero de 2027
+
+Para ayudarle a organizar las listas mejoradas de forma más eficaz, hemos añadido las siguientes secciones:
+
+* **Mis vistas** para mostrar las vistas que usted mismo creó
+* **Vistas compartidas** para vistas compartidas con usted
+* **Vistas del sistema** para vistas creadas por el sistema
+
+Además, puede crear secciones personalizadas en las que puede mover las vistas o vistas compartidas con usted. Las vistas de sistema no se pueden mover.
+
+Se ha informado de este problema en las siguientes áreas:
+
+* Solicitudes
+* Inicio
+* Prioridades en Inicio o en el menú Principal
+
+Para obtener más información, consulte [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+## Cambios para copiar una vista en una lista mejorada
+
+>[!NOTE]
+>
+>Vista previa: 3 de diciembre de 2026
+>Versión rápida de producción: 17 de diciembre de 2026
+>Producción para todos: 21 de enero de 2027
+
+Se han realizado las siguientes actualizaciones en la funcionalidad para copiar una vista en una lista mejorada:
+
+* Una nueva opción, **Copiar**, le permite copiar vistas que no tiene permiso para editar. Pueden incluir vistas del sistema o vistas compartidas con usted. La opción Copiar siempre copia la configuración de vista original y no incluye ningún cambio realizado en la vista. La vista copiada se guarda en Mis vistas.
+* Se cambió el nombre de la opción de **Copiar con preferencias** a **Copiar con mis cambios**. Esta opción sólo está disponible en vistas del sistema o vistas compartidas con usted que haya cambiado. La vista copiada se guarda en Mis vistas.
+* Ahora puede copiar las vistas que administra. Anteriormente esto no era posible.
+
+Para obtener más información, consulte [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+<!--
+
+## Filter date fields by relative dates in enhanced lists
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in enhanced lists. These options appear in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for enhanced lists where you can apply a filter.
+
+For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+-->
 
 ## Apariencia actualizada del panel de resumen para tareas, problemas y documentos
 
@@ -30,22 +100,6 @@ Para obtener más información, consulte:
 
 * [Información general sobre el resumen](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md)
 * [Resumen de la información general de documentos](/help/quicksilver/documents/managing-documents/summary-for-documents.md)
-
-<!--
-
-## Enhanced list button and icon improvements
-
->[!NOTE]
->
->Preview: November 5, 2026
->Production fast release: December 17, 2026
->Production for everyone: January 21, 2027
-
-Button text and icons in all enhanced lists have been adjusted to match, to achieve a more consistent user interface across Workfront.
-
-For information, see [Enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
-
--->
 
 ## Ver el recuento total de registros en las listas mejoradas
 
@@ -72,26 +126,6 @@ Cuando se utiliza la búsqueda rápida en una lista mejorada para encontrar un e
 Antes de esta mejora, todos los elementos se mostraban con los que coincidían con los resultados de búsqueda resaltados.
 
 Para obtener más información, consulte [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
-
-<!--
-
-## Add sections to organize enhanced views
-
-NOTE FROM CSV: Check whether the areas affected listed below are complete or if there are others. Confirm whether this belongs in the general Workfront release notes.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the View dropdown menu of an enhanced list to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-This enhancement is available in the following areas: Requests, Home, Priorities in the Main Menu.
-
-For information, see [Use enhanced lists](https://experienceleague.adobe.com/es/docs/workfront/using/basics/navigate/lists-in-adobe-workfront/enhanced-lists).
-
--->
 
 ## Actualizaciones en listas mejoradas
 
