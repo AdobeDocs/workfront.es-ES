@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 37%
 ---
 # Compartir vistas
@@ -259,7 +259,7 @@ Puede compartir las vistas que ha creado o las vistas en las que tiene permiso d
 
 1. Haga clic en **Guardar**.
 
-   Los usuarios con los que compartió la vista reciben una notificación dentro de la aplicación y por correo electrónico sobre si tienen permisos para ella. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   Los usuarios con los que compartió la vista reciben una notificación dentro de la aplicación y por correo electrónico sobre si tienen permisos para ella. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. Comparta el vínculo copiado con otros usuarios. Los usuarios que reciban el vínculo deben ser usuarios activos e iniciar sesión en Workfront para poder acceder a la página de tipo de registro y mostrarla en la vista seleccionada.
 
@@ -293,9 +293,9 @@ Para compartir una vista públicamente en Planificación de Workfront:
 
    Se abre la página de tipo de registro.
 
-1. En la pestaña Ver, realice una de las siguientes acciones:
+1. En el menú desplegable Ver, realice una de las siguientes acciones:
 
-   * Pase el ratón sobre el nombre de la ficha de la vista que quiera compartir y haga clic en el menú **Más** ![Menú más](assets/more-menu.png) que se encuentra a la derecha del nombre de la vista; a continuación, haga clic en **Compartir**.
+   * Pase el ratón sobre el nombre de la vista que quiera compartir y haga clic en el menú **Más** ![Menú más](assets/more-menu.png) que se encuentra a la derecha del nombre de la vista; a continuación, haga clic en **Compartir**.
 
    ![Menú más para vistas expandido con la opción de uso compartido](assets/more-menu-for-views-expanded-with-share-option.png)
    * Haga clic en **Compartir** > **Compartir la vista actual**
@@ -390,9 +390,9 @@ En la notificación por correo electrónico, haga clic en **Ver todas las notifi
 {{step1-to-planning}}
 
 1. Abra el espacio de trabajo cuya vista desee dejar de compartir y, a continuación, haga clic en una tarjeta de tipo de registro. Se abre la página de tipo de registro.
-1. En la pestaña Ver, realice una de las siguientes acciones:
+1. En el menú desplegable Ver, realice una de las siguientes acciones:
 
-   * Pase el ratón sobre el nombre de la ficha de la vista que quiera compartir y haga clic en el menú **Más** ![Menú más](assets/more-menu.png) que se encuentra a la derecha del nombre de la vista; a continuación, haga clic en **Compartir**.
+   * Pase el ratón sobre el nombre de la vista que quiera compartir y haga clic en el menú **Más** ![Menú más](assets/more-menu.png) que se encuentra a la derecha del nombre de la vista; a continuación, haga clic en **Compartir**.
 
    * Haga clic en **Compartir** > **Compartir la vista actual**
 

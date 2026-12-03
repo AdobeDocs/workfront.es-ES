@@ -36,12 +36,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
+source-git-commit: b2851ec8394a87b9ea4c73950c170bcb73aeb2e1
 workflow-type: tm+mt
-source-wordcount: '1203'
-ht-degree: 75%
+source-wordcount: '1499'
+ht-degree: 58%
 ---
 # Delegar solicitud de aprobación
+
+{{highlighted-preview}}
 
 Puede delegar temporalmente el trabajo al que esté asignado mientras esté fuera de la oficina. Puede delegar asignaciones de tareas y problemas, o delegar solicitudes de aprobación. Este artículo describe cómo delegar solicitudes de aprobación. Para obtener información sobre la delegación de asignaciones de tareas y problemas, consulte [Delegar tareas y problemas](../../manage-work/delegate-work/how-to-delegate-work.md).
 
@@ -50,8 +52,9 @@ Puede delegar los siguientes tipos de aprobaciones, independientemente de cómo 
 * Aprobaciones de proyecto
 * Aprobaciones de tarea
 * Aprobaciones de problema
+* <span class="preview">Aprobaciones de documentos</span>
 
-No puede delegar aprobaciones de hojas de horas, documentos o pruebas.
+No puede delegar aprobaciones de hojas de horas, documentos o pruebas. <span class="preview">En el entorno de vista previa, ahora puede delegar aprobaciones de documentos. </span>
 
 >[!NOTE]
 >
@@ -99,7 +102,7 @@ Durante el período de aprobación designado, el usuario al que delega una solic
 
   >[!NOTE]
   >
-  > El administrador de Adobe Workfront puede restringir el acceso de los usuarios a ciertos tipos de objetos. Cuando un usuario no tiene acceso a un tipo de objeto y se le delega una aprobación de ese tipo, el usuario no tiene acceso de visualización al objeto. Sin embargo, el usuario puede aprobar o rechazar solicitudes de aprobación desde la página **Inicio**, tal como se describe en [Aprobación del trabajo](../../review-and-approve-work/manage-approvals/approving-work.md).\
+  >El administrador de Adobe Workfront puede restringir el acceso de los usuarios a ciertos tipos de objetos. Cuando un usuario no tiene acceso a un tipo de objeto y se le delega una aprobación de ese tipo, el usuario no tiene acceso de visualización al objeto. Sin embargo, el usuario puede aprobar o rechazar solicitudes de aprobación desde la página **Inicio**, tal como se describe en [Aprobación del trabajo](../../review-and-approve-work/manage-approvals/approving-work.md).\
   >Por ejemplo, el usuario A pertenece al Grupo A. El administrador de Workfront ha restringido los derechos de acceso del Grupo A, de modo que los usuarios de este grupo no pueden ver las tareas dentro de Workfront. Si se delega una solicitud de aprobación de tarea al Usuario A, este no podrá ver la tarea a la que está asociada la aprobación. Sin embargo, el Usuario A puede aprobar o rechazar la solicitud de aprobación desde la página de inicio.
 
   Para obtener información acerca de cómo el administrador de Workfront puede restringir el acceso a los tipos de objeto en la Configuración, consulte  [Crear o modificar niveles de acceso personalizados](../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md). 
@@ -110,6 +113,35 @@ Una vez cancelada o detenida la delegación de aprobación, el usuario designado
 * Sigue teniendo acceso de visualización de los elementos de trabajo\
   Los usuarios a los que se les ha concedido el acceso de Vista a objetos a través de una delegación de aprobación conservan ese acceso de Vista incluso después de que la delegación de aprobación se detenga o se recupere. Para eliminar el acceso de visualización a cualquier objeto al que el usuario tuviera acceso durante el tiempo en que se delegaban las aprobaciones, debe ir al objeto y eliminar los derechos de acceso directamente del objeto.
 
+<div class="preview">
+
+## Comprender el acceso de los usuarios a las aprobaciones de documentos delegados en Vista previa
+
+Durante el periodo de delegación, el usuario en el que delega puede hacer lo siguiente para las aprobaciones de documentos:
+
+* Tome decisiones sobre las solicitudes existentes de aprobación y revisión de documentos que se le hayan asignado, incluidas las solicitudes sobre las que ya haya tomado una decisión.
+* Tome decisiones sobre las nuevas solicitudes de aprobación y revisión de documentos que reciba durante el período de delegación.
+* Vea los documentos que están a la espera de su aprobación.
+* Realice acciones desde el widget Mis aprobaciones, la página de detalles del documento o el panel de resumen.
+
+Solo pueden realizar las acciones disponibles para su función:
+
+* Si usted es un aprobador, puede seleccionar Aprobar, Aprobar con cambios o Necesita trabajo.
+* Si es usted un revisor, puede seleccionar Revisión completa. No pueden tomar decisiones de aprobación sobre el documento.
+
+Las decisiones que toma el usuario cuentan como sus decisiones, por lo que las aprobaciones de documentos se siguen moviendo mientras no está. Cuando vuelva, puede revisar sus decisiones y cambiarlas o revocarlas si es necesario.
+
+En el flujo de trabajo de aprobación, las decisiones delegadas muestran ambos nombres, para que pueda ver quién tomó cada decisión en su nombre.
+
+Una vez detenida la delegación, el usuario al que ha delegado ya no podrá tomar ni cambiar decisiones sobre las aprobaciones de documentos, incluidas las revisiones que ya tenga abiertas. Mantienen el acceso de Ver a los documentos a los que recibieron acceso a través de la delegación. Para quitar este acceso, quítelo de cada documento.
+
+>[!IMPORTANT]
+>
+>Esto no se aplica a las aprobaciones de pruebas. Las aprobaciones de prueba no se pueden delegar y los usuarios que son aprobaciones de documento delegadas no tienen acceso a las aprobaciones de prueba.
+
+
+</div>
+
 ## Delegar sus aprobaciones a otro usuario {#delegate-your-approvals-to-another-user}
 
 Puede delegar los siguientes tipos de aprobaciones, independientemente de cómo se le haya asignado la aprobación (ya sea directamente a usted, a un equipo del que sea miembro o a su función):
@@ -117,16 +149,18 @@ Puede delegar los siguientes tipos de aprobaciones, independientemente de cómo 
 * Aprobaciones de proyecto
 * Aprobaciones de tarea
 * Aprobaciones de problema
+* <span class="preview">Aprobaciones de documentos</span>
 
-No puede delegar aprobaciones de hojas de horas, documentos o pruebas.
+No puede delegar aprobaciones de hojas de horas, documentos o pruebas. <span class="preview">En el entorno de vista previa, ahora puede delegar aprobaciones de documentos.</span>
 
 Tenga en cuenta lo siguiente al delegar aprobaciones:
 
 * Al delegar aprobaciones, se delegan todas las aprobaciones. No puede delegar solicitudes de aprobación individuales.
 * Puede delegar aprobaciones a un solo usuario; no puede delegarlas a varios usuarios al mismo tiempo.\
-  Todas las aprobaciones de todos los proyectos, tareas y problemas se delegan al usuario que designe.
+  Todas las aprobaciones de todos los proyectos, tareas, problemas y <span class="preview">documentos</span> se delegarán al usuario que usted designe.
 * Un máximo de 5 usuarios puede delegar aprobaciones al mismo usuario al mismo tiempo. En otras palabras, un solo usuario no puede designarse como aprobador temporal para más de 5 usuarios al mismo tiempo.
-* La actividad relativa a las aprobaciones se muestra en la pestaña Actualizaciones. Debe tener habilitada la opción Mostrar actualizaciones del sistema. Tanto el usuario que delega la aprobación como el usuario al que se delegan las aprobaciones reciben una notificación por correo electrónico en relación con la actividad de aprobación.
+* La actividad relacionada con las aprobaciones se muestra en la pestaña Updates > System activity. Tanto el usuario que delega la aprobación como el usuario al que se delegan las aprobaciones reciben una notificación por correo electrónico en relación con la actividad de aprobación.
+
 
 ### Delegar aprobaciones desde el área de Inicio
 
@@ -198,10 +232,11 @@ Solo puede ver los siguientes tipos de delegaciones de aprobación en el widget 
 * Aprobaciones de proyecto
 * Aprobaciones de tarea
 * Aprobaciones de problema
+* <span class="preview">Aprobaciones de documentos</span>
 
 Para ver aprobaciones delegadas:
 
 1. Haga clic en el **[!UICONTROL Menú principal]** ![icono del menú principal](assets/main-menu-icon.png) en la esquina superior derecha y, a continuación, haga clic en **[!UICONTROL Inicio]**.
 1. (Condicional) Haga clic en **Personalizar** para agregar el widget **Mis aprobaciones**.
 1. En el widget **Mis aprobaciones**, haga clic en el menú desplegable **Filtro** y luego haga clic en **Aprobaciones delegadas**.\
-   Todas las aprobaciones delegadas a usted se muestran en la lista.
+   Todas las aprobaciones delegadas a usted se muestran en la lista. <span class="preview">Las aprobaciones delegadas de documentos muestran el nombre del usuario que se las delegó.</span>

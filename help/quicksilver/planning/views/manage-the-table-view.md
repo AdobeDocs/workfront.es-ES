@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
-ht-degree: 46%
+source-wordcount: '4450'
+ht-degree: 45%
 ---
 # Administrar la vista de tabla
 
@@ -236,7 +236,7 @@ Añadir columnas a una vista es idéntico a añadir campos a un tipo de registro
 
 Puede añadir hasta 500 campos (o columnas) en una vista de tabla.
 
-1. Vaya a una página de tipo de registro y haga clic en una ficha de vista de tabla, o bien haga clic en **+ Vista** para añadir una nueva vista y, a continuación, elija **Tabla**.
+1. Vaya a una página de tipo de registro y haga clic en el nombre de una vista de tabla en el menú desplegable de vista, o agregue una nueva vista y, a continuación, elija **Tabla**.
 
 1. Empiece a añadir campos (o columnas), tal como se describe en el artículo [Crear campos](/help/quicksilver/planning/fields/create-fields.md).
 
@@ -328,7 +328,7 @@ Puede añadir hasta 500 campos (o columnas) en una vista de tabla.
 
 1. (Condicional) Según los tipos de campos que esté viendo, realice una de las siguientes acciones;
 
-   * Para los campos de número, moneda, porcentaje y fórmula con el formato de cualquiera de estos tipos de campo, expanda el menú desplegable de agregador en la parte inferior de las columnas <!--<span class="preview">or at the bottom of a grouping</span>--> y seleccione una de las siguientes opciones:
+   * Para los campos de número, moneda, porcentaje y fórmula con el formato de cualquiera de estos tipos de campo, expanda el menú desplegable de agregador en la parte inferior de las columnas y seleccione una de las siguientes opciones:
 
      * **SUM**: muestra el total de todas las celdas de la columna.
      * **MIN**: muestra el valor más bajo de todas las celdas de la columna.
@@ -362,7 +362,8 @@ Puede añadir hasta 500 campos (o columnas) en una vista de tabla.
      * Última modificación realizada por
      * ID de registro
    * Los campos de fórmula y los campos de búsqueda tienen los acumuladores que corresponden a su formato de campo.
-   * Los agregadores <!--column-level <span class="preview">or group-level</span>--> muestran los resultados al calcular todos los registros cargados en la pantalla y no todos los registros disponibles.
+   * <span class="preview"> Después de aplicar un agregador en la parte inferior de una columna, el agregador se aplica para todos los valores de columna (en la parte inferior de la tabla) y en la parte inferior de cada agrupación, si se aplica una agrupación. </span>
+   * Los agregadores de nivel de columna <span class="preview">o nivel de grupo</span> muestran los resultados al calcular todos los registros cargados en la pantalla y no todos los registros disponibles.
 
 
 
@@ -414,7 +415,7 @@ Puede tener hasta 50 000 registros (o filas) para un tipo de registro. <span cla
    >![Nuevo icono de comentario en la vista de tabla](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. (Opcional) Seleccione uno o varios registros o filas y, a continuación, arrastre y suelte el icono **controlador** ![Icono de controlador](assets/handle-icon.png) a la izquierda del registro para reordenar las filas.
+1. (Opcional) Si desea reordenar las filas, arrastre y suelte uno o varios registros o filas de Select **handle** icon ![Handle icon](assets/handle-icon.png) a la izquierda del registro.
 
    >[!NOTE]
    >
@@ -675,13 +676,12 @@ para añadir una agrupación:
 
    La agrupación se aplicará automáticamente a la tabla y los registros se mostrarán bajo la línea de separación de la agrupación.
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   Se muestran 500 registros de forma predeterminada. Puede haber más registros que pertenezcan a las agrupaciones visibles que no se hayan cargado de forma predeterminada. Continúe desplazándose para cargar todos los registros.
 
-    </div>
-    -->
+   </div>
+
 
 1. (Opcional) Haga clic en **Añadir condición** y repita los pasos anteriores para añadir hasta 3 agrupaciones.
 

@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 578d30796b90bde9123847cc231e1a7948de4d52
 workflow-type: tm+mt
-source-wordcount: '819'
-ht-degree: 10%
+source-wordcount: '952'
+ht-degree: 9%
 ---
 # Editar espacios de trabajo
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">La información de esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 
 {{planning-important-intro}}
@@ -185,6 +185,12 @@ Old:
    >No puede editar los espacios de trabajo en la ficha **Espacios de trabajo de ejemplo**. Se recomienda utilizar el paquete de plantillas de varios espacios de trabajo para crear espacios de trabajo similares a los de la pestaña Espacio de trabajo de muestra y editar los suyos propios. Para obtener más información, consulte [Creación de espacios de trabajo](/help/quicksilver/planning/architecture/create-workspaces.md).
 1. (Opcional) Haga clic en **Mostrar todo** para mostrar espacios de trabajo adicionales. El vínculo **Mostrar todo** solo se muestra cuando tiene más de dos filas de tarjetas de área de trabajo.
 1. (Opcional) Haga clic en **Mostrar menos** para limitar el número de espacios de trabajo que se muestran en la pantalla.
+1. <span class="preview"> (opcional y condicional) En la ficha **Espacios de trabajo en los que estoy**, pase el ratón sobre una tarjeta de área de trabajo, haga clic en el menú **Más** y, a continuación, haga clic en **Fijar**.</span>
+
+   <span class="preview">El área de trabajo está anclada en la parte superior de la pestaña. Todos los demás espacios de trabajo se muestran después de los espacios de trabajo anclados, en orden alfabético.</span>
+
+1. <span class="preview">(Opcional y condicional) Haga clic en el icono **Anclar** ![](assets/pin-icon.png) en un área de trabajo anclada o en el menú **Más** y, a continuación, **Desanclar** para quitar un área de trabajo del área anclada de áreas de trabajo en la parte superior de la pestaña.</span>
+
 1. Para editar un espacio de trabajo, realice una de las siguientes acciones:
 
    * Pase el ratón sobre la tarjeta del área de trabajo y luego haga clic en el menú **Más** ![Menú Más](assets/more-menu.png) en la esquina superior derecha de la tarjeta
@@ -210,7 +216,7 @@ Old:
 
    * Añada un nombre al espacio de trabajo. <!--did they add a label for this field?-->
    * **Descripción**: agrega información sobre el área de trabajo.
-   * Seleccione un icono para asociarlo al espacio de trabajo.
+   * Select muestra un icono para asociarlo al espacio de trabajo.
 
 1. Haga clic en **Guardar** para cerrar el cuadro Editar espacio de trabajo y aplicar los cambios.
 
@@ -227,7 +233,7 @@ Old:
 1. (Opcional) Para eliminar una sección de Workspace, haga lo siguiente:
 
    1. Pase el ratón sobre el nombre de una sección, luego haga clic en el menú **Más** ![Menú más](assets/more-menu.png) y, a continuación, haga clic en **Eliminar**. <!--add screen shot when UI is final?-->
-   1. Seleccione una nueva sección para mover todos los tipos de registros y haga clic en **Eliminar**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
+   1. Select una nueva sección para mover todos los tipos de registros a ella y, a continuación, haga clic en **Eliminar**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
 
       Todos los tipos de registro se mueven a la sección de selección y esta se elimina.
 

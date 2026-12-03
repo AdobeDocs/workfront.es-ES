@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
-ht-degree: 6%
+source-wordcount: '3468'
+ht-degree: 5%
 ---
 # Crear y administrar un formulario de solicitud en Planificación de Workfront de Adobe
 
@@ -171,6 +171,11 @@ Para crear un formulario de solicitud, debe completar los siguientes pasos:
    Se abre el cuadro **Crear formulario de solicitud**.
 
 1. En el cuadro **Crear formulario de solicitud**, actualice el nombre del formulario de solicitud. De manera predeterminada, el nombre del formulario es **Formulario sin título**. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. (Recomendado) Haga clic en el menú **Más** junto al nombre del formulario de solicitud y, a continuación, haga clic en **Cambiar nombre** para actualizar su nombre
+
+   O
+
+   <span class="preview">En el entorno de vista previa, haga clic dentro del campo nombre del formulario en el formulario de solicitud para actualizar el nombre.</span>
 1. (Opcional) Agregue una **Descripción** para el formulario de solicitud.
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
@@ -216,7 +221,7 @@ Para crear un formulario de solicitud, debe completar los siguientes pasos:
 
      * Haga clic en **Ordenar opciones A-Z** para ordenarlas automáticamente.
      * Arrastre y suelte las opciones o ordénelas manualmente.
-     * Haga clic en el icono **Configuración** ![Icono de configuración](assets/settings-icon.png) y, a continuación, **Seleccionar de forma predeterminada** para indicar qué opción es la predeterminada o **Ocultar opción** para ocultarla.
+     * Haga clic en el icono **Configuración** ![Icono de configuración](assets/settings-icon.png) y, a continuación, en **Select de forma predeterminada** para indicar qué opción es la predeterminada o en **Ocultar opción** para ocultarla.
 
    >[!TIP]
    >
@@ -273,7 +278,7 @@ Para obtener más información sobre cómo agregar aprobaciones, consulte [Agreg
 
 Las opciones de finalización permiten establecer si una solicitud se marca como completada cuando se crea el objeto solicitado o cuando se completa el objeto creado. El usuario define cuándo se completa el objeto en función de una condición especificada.
 
-Utilice la sección Permisos en el área Configuración de un formulario de solicitud para definir los permisos predeterminados de los solicitantes <!--and non-requestors--> para las solicitudes creadas con el formulario.
+Utilice la sección Permisos en el área Configuración de un formulario de solicitud para definir los permisos predeterminados de los solicitantes <span class="preview"> y los no solicitantes </span> para las solicitudes creadas con el formulario.
 
 Para configurar el formulario:
 
@@ -297,43 +302,51 @@ Para configurar el formulario:
 1. (Condicional) Si ha seleccionado que la solicitud se marque como completada cuando se complete el objeto solicitado, seleccione el campo y el valor que indica cuándo se completa el objeto. Por ejemplo, puede seleccionar el campo Estado y el valor Completar para completar la solicitud cuando el estado del objeto creado se establece en Completar.
 
 1. Haga clic en **Permisos** en el panel izquierdo para configurar los permisos que tendrán los usuarios en las solicitudes enviadas mediante este formulario de forma predeterminada. Los permisos que concede aquí surtirán efecto de inmediato para solicitudes futuras y no afectarán a las solicitudes existentes.
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> Seleccione el nivel de permiso para las solicitudes enviadas a este formulario para los usuarios que envían solicitudes mediante este formulario:
+1. <span class="preview">En la sección **Acceso de solicitante**,</span> Select muestra el nivel de permiso para las solicitudes enviadas a este formulario para los usuarios que envían solicitudes mediante este formulario:
 
    * **Ver**: todos los solicitantes pueden realizar comentarios en el formulario y compartirlo.
    * **Contribute**: todos los solicitantes pueden realizar comentarios en el formulario, compartirlo y editarlo.
    * **Administrar**: todos los solicitantes pueden realizar comentarios sobre el formulario, compartirlo, editarlo y eliminarlo. Este es el permiso predeterminado.
 
-1. (Opcional) <!--<span class="preview">In the **Requestor access** section,</span>--> Anule la selección de cualquiera de los permisos granulares para cada nivel de permisos con el fin de evitar que los solicitantes realicen las siguientes acciones:
+1. (Opcional) <span class="preview">En la sección **Acceso de solicitante**,</span> Anule la selección de cualquiera de los permisos granulares para cada nivel de permiso con el fin de evitar que **cualquiera que envíe esta solicitud** realice las siguientes acciones:
 
    * Comentario
    * Compartir
    * Editar. No disponible para Ver.
    * Eliminar. No disponible para Contribute y Ver.
 
+     >[!TIP]
+     >
+     >El permiso granular que anule la selección aquí se atenuará al compartir la solicitud con esos usuarios desde la página de solicitud.
+
+1. <span class="preview">En la sección **Acceso de otros usuarios**, seleccione el nivel de permiso para las solicitudes enviadas a este formulario para **Todos los que están en este espacio de trabajo**: </span>
+
+   <div class="preview">
+
+   * **Sin acceso**: Ningún usuario del área de trabajo puede tener acceso a las solicitudes enviadas mediante este formulario.
+   * **Ver**: los usuarios de Workspace pueden realizar comentarios en el formulario y compartirlo. Este es el permiso predeterminado.
+   * **Contribute**: los usuarios de Workspace pueden realizar comentarios en el formulario, compartirlo y editarlo.
+   * **Administrar**: los usuarios de Workspace pueden realizar comentarios en el formulario, compartirlo, editarlo y eliminarlo.
+
+   </div>
+
+1. <span class="preview">(Opcional) En la lista de permisos posibles, anule la selección de cualquiera de los permisos granulares para cada nivel de permisos con el fin de evitar que los usuarios de Workspace realicen las siguientes acciones:</span>
+
+   <div class="preview">
+
+   * Comentario
+   * Compartir
+   * Editar. No disponible para Ver.
+   * Eliminar. No disponible para Contribute y Ver.
+
+   </div>
+
+1. <span class="preview"> Agregue personas, grupos, equipos y roles de compañías en el cuadro que se muestra en la parte inferior de esta sección, para indicar qué usuarios que no enviaron la solicitud tendrán los permisos especificados. </span>
+
+1. <span class="preview"> En el campo **Buscar personas, grupos, equipos, roles y compañías**, comience a agregar entidades y asígneles permisos de Ver, Contribuir o Administrar.</span>
    >[!TIP]
    >
-   >El permiso granular que anule la selección aquí se atenuará al compartir la solicitud con esos usuarios desde la página de solicitud.
-
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
+   ><span class="preview">El permiso granular que anula la selección aquí se atenuará al compartir la solicitud con esos usuarios desde la página de solicitud.</span>
 
 1. <span class="preview">Haga clic en **Rellenar formulario de IA** para configurar una solicitud personalizada al usar la funcionalidad **Rellenar formulario** al enviar solicitudes. </span>
 

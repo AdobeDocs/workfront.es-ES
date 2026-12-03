@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
-ht-degree: 39%
+source-wordcount: '1653'
+ht-degree: 32%
 ---
 # Administrar vistas de registros
 
-<!--
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >Algunos elementos de vista no estarán disponibles para todas las vistas.
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* Las vistas de registros están organizadas de forma predeterminada en las secciones siguientes:
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **Mis vistas**: Vistas que ha creado.
+  * **Vistas compartidas**: Vistas compartidas por otros usuarios.
+  * **Vistas del sistema**: vistas creadas por el sistema. Las vistas de sistema solo están disponibles para vistas de lista.
 
-    You cannot rename of modify default view sections. 
+  No se puede cambiar el nombre de las secciones de vista predeterminadas modificadas.
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* Puede crear secciones personalizadas para las vistas y mover las vistas o las vistas compartidas con usted a las secciones personalizadas. No puede mover las vistas del sistema a una vista personalizada.
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Similitudes y diferencias entre vistas de registros
 
@@ -284,6 +278,8 @@ En la tabla siguiente se muestran las similitudes y diferencias entre las vistas
 | Mostrar en pantalla completa | ✓ | ✓ | ✓ |  |
 | Creación de registros en la vista | ✓ | ✓ | ✓ | ✓ |
 | Desglose de registros por sus conexiones |          | ✓ |    |  |
+| Copiar o duplicar vista | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">Ver secciones personalizadas</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## Crear o editar vistas {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Para obtener información acerca de las vistas de lista, vea [Administrar la vis
    * Cronología
    * Calendario
 
-1. Elija un tipo de vista y luego haga clic en **Crear**. Se agrega una nueva vista al menú desplegable <!--<span class="preview">in the **My views** section</span>-->.
+1. Elija un tipo de vista y luego haga clic en **Crear**. Se ha agregado una nueva vista al menú desplegable <span class="preview">en la sección **Mis vistas**</span>.
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">Las vistas compartidas se enumeran en la sección **Vistas compartidas**. </span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Para obtener información acerca de las vistas de lista, vea [Administrar la vis
 
    ![Crear cuadro de vista](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">(Opcional) Desde una vista que haya creado o que se comparta con usted, pase el ratón sobre el nombre de la vista y haga clic en el menú **Más** ![Menú más](assets/more-menu.png) > **Mover a la sección** > elija una sección para mover la vista a otra sección</span>
+
+   <span class="preview">O</span>
+
+   <span class="preview">Haga clic en **Nueva sección** para crear una sección.</span>
+
+   <span class="preview">Se abre el cuadro **Nueva sección**.</span>
+
+1. <span class="preview">(Condicional) En el cuadro **Nueva sección**, agregue un nombre para la sección y, a continuación, haga clic en **Crear**.</span>
+
+   <span class="preview">![Nuevo cuadro de sección para vistas](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">La vista que seleccionó se coloca debajo de la nueva sección. Puede mover vistas entre secciones en cualquier momento.</span>
+
+   <span class="preview">Las secciones que cree solo serán visibles para usted. Otros usuarios pueden crear sus propias secciones.</span>
+
+1. <span class="preview">(Opcional) Pase el ratón sobre el nombre de una sección, haga clic en el menú **Más** ![Menú más](assets/more-menu.png) y, a continuación, haga clic en **Cambiar nombre** para cambiar el nombre de una sección.</span>
+
 1. (Opcional) Para editar una vista existente, haga clic en el menú desplegable a la derecha del nombre de la vista actual, luego escriba el nombre de una vista en el campo **Buscar** y presione Entrar en el teclado.
 
    >[!TIP]
@@ -382,7 +386,6 @@ Para obtener información acerca de las vistas de lista, vea [Administrar la vis
    La vista se muestra como una nueva pestaña. Las vistas se muestran en orden cronológico a partir del momento en que se crearon o compartieron con el usuario.
 1. (Opcional) Haga clic en el menú **Más** ![Más vistas del icono de acento circunflejo invertido](assets/more-caret-down-icon-views.png) junto a la última vista para mostrar todas las vistas del tipo de registro seleccionado.
 
-   Se muestran vistas adicionales en el menú **Más** después de la última pestaña de vista. El número al lado del menú **Más** muestra el número de vistas adicionales.
 1. (Opcional) Para cambiar el nombre de una vista una vez creada, haga clic en el menú desplegable de vista y, a continuación, haga clic en el menú **Más** ![Menú más](assets/more-menu.png) > **Cambiar nombre** para actualizar el nombre de la vista
 
    O

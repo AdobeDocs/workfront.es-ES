@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 4%
 ---
 # Enviar solicitudes de Planificación de Workfront de Adobe para crear registros
@@ -197,8 +197,12 @@ Al activar esta configuración, los formularios de solicitud de Workfront Planni
    >
    >* Tiene acceso para ver al menos un espacio de trabajo.
 
-1. Haga clic en **¿Qué solicitud desea enviar?** para abrir una lista de formularios de solicitud.
-1. Seleccione un formulario de solicitud de la lista o empiece a escribir su nombre y, a continuación, selecciónelo cuando aparezca en la lista.
+1. Haga clic dentro de **¿Qué solicitud desea enviar?** cuadro de diálogo para abrir una lista de formularios de solicitud
+
+   O
+
+   <span class="preview">En el entorno de vista previa, haga clic en **Solicitud** dentro del cuadro de conversación. </span>
+1. Select un formulario de solicitud de la lista o empiece a escribir su nombre y, a continuación, selecciónelo cuando aparezca en la lista.
 
    Se abrirá una ventana con el nombre del formulario de solicitud en la parte superior.
 

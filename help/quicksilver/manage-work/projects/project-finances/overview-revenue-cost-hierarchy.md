@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # Resumen de la jerarquía de ingresos y costes
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
+
 
 {{ultimate-package}}
 
@@ -49,6 +54,21 @@ Para los cálculos de ingresos reales, las tarifas de facturación se basan en l
 >[!NOTE]
 >
 >Las asignaciones de tareas no están definidas con fechas en vigor. En su lugar, las asignaciones extraen las tasas aplicables del sistema, ya sea de una tarjeta de tasas, un perfil de usuario o una sustitución de nivel de asignación. Las fechas en vigor garantizan que la tasa correcta se aplique en función del tiempo de trabajo, pero no definen directamente las asignaciones.
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### Funciones del puesto efectivas por fecha para los usuarios
+
+Si un usuario tiene funciones de puesto en vigor por fecha, la tasa de funciones en las jerarquías de este artículo es la tasa de la función de puesto del usuario que es válida en la fecha del trabajo:
+
+* Para los costes e ingresos reales, Workfront utiliza la función de trabajo del usuario en la fecha en que se registraron las horas.
+* Para los costes e ingresos planificados, Workfront utiliza los roles del usuario en las fechas planificadas. Si las funciones del usuario cambian durante ese periodo, se obtiene el promedio de las tasas.
+
+Una tasa establecida directamente en el perfil del usuario siempre tiene prioridad sobre una tasa de rol. Para obtener información sobre cómo definir los roles por fecha, consulte [Editar el perfil de un usuario](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+
+</div>
 
 ## Resumen del rol de facturación
 

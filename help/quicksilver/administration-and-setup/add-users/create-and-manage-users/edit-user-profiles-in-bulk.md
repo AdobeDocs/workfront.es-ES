@@ -30,12 +30,15 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 8f0db359aea86d62fb75277fbad89deb80a8bea8
 workflow-type: tm+mt
-source-wordcount: '2612'
-ht-degree: 65%
+source-wordcount: '2675'
+ht-degree: 64%
 ---
 # Editar perfiles de usuario de forma masiva
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
+
 
 Puede editar las cuentas de usuario de forma masiva. Al editar usuarios de forma masiva, solo los campos que seleccione específicamente se actualizarán con la misma información para todos los usuarios seleccionados. Todos los demás campos que deje sin seleccionar permanecerán igual para cada usuario individual, aunque sean diferentes para cada usuario.
 
@@ -80,7 +83,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 {{step-1-to-users}}
 
-1. Seleccione más de un usuario y luego haga clic en el icono **Editar** ![Editar icono](assets/edit-icon.png).
+1. Select cuenta con más de un usuario y luego haz clic en el icono **Editar** ![Editar icono](assets/edit-icon.png).
 
 1. En el cuadro **Editar usuario**, cambie la información en cualquiera de las secciones y haga clic en **Guardar** en cualquier momento.
 
@@ -98,7 +101,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 ### Notificaciones
 
-Seleccione las notificaciones por correo electrónico que deben habilitarse para los usuarios.
+Select muestra las notificaciones por correo electrónico que deben habilitarse para los usuarios.
 
 Puede seleccionar notificaciones de resumen instantáneas y diarias. Todas las notificaciones de resumen diario se envían en algún momento después de la misma hora para todos los usuarios seleccionados.
 
@@ -108,7 +111,7 @@ Para obtener más información, consulte [Configurar notificaciones de los event
 
 * **El usuario está activo**: Habilite esta opción para indicar que los usuarios están activos. Los usuarios activos utilizan una licencia de Workfront. Al deshabilitar el campo, se desactiva a los usuarios y se impide que inicien sesión en Workfront.
 
-* **Nivel de acceso**: seleccione el nivel de acceso que desea asignar a estos usuarios. Todos los usuarios seleccionados tendrán el mismo nivel de acceso.
+* **Nivel de acceso**: Select el nivel de acceso que asignar a estos usuarios. Todos los usuarios seleccionados tendrán el mismo nivel de acceso.
 
   Al asignar un nivel de acceso a los usuarios, puede asignar un nivel igual o inferior al suyo propio. (Por ejemplo, si el nivel de acceso es Estándar, no puede asignar el nivel de acceso Administrador.)
 
@@ -141,7 +144,7 @@ Para obtener más información, consulte [Configurar notificaciones de los event
 * **Compañía**: la compañía de los usuarios. Los usuarios solo pueden asociarse con una compañía. Debe crear una compañía antes de poder asociarla a un usuario. En la lista solo se muestran las compañías activas. Para obtener información acerca de cómo crear compañías, consulte [Crear y editar compañías](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
 * **Equipo de inicio**: especifique el equipo de inicio de los usuarios. Los usuarios solo pueden tener un equipo de inicio.
 * **Otros equipos**: los usuarios pueden pertenecer a varios equipos.
-* **Grupo de inicio actual**: seleccione un grupo apropiado para asignar los usuarios. Esto proporciona a los usuarios la capacidad de acceder a los objetos compartidos con el grupo. También puede compartir plantillas de diseño con un grupo de inicio.
+* **Grupo de inicio actual**: Select dispone de un grupo apropiado para asignar los usuarios. Esto proporciona a los usuarios la capacidad de acceder a los objetos compartidos con el grupo. También puede compartir plantillas de diseño con un grupo de inicio.
 
   Este campo es obligatorio. Todos los usuarios deben estar asociados a un grupo de inicio. Si no selecciona uno, el grupo de inicio se asigna como grupo de inicio.
 
@@ -194,6 +197,8 @@ Para obtener más información, consulte [Configurar notificaciones de los event
 
   Para obtener más información sobre la configuración de usuarios con acceso de usuario administrativo, consulte [Conceder acceso a los usuarios](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
+  <div class="preview">Si los usuarios tienen funciones del puesto definidas por fecha, las fechas se conservan cuando edita a los usuarios de forma masiva. Para definir las funciones por fecha, edite el perfil del usuario. Para obtener más información, consulte <a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">Editar el perfil de un usuario</a>.</div>
+
 * (Condicional) Si ha seleccionado una o varias **Otras funciones**, se muestra el campo **Porcentaje de disponibilidad de FTE** para cada función. Especifique qué porcentaje de tiempo del horario de los usuarios se asigna a cada función. El valor predeterminado para el porcentaje de disponibilidad de FTE para las otras funciones es 0 %.
 
   Si otras funciones tienen una disponibilidad de FTE del 0 %, no se muestran en el Planificador de recursos, a menos que los usuarios estén asignados a tareas de estas funciones.
@@ -223,7 +228,7 @@ Para obtener más información, consulte [Configurar notificaciones de los event
   * Como usuario con una licencia estándar o de planificación y acceso para editar usuarios, solo puede ver perfiles de hojas de horas en el sistema. Para obtener más información sobre los perfiles de plantilla de horas de nivel de grupo, consulte [Crear, editar y asignar perfiles de plantilla de horas](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
 * **Tipo de hora predeterminado**: seleccione el tipo de hora predeterminado para los usuarios. Es el tipo de hora que se utiliza de forma predeterminada cuando los usuarios registran el tiempo.
-* **Tipos de horas disponibles**: seleccione los tipos de horas que deben estar disponibles para los usuarios. Estos tipos de horas son visibles en todas partes en Workfront, donde los usuarios pueden registrar la hora. Los usuarios solo pueden ver los tipos de horas que están habilitados en el nivel de proyecto y en el nivel de usuario. Para obtener más información acerca de los tipos de horas que están disponibles para los usuarios, consulte [Definición de tipos de horas y disponibilidad](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+* **Tipos de horas disponibles**: Select especifica los tipos de horas que deben estar disponibles para los usuarios. Estos tipos de horas son visibles en todas partes en Workfront, donde los usuarios pueden registrar la hora. Los usuarios solo pueden ver los tipos de horas que están habilitados en el nivel de proyecto y en el nivel de usuario. Para obtener más información acerca de los tipos de horas que están disponibles para los usuarios, consulte [Definición de tipos de horas y disponibilidad](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
 * **ETC**: Este es el equivalente a tiempo completo de los usuarios. Workfront utiliza este número para calcular la disponibilidad de los usuarios según el horario predeterminado sólo cuando las Preferencias de Gestión de Recursos del sistema están definidas en El Horario por Defecto.
 
   El valor de FTE indica la cantidad de tiempo que los usuarios pueden pasar en el trabajo. Esto incluye la sobrecarga, así como el tiempo empleado en el trabajo del proyecto. Por ejemplo, el tiempo empleado en reuniones o en formación también se incluye en el EJC.
@@ -279,6 +284,7 @@ Para obtener información sobre cómo crear formularios personalizados, consulte
 Escriba el comentario que desee enviar a los usuarios y al área de Actualizaciones de sus perfiles de usuario.
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -423,5 +429,6 @@ Escriba el comentario que desee enviar a los usuarios y al área de Actualizacio
      </tr> 
     </tbody> 
    </table>
+
 -->
 

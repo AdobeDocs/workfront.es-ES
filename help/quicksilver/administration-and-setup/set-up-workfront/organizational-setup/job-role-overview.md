@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 99%
+source-wordcount: '504'
+ht-degree: 86%
 ---
 # Información general sobre una función
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
+
 
 Una función representa una capacidad funcional o un conjunto de habilidades que un usuario podría desempeñar. En este artículo se describen los distintos usos de las funciones en [!DNL Adobe Workfront].
 
@@ -50,6 +55,9 @@ Para obtener más información sobre la administración de funciones, consulte l
 Puede utilizar las funciones para los siguientes fines:
 
 * Puede asociar un usuario con funciones para indicar las competencias que puede desempeñar. Puede asociar un usuario con varias funciones. Para obtener más información, consulte [Añadir usuarios](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) y [Editar el perfil de un usuario](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">Puede asignar a un usuario diferentes roles para diferentes periodos de tiempo. A continuación, Workfront utiliza la función que es válida en la fecha del trabajo cuando calcula los costes e ingresos. Para obtener más información, consulte [Editar el perfil de un usuario](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>
 * Debe asociar usuarios con funciones al usar las herramientas de administración de recursos de [!DNL Workfront]. En algunos casos, se trata de un requisito previo para administrar los recursos en [!DNL Workfront]. Para obtener más información, consulte [Introducción a la administración de recursos](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
 * Puede añadir funciones a conjuntos de recursos. Todos los usuarios asociados con las funciones añadidas pasan a formar parte del conjunto de recursos. Para obtener más información, consulte [Crear conjuntos de recursos](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * Puede utilizar las funciones como marcadores de posición para asignarlas a elementos de trabajo cuando aún no sepa quién puede completar el trabajo.

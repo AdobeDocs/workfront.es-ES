@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3314'
 ht-degree: 8%
 ---
 # Editar registros
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -191,13 +191,17 @@ Old:
   * [Editar un registro en la vista de calendario de un tipo de registro](#edit-a-record-in-the-calendar-view-of-a-record-type)
   * [Editar un registro en la vista de cronología de un tipo de registro](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* Los campos de texto y número de una sola línea se pueden configurar para que tengan valores únicos. Los valores duplicados se resaltan con una advertencia y no se guardan.
+
+  Se omiten los valores vacíos.
+
+  Los duplicados no se resaltan en la página Detalles del registro.
+
+  Para obtener más información, consulte [Crear campos](/help/quicksilver/planning/fields/create-fields.md).
 
 </div>
--->
 
 ## Editar registros
 
@@ -249,8 +253,6 @@ Para obtener más información, consulte [Crear registros](/help/quicksilver/pla
 
 1. Haga clic dentro de la fila de un registro para empezar a editar la información sobre el registro en línea.
 
-   ![Editar campo de párrafo de registro con vista de tabla de formato](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
    >[!TIP]
    >
    >  No puede editar la información de los siguientes campos, ya que son de solo lectura y Workfront los actualiza automáticamente:
@@ -267,13 +269,11 @@ Para obtener más información, consulte [Crear registros](/help/quicksilver/pla
    * Agregar una lista con viñetas
    * Añadir una lista numerada
 
-   <!--update screen shot at release of new rich test box and move it below the next step-->
-
    ![Barra de herramientas de texto enriquecido en el campo de párrafo](assets/rich-text-toolbar-on-paragraph-field.png)
 
-   <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+
+1. <span class="preview">(Opcional) Haga clic en el icono **Expandir editor** ![Expandir icono](assets/expand-icon.png) en la esquina superior derecha del cuadro de edición de texto enriquecido para ampliarlo, agregue los cambios y, a continuación, haga clic en **Guardar**.</span>
+
 
 1. (Opcional) Haga doble clic en un campo de registro conectado para agregar registros u objetos conectados a otro registro. Para obtener más información, consulte [Conectar registros](/help/quicksilver/planning/records/connect-records.md).
 1. Presione **Enter** en el teclado o haga clic fuera de una fila para guardar los cambios. Los cambios se guardan automáticamente. Un indicador **Guardado** aparece brevemente en la esquina superior derecha de la vista de tabla para mostrar que los cambios se han guardado.

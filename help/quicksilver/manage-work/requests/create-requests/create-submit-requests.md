@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
-ht-degree: 69%
+source-wordcount: '2953'
+ht-degree: 68%
 ---
 # Crear y enviar solicitudes
 
@@ -51,6 +51,10 @@ ht-degree: 69%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 En Adobe Workfront, el trabajo planificado se representa mediante proyectos y tareas. Sin embargo, es posible que se trabaje en un entorno en el que el trabajo no planificado, en forma de solicitudes, pueda llegar en cualquier momento. Workfront proporciona un flujo de trabajo para dar cabida a este tipo de entorno mediante el uso de colas de solicitudes.
 
@@ -158,7 +162,7 @@ Para crear una solicitud en la aplicación web de Workfront:
 
 {{step1-to-requests}}
 
-1. (Opcional y condicional) Seleccione la opción **Cambiar a una nueva experiencia** en la parte superior derecha de la pantalla.
+1. (Opcional y condicional) Select cambió el ajuste **Cambiar a una nueva experiencia** en la parte superior derecha de la pantalla.
 
 1. (Condicional) Si está usando la experiencia de solicitud heredada, haga clic en **Nueva solicitud** en la esquina superior derecha de la página.
 
@@ -169,13 +173,17 @@ Para crear una solicitud en la aplicación web de Workfront:
 
    Se abre el cuadro **Nueva solicitud**.
 
-1. (Condicional) Si ha cambiado a la nueva experiencia, seleccione una de las rutas o formularios de la cola de solicitudes de Workfront o haga clic en la barra de búsqueda.
+1. (Condicional) Si ha cambiado a la nueva experiencia, siga uno de estos procedimientos:
 
-   Al hacer clic en la barra de búsqueda, aparece una lista desplegable que muestra primero las colas y los formularios utilizados más recientemente. Seleccione uno de la lista o empiece a escribir y seleccione la cola o el formulario cuando aparezca.
+   * Select es una de las rutas o formularios de la cola de solicitudes de Workfront
+   * Haga clic en el cuadro de conversación en la parte superior de la página
+   * <span class="preview">En el entorno de vista previa, haga clic en **Solicitud** en el cuadro de conversación.</span>
 
-   >[!TIP]
-   >
-   >La lista incluye tanto colas de solicitud de Workfront como formularios de solicitud de Workfront Planning
+     Al hacer clic en el cuadro de conversación, aparece una lista desplegable que muestra primero las colas y los formularios utilizados más recientemente. Select uno de la lista o empiece a escribir y seleccione la cola o el formulario cuando aparezca.
+
+     >[!TIP]
+     >
+     >La lista incluye tanto las colas de solicitud de Workfront como los formularios de solicitud de Workfront Planning.
 
 1. (Condicional) Si ha cambiado a la nueva experiencia, seleccione los grupos de temas y los temas de la cola y continúe actualizando el formulario.
 

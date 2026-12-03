@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
-ht-degree: 69%
+source-wordcount: '2841'
+ht-degree: 68%
 ---
 # Añadir campos calculados a un formulario
 
@@ -64,6 +64,8 @@ Un campo personalizado calculado puede contener:
 >[!NOTE]
 >
 >Los cambios en un campo directo almacenan automáticamente en déclencheur una actualización del valor del campo calculado. (Los campos directos son campos disponibles en el Explorador de API de Workfront o campos personalizados en un formulario personalizado adjunto a un objeto). Los cambios realizados en una referencia o fórmula requieren que se recalculen manualmente los valores de los campos.
+
+<span class="preview">Para reutilizar una expresión en varios formularios personalizados, puede hacer referencia a una constante de fórmula en el cálculo. Para obtener más información, vea [Crear y usar constantes de fórmula](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## Requisitos de acceso
 
@@ -106,8 +108,8 @@ Puede tener un cálculo diferente para el mismo campo en el nuevo formulario. Ma
 >Los cambios en las expresiones calculadas pueden hacer que el valor del campo en los objetos quede obsoleto. Para asegurarse de ver siempre el cálculo actualizado en estos campos, realice una de las siguientes acciones:
 >
 >* Después de guardar un objeto en el que haya editado datos en un formulario personalizado adjunto, haga clic en el icono **Más** ![Icono de Más](assets/more-icon.png) en la página principal del objeto y, a continuación, en **Volver a calcular expresiones personalizadas**.
->* Seleccione la opción **Volver a calcular expresiones personalizadas** al editar objetos de forma masiva.
->* Seleccione la opción Actualizar cálculos anteriores al editar un campo personalizado calculado en un formulario personalizado.
+>* Select usa la opción **Recalcular expresiones personalizadas** al editar objetos de forma masiva.
+>* Select utiliza la opción Actualizar cálculos anteriores al editar un campo personalizado calculado en un formulario personalizado.
 
 Para reutilizar un campo personalizado calculado existente:
 
@@ -189,7 +191,7 @@ Para reutilizar un campo personalizado calculado existente:
      </tr>
      <tr>
       <td>Marcar como favorito</td>
-      <td><span class="preview">Seleccione esta opción para que el campo aparezca como un campo Sugerido al crear filtros, vistas y agrupaciones en listas e informes, y en la parte superior de la biblioteca de campos en el diseñador de formularios.</span></td>
+      <td><span class="preview">Select utiliza esta opción para que el campo aparezca como un campo Sugerido al crear filtros, vistas y agrupaciones en listas e informes, y en la parte superior de la biblioteca de campos en el diseñador de formularios.</span></td>
      </tr>
      <tr>
       <td>Activo</td>
@@ -331,6 +333,8 @@ Para reutilizar un campo personalizado calculado existente:
       Expanda un nombre de objeto bajo **Campos** para ver todos los campos disponibles para ese objeto. La lista está limitada a 200 elementos. Si conoce el nombre del campo, puede buscarlo.
 
       También puede empezar a escribir una expresión o campo en el cuadro de texto grande y, a continuación, seleccionarlo cuando se muestre. Cada elemento se muestra con una &quot;F&quot; para el campo o una &quot;E&quot; para la expresión.
+
+      <span class="preview">Para insertar una expresión reutilizable, seleccione una constante de fórmula en la sección **Constantes de fórmula**. Para obtener más información, vea [Crear y usar constantes de fórmula](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
       Si escribe un paréntesis de apertura, el paréntesis de cierre se añade automáticamente.
 

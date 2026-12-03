@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3716'
+source-wordcount: '4290'
 ht-degree: 2%
 ---
 # Uso de listas mejoradas
@@ -151,10 +151,10 @@ En función de la lista mejorada que esté viendo, realice una de las siguientes
    * Divisa: Debe introducir la información en formato numérico precedido de un símbolo de divisa.
    * Fecha: utilice el calendario para seleccionar una fecha.
    * Fecha y hora: utilice el calendario para seleccionar una fecha y una hora.
-   * Lista desplegable de selección única o múltiple: seleccione una o varias opciones en un menú desplegable. Si se admite en una lista, puede crear nuevas opciones directamente desde la lista desplegable cuando no se encuentren resultados.
+   * Lista desplegable de selección única o múltiple: Select ofrece una o varias opciones en un menú desplegable. Si se admite en una lista, puede crear nuevas opciones directamente desde la lista desplegable cuando no se encuentren resultados.
    * Escriba el nombre de un objeto existente (por ejemplo, el nombre de un grupo o proyecto) y elija el nombre de la lista de sugerencias.
    * Párrafo: puede introducir varias líneas de información alfanumérica.
-   * Usuario asignado (uno o varios): seleccione uno o varios usuarios como el usuario asignado para el elemento de la lista.
+   * Usuario asignado (uno o varios): Select asigna uno o más usuarios como el usuario asignado para el elemento de lista.
    * Selector de color: elija un color en el selector o escriba un código como Hex o RGB.
 
    Los campos desplegables Usuario asignado, Selección única y Selección múltiple admiten los siguientes comandos de teclado:
@@ -188,7 +188,7 @@ En la lista:
 
 Puede utilizar la barra de acciones de una lista mejorada para editar los elementos de la lista. No todas las barras de acciones incluyen las mismas opciones. Además, es posible que algunas listas no le permitan seleccionar elementos y que la barra de acciones no esté disponible.
 
-1. Active la casilla de verificación situada junto a un elemento de una lista mejorada.
+1. Select activa la casilla de verificación situada junto a un elemento de una lista mejorada.
 
    La barra de acciones aparece en la parte inferior de la pantalla.
 
@@ -249,7 +249,7 @@ Algunas columnas permiten guardar un nombre personalizado para el título de la 
 
 1. Pase el ratón sobre la columna, luego haga clic en la flecha hacia abajo y seleccione **Rename**.
 
-   ![Seleccionar Cambiar nombre en la columna](assets/glist-rename-or-sort-column.png)
+   ![Cambiar nombre de Select en la columna](assets/glist-rename-or-sort-column.png)
 
 1. En el cuadro de diálogo **Cambiar nombre**, escriba el nombre de la columna en el campo **Etiqueta personalizada** y haga clic en **Guardar**.
 
@@ -366,7 +366,7 @@ En el menú desplegable **Vistas**, puede ver vistas organizadas en tres seccion
 
 Al compartir una vista, se incluyen todos los elementos de la vista (columnas, filtros y agrupaciones).
 
-También puede crear secciones personalizadas. Para obtener más información, consulte la sección [Crear secciones personalizadas para vistas](#create-custom-sections-for-views) de este artículo.
+<span class="preview">También puede crear secciones personalizadas. Para obtener más información, consulte la sección [Crear secciones personalizadas para vistas](#create-custom-sections-for-views) de este artículo.</span>
 
 Para compartir una vista:
 
@@ -389,15 +389,19 @@ Para compartir una vista:
 
 ### Copiar una vista
 
+Según el entorno que utilice para copiar una vista, realice una de las siguientes acciones, que se describen en las dos secciones siguientes.
+
+#### Copiar una vista en el entorno de producción
+
 >[!NOTE]
 >
 >No todas las listas mejoradas tienen todos los elementos descritos en esta sección.
 
 Cuando se comparte con usted una vista para la que no tiene permiso de edición, puede copiarla y guardarla con un nombre nuevo. Primero debe realizar cambios en la vista para poder copiarla.
 
-1. En el menú desplegable Vistas, pase el ratón sobre la vista de **Vistas compartidas** en la que modificó la configuración de y que desea copiar. Haga clic en el menú **Más** ![Menú más](assets/more-icon.png) y luego haga clic en **Copiar con preferencias** .
+1. En el menú desplegable Vistas, pase el ratón sobre la vista de **Vistas compartidas** en la que modificó la configuración de y que desea copiar. Haga clic en el menú **Más** ![Menú más](assets/more-icon.png) y luego haga clic en **Copiar con preferencias**.
 
-   Se crea una nueva vista automáticamente. El nombre de la vista copiada sigue el siguiente patrón: `Original view name (copy)`y se muestra en la sección de vistas **Mis vistas**.
+   Se crea una nueva vista automáticamente. El nombre de la vista copiada sigue el patrón `Original view name (copy)` y se muestra en la sección de vistas **Mis vistas**.
 
    Usted es el propietario de esta vista y puede cambiarle el nombre, editarla, compartirla o eliminarla. Si el propietario de la vista original quita el acceso compartido a esa vista, seguirá teniendo acceso a la vista que creó copiando el original compartido.
 
@@ -405,14 +409,53 @@ Cuando se comparte con usted una vista para la que no tiene permiso de edición,
    >
    >La opción **Copiar con preferencias** solo está disponible si ha realizado cambios en una vista que se compartió con usted.
 
+<div class="preview">
+
+#### Copiar una vista en el entorno de vista previa
+
+>[!NOTE]
+>
+>No todas las listas mejoradas tienen todos los elementos descritos en esta sección.
+
+Existen dos formas de copiar una vista:
+
+* Copiar una vista con su configuración original. Esta opción de copia está disponible para las vistas que administra en la sección **Mis vistas**, así como para las vistas que no tiene permiso para editar, como las vistas del sistema y las vistas que se compartieron con usted.
+
+  Esta opción quita cualquier configuración que haya cambiado en la vista y copia la configuración original.
+
+* Copie una vista que haya modificado. Esta opción de copia está disponible para vistas que no tiene permiso para editar, como las vistas del sistema y las vistas que se compartieron con usted.
+
+  Esta opción copia todas las modificaciones realizadas en la configuración de la vista.
+
+Para copiar una vista con su configuración original:
+
+1. En el menú desplegable Vistas, pase el ratón sobre la vista de **Vistas del sistema**, **Vistas compartidas** o **Mis vistas** que quiera copiar, haga clic en el menú **Más** ![Menú más](assets/more-icon.png) y luego haga clic en **Copiar**.
+
+   Se crea una nueva vista automáticamente. El nombre de la vista copiada sigue el patrón `Original view name (copy)` y se muestra en la sección de vistas **Mis vistas**.
+
+   Usted es el propietario de esta vista y puede cambiarle el nombre, editarla, compartirla o eliminarla. Si la vista original se compartió con usted y su propietario quita el acceso compartido a esa vista, seguirá teniendo acceso a la vista que creó copiando la vista original.
+
+   >[!NOTE]
+   >
+   >La opción **Copiar** está disponible en todas las vistas.
+
+Para copiar una vista con las modificaciones:
+
+1. En el menú desplegable Vistas, pase el ratón sobre la vista de **Vistas del sistema** o **Vistas compartidas** en la que modificó la configuración de y que desea copiar. Haga clic en el menú **Más** ![Menú más](assets/more-icon.png) y luego en **Copiar con mis cambios**.
+
+   Se crea una nueva vista automáticamente. El nombre de la vista copiada sigue el patrón `Original view name (copy)` y se muestra en la sección de vistas **Mis vistas**.
+
+   Usted es el propietario de esta vista y puede cambiarle el nombre, editarla, compartirla o eliminarla. Si el propietario de la vista original quita el acceso compartido a esa vista, seguirá teniendo acceso a la vista que creó copiando la original.
+
+   >[!NOTE]
+   >
+   >La opción **Copiar con mis cambios** solo está disponible si ha realizado cambios en una vista del sistema o en una vista que se compartió con usted.
+
+</div>
+
 <!--
-At release, replace "Copy a view" section above with this:
-
+Old info - replaced - Dec 3, 2026: 
 ### Copy a view
-
-Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
-
-#### Copy a view in the Production environment
 
 >[!NOTE]
 >
@@ -420,61 +463,17 @@ Depending on which environment you use to copy a view, do one of the following a
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
    You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
 
    >[!NOTE]
    >
-   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
-
-<div class="preview">
-
-#### Copy a view in the Preview environment
-
->[!NOTE]
->
->Not all enhanced lists have all the elements described in this section.
-
-There are two ways to copy a view:
-
-* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option removes any settings that you changed in the view and copies the original settings.
-
-* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option copies all modifications that you have made to the view settings.
-
-To copy a view with its original settings:
-
-1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy** option is available on all views.
-
-To copy a view with your modifications:
-
-1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
-
-</div>
-
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
 -->
+
 
 ### Restablecer una vista
 
@@ -550,8 +549,8 @@ Los filtros le ayudan a reducir la cantidad de información que se muestra en la
 
 1. Haga clic en **Filtro** sobre la lista.
 1. En el cuadro Filtro, haga clic en **Agregar condición**.
-1. Seleccione un campo por el que filtrar.
-1. Seleccione un modificador de filtro, como &quot;Es cualquiera de&quot;, &quot;No es ninguno de&quot;, &quot;Es anterior a&quot; o &quot;Es posterior a&quot;. Las opciones del modificador son diferentes según el tipo de campo por el que esté filtrando.
+1. Select muestra un campo por el que filtrar.
+1. Select usa un modificador de filtro, como &quot;Es cualquiera de&quot;, &quot;No es ninguno de&quot;, &quot;Es antes de&quot; o &quot;Es después de&quot;. Las opciones del modificador son diferentes según el tipo de campo por el que esté filtrando.
 
    <!--
 
@@ -572,7 +571,7 @@ Los filtros le ayudan a reducir la cantidad de información que se muestra en la
 
    -->
 
-1. Seleccione el valor o los valores del campo. Según el tipo de campo por el que filtre, se le puede pedir que seleccione el elemento de una lista, lo busque o utilice un calendario para seleccionar un intervalo de fechas.
+1. Select muestra el valor o los valores del campo. Según el tipo de campo por el que filtre, se le puede pedir que seleccione el elemento de una lista, lo busque o utilice un calendario para seleccionar un intervalo de fechas.
 
    ![Filtrar en listas mejoradas](assets/glist-filter-with-options.png)
 
@@ -613,9 +612,9 @@ Las agrupaciones separan los objetos de la lista en áreas basadas en criterios 
 Workfront proporciona un número limitado de agrupaciones predefinidas y no puede modificarlas.
 
 1. Haga clic en **Agrupación** sobre la lista.
-1. Seleccione una agrupación para organizar la lista.
+1. Select crea una agrupación para organizar la lista.
 
-   ![Seleccionar una agrupación](assets/glist-grouping-choose-a-group-by.png)
+   ![Select es una agrupación](assets/glist-grouping-choose-a-group-by.png)
 
 1. Haga clic en **Contraer todo** para mostrar la lista con todas las agrupaciones contraídas. La opción predeterminada es mostrar la lista con todas las agrupaciones expandidas.<!--Delete this line at January release-->
 1. Cuando se aplique la agrupación, puede volver a abrir las opciones de Agrupación para contraer o expandir todas las agrupaciones a la vez, cambiar la agrupación para agruparla por un campo diferente o borrar todas las agrupaciones.
@@ -683,40 +682,38 @@ Para ordenar columnas individuales:
 Puede exportar parte de la información de una lista mejorada a un archivo .CSV o de Excel.
 
 1. En una lista mejorada, haz clic en **Exportar** en la esquina superior derecha de la página.
-1. Seleccione una de las siguientes opciones:
+1. Select tiene una de las siguientes opciones:
 
    * CSV
    * XLSX
 1. Busque un lugar donde guardar el archivo y guárdelo.
 
-<!--
-
 <div class="preview">
 
-## Create custom sections for views
+## Creación de secciones personalizadas para vistas
 
 >[!NOTE]
 >
->Not all enhanced lists have all the elements described in this section.
+>No todas las listas mejoradas tienen todos los elementos descritos en esta sección.
 
-In addition to the default sections that list views are organized by, you can add custom sections.
+Además de las secciones predeterminadas por las que se organizan las vistas de lista, puede agregar secciones personalizadas.
 
-1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+1. (Opcional) Desde una vista que haya creado o que se comparta con usted, pase el ratón sobre el nombre de la vista y, a continuación, haga clic en el menú **Más** ![Menú más](assets/more-icon.png) > **Mover a la sección** > elija una sección para mover la vista a otra sección
 
-   Or
+   O
 
-   Click **New section** to create a section.
+   Haga clic en **Nueva sección** para crear una sección.
 
-   The **New section** box opens.
-1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+   Se abre el cuadro **Nueva sección**.
+1. (Condicional) En el cuadro **Nueva sección**, agregue un nombre para la sección y, a continuación, haga clic en **Crear**.
 
 
-   The view you selected is placed under the new section. You can move views between sections any time.
-   Sections you create are visible only to you. Other users can create their own sections.
+   La vista seleccionada se coloca debajo de la nueva sección. Puede mover vistas entre secciones en cualquier momento.
+   Las secciones que cree solo serán visibles para usted. Otros usuarios pueden crear sus propias secciones.
 
-1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+1. (Opcional) Pase el ratón sobre el nombre de una sección, haga clic en el menú **Más** ![Menú más](assets/more-icon.png) y, a continuación, haga clic en **Cambiar nombre** para cambiar el nombre de una sección.
 
 </div>
--->
+
 
 
