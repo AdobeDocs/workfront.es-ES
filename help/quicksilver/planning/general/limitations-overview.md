@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 29%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -80,7 +80,7 @@ En la tabla siguiente se muestran los límites de la cantidad de objetos que se 
 | <span class="preview">Número de campos de búsqueda de texto largo por tipo de registro</span> | 5 |
 | <span class="preview">Número de caracteres en el valor de una sola celda de campo de búsqueda de texto largo (en la vista de tabla)</span> | 50 000 caracteres |
 | <span class="preview">Número de espacios de trabajo en los que se puede importar un tipo de registro global en </span> | 100 |
-| <span class="preview">Número de campos que un tipo de registro global puede tener </span> | <span class="preview">500 en el espacio de trabajo original principal <br> 100 campos locales en todos los demás espacios de trabajo secundarios</span> |
+| <span class="preview">Número de campos que un tipo de registro global puede tener </span> | <span class="preview">500 en el área de trabajo original principal <br> 100 campos locales en un área de trabajo secundaria</span> |
 
 
 
