@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
+source-wordcount: '1589'
 ht-degree: 6%
 ---
 # Información general de registros de auditoría
@@ -80,6 +80,7 @@ En cada entrada de registro de auditoría se registran los campos siguientes:
 
 ## Tipos de registros de auditoría y las acciones que los almacenan en déclencheur
 
+* [Todos los tipos de registros](#all-log-types)
 * [Nivel de acceso](#access-level)
 * [Perfiles de empresa](#business-profiles)
 * [Reglas empresariales](#business-rules)
@@ -98,6 +99,20 @@ En cada entrada de registro de auditoría se registran los campos siguientes:
 * [Preferencias de tareas y problemas](#tasks-issues-preferences)
 * [Usuario](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### Todos los tipos de registros
+
+Los registros de auditoría registran lo siguiente:
+
+* Un inicio de sesión correcto
+* Un cierre de sesión explícito
+* Un evento de inicio de sesión con error procesado por Workfront, incluidos los eventos recibidos de su servicio de autenticación después de la incorporación de Adobe Admin Console.
+
+La cobertura depende del flujo de autenticación. Estos registros no son un registro completo de los intentos de autenticación fallidos de Adobe IMS o del proveedor de identidad externo, y no todas las caducidades o finalizaciones de sesión se registran necesariamente.
+
+Las entradas no distinguen entre la actividad del explorador y la actividad móvil y no representan necesariamente un nuevo inicio de sesión interactivo.
+
+Cuando un administrador de Workfront utiliza Iniciar sesión como, la entrada de auditoría de inicio de sesión resultante muestra Sistema en el campo Nombre de usuario en lugar del nombre de un usuario individual. La atribución del sistema también se utiliza para otros eventos de contexto del sistema y no identifica, por sí sola, una acción Iniciar sesión como.
 
 ### Nivel de acceso {#access-level}
 
@@ -277,21 +292,29 @@ El sistema genera una entrada de registro de auditoría de funciones de trabajo 
 
 Para obtener más información acerca de cómo configurar los roles, consulte [Crear y administrar los roles](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
-### Intento de inicio de sesión {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-El sistema genera una entrada de registro de auditoría de intento de inicio de sesión cuando un usuario realiza una de las siguientes acciones:
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* Inicia sesión, cierra la sesión o falla al intentar iniciar sesión en Workfront (en un explorador y en la aplicación móvil)
-* Inicia sesión, cierra la sesión o falla en un intento de inicio de sesión en cualquier integración de Workfront (como Workfront para Slack)
-* Inicia sesión o cierra sesión en la API de Workfront
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Inicio de sesión Los registros de intentos no registran cuándo un administrador de Workfront utiliza la función Iniciar sesión como.
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### Prioridad {#priority}
 

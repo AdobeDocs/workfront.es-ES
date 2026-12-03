@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 41%
 ---
 <!--
@@ -612,12 +612,12 @@ Los tipos de campo Divisa capturan información en un formato de número precedi
      * **Facturación**: si tienen **Ver tarifas de facturación**, pueden ver el campo; si tienen **Editar tarifas de facturación**, pueden editar los valores de campo.
      * **Costo**: si tienen **Ver tarifas de costo**, pueden ver el campo; si tienen **Editar tarifas de costo**, pueden editar los valores de campo.
 
-     >[!NOTE]
-     >
-     >Solo los campos de tipo Moneda requieren permisos para datos financieros. Para obtener más información, consulte [Conceder acceso a datos financieros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">Solo los campos de tipo Moneda requieren permisos para datos financieros. Para obtener más información, consulte [Conceder acceso a los datos financieros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
+
 
    * **Permitir números negativos**: seleccione esta opción si desea permitir valores de divisa negativos en este campo. Esta opción está desactivada de forma predeterminada.
    * **Acceso al campo**: indique los permisos que desea que tengan otros usuarios en este campo.
@@ -715,6 +715,9 @@ Para obtener más información, consulte [Información general sobre campos de f
      >[!WARNING]
      >
      >Si el resultado de la fórmula no coincide con el formato seleccionado, el campo mostrará un mensaje de error donde se muestra.
+
+1. &#x200B;
+   * Actualice el campo **Acceso al campo** para indicar los permisos que desea que tengan otros usuarios en este campo.
 
 1. Haga clic en **Crear**.
 

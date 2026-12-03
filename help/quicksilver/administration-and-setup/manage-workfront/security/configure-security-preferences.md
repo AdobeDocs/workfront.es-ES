@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
-ht-degree: 39%
+source-wordcount: '1642'
+ht-degree: 37%
 ---
 # Configurar preferencias del sistema
 
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -162,6 +164,10 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
       <td><p>Permite elegir si se fuerza a los usuarios a introducir información en los campos obligatorios al editar objetos por lotes.</p> <p>Si se selecciona esta opción, los campos obligatorios deben tener valores antes de guardarlos en el modo de edición por lotes. Si en el campo obligatorio falta un valor para al menos un objeto seleccionado en bloque, no se permite guardar.</p> <p>Cuando esta opción no está seleccionada, los campos obligatorios solo se aplican cuando un usuario modifica el campo. Si un campo no se modifica, se trata como opcional y no se valida.</p></td>
      </tr>
      <tr>
+      <td><span class="preview">Habilitar la lógica de visualización avanzada en la edición por lotes</span></td>
+      <td><span class="preview"><p>Permite aplicar lógica de visualización avanzada al editar objetos de forma masiva. (Tenga en cuenta que la opción solo se aplica a la lógica de visualización avanzada. Su organización debe estar en un paquete de Workflow Prime o superior para tener acceso a este tipo de lógica).</p> <p>Si se selecciona esta opción, se evalúa la lógica de visualización avanzada y se aplica durante la edición masiva de objetos. La visibilidad y el comportamiento de los campos se controlan dinámicamente en función de las reglas y condiciones configuradas.</p> <p>Cuando esta opción no está seleccionada, la lógica no se aplica a los campos de los objetos seleccionados por lotes.</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">Nivel de acceso para usuarios creados en Admin Console</td>
       <td>Permite elegir un nivel de acceso predeterminado para asignarlo automáticamente a los usuarios creados en Workfront a través de Adobe Admin Console. Si no establece un valor predeterminado, estos usuarios seguirán recibiendo un nivel de acceso de Colaborador o Solicitante. Los niveles de acceso Administrador del sistema y Usuario externo no están disponibles como predeterminados y esta opción no está disponible para organizaciones que tienen Workfront Planning como producto independiente.<p><b>NOTA</b>: no puede eliminar un nivel de acceso mientras esté establecido como predeterminado. Para eliminar el nivel de acceso predeterminado, seleccione primero un nivel de acceso predeterminado diferente.</p></td>
      </tr>
@@ -172,7 +178,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
       <ul><li><b>Predeterminado</b>: elige almacenamiento heredado de Workfront o almacenamiento en la nube de Adobe</li>
       <li><b>Permitir que los usuarios seleccionen el proveedor de almacenamiento</b>: Esto permite a los usuarios elegir entre los dos tipos de almacenamiento al crear objetos de Workfront.</li>
       <li><b>Se aplica a</b>: elija si la configuración predeterminada se aplica a toda la organización o a grupos específicos</li>
-      <li><b>Seleccionar portafolios para convertirlos al almacenamiento en la nube de Adobe</b>: seleccione portafolios que desee convertir automáticamente del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe. Los portafolios se convierten al guardar las Preferencias del sistema.</li></ul>     
+      <li><b>Portafolios de Select para convertirlos al almacenamiento en la nube de Adobe</b>: Portafolios de Select que le gustaría convertir automáticamente del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe. Los portafolios se convierten al guardar las Preferencias del sistema.</li></ul>     
     Para obtener más información sobre el almacenamiento en la nube de Adobe, consulte <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">Habilitar el almacenamiento en la nube de Adobe para su organización</a>.</td></tr>
     <tr> 
       <td role="rowheader">Seleccionar portafolios para convertir al almacenamiento en la nube de Adobe </td> 

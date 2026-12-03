@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 28%
 ---
 # Añadir reglas lógicas a formularios y campos personalizados
+
+{{preview-fast-release-general}}
 
 Las reglas lógicas permiten personalizar aún más los campos del formulario.
 
@@ -133,8 +135,8 @@ La lógica de visualización define qué campos personalizados aparecen en el fo
 1. Haga clic en **Formularios personalizados**.
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario. Al menos un campo de opción múltiple (botón de radio, menú desplegable o casilla de verificación) debe estar posicionado antes del campo objetivo que se mostrará.
-1. Seleccione el campo de destino y haga clic en **Agregar lógica**.
-1. Seleccione la ficha **Mostrar** en el generador de lógica.
+1. Select el campo de destino y haga clic en **Agregar lógica**.
+1. Select cambió la ficha **Mostrar** en el generador de lógica.
 1. Haga clic en **Agregar regla para mostrar**.
 
    ![Generador de lógica de visualización](assets/simple-display-logic1.png)
@@ -191,11 +193,15 @@ Con la siguiente condición, el campo KPI Vendido solo se vuelve visible cuando 
 1. Haga clic en **Formularios personalizados**.
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario.
-1. Seleccione el campo al que aplicar lógica y haga clic en **Agregar lógica**.
-1. Seleccione la ficha **Mostrar** en el generador de lógica.
+1. Select el campo al que aplicar la lógica y haga clic en **Agregar lógica**.
+1. Select cambió la ficha **Mostrar** en el generador de lógica.
 1. Activar **modo avanzado**.
 
    Esta opción podría activarse automáticamente para los tipos de campo que no admiten el modo simple de lógica de visualización.
+
+   >[!NOTE]
+   >
+   ><span class="preview">Si ya se aplicó la lógica de visualización básica al campo, la lógica básica existente se convierte automáticamente en una fórmula de lógica de visualización avanzada al activar el modo avanzado. No necesita volver a crear la lógica.</span>
 
    ![Modo avanzado para lógica de visualización](assets/advanced-display-logic-blank-editor.png)
 
@@ -217,7 +223,7 @@ La lógica de omisión define campos de formulario personalizados que se omiten 
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario. El campo de definición para la lógica de omisión debe ser un campo de selección múltiple (botón de opción, lista desplegable o casilla de verificación).
 1. Seleccione el campo de definición y haga clic en **Agregar lógica** en la parte inferior izquierda de la pantalla.
-1. Seleccione la ficha **Omitir** en el generador de lógica.
+1. Select cambió la ficha **Omitir** del generador de lógicas.
 1. Haga clic en **Agregar regla de omisión**.
 
    ![Omitir generador de lógica](assets/skip-logic1.png)
@@ -268,8 +274,8 @@ Cuando el formulario personalizado se adjunta a un proyecto y el estado del proy
 1. Haga clic en **Formularios personalizados**.
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario.
-1. Seleccione el campo al que aplicar lógica y haga clic en **Agregar lógica**.
-1. Seleccione la ficha **Valor predeterminado** en el generador de lógica.
+1. Select el campo al que aplicar la lógica y haga clic en **Agregar lógica**.
+1. Select cambió la ficha **Valor predeterminado** del generador de lógica.
 
    ![Generador de lógica de valor predeterminado](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ Para obtener más ejemplos de lógica de validación, consulte [Ejemplos de lóg
 1. Haga clic en **Formularios personalizados**.
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario.
-1. Seleccione el campo al que aplicar lógica y haga clic en **Agregar lógica**.
-1. Seleccione la ficha **Validación** en el generador de lógica.
+1. Select el campo al que aplicar la lógica y haga clic en **Agregar lógica**.
+1. Select usa la ficha **Validación** en el generador de lógica.
 
    ![Generador de lógica de validación](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. Haga clic en **Formularios personalizados**.
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario.
-1. Seleccione el campo al que aplicar lógica y haga clic en **Agregar lógica**.
-1. Seleccione la ficha **Formato** en el generador de lógica.
+1. Select el campo al que aplicar la lógica y haga clic en **Agregar lógica**.
+1. Select cambió la ficha **Formato** del generador de lógica.
 
    ![Generador de lógica de formato](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. Haga clic en **Formularios personalizados**.
 1. Cree un nuevo formulario personalizado o abra uno existente. Consulte [Crear un formulario personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obtener más información.
 1. Agregue campos al formulario según sea necesario.
-1. Seleccione el campo al que aplicar lógica y haga clic en **Agregar lógica**.
-1. Seleccione la ficha **Editabilidad** en el generador de lógica.
+1. Select el campo al que aplicar la lógica y haga clic en **Agregar lógica**.
+1. Select cambió la ficha **Editabilidad** del generador de lógicas.
 
    ![Generador de lógica de editabilidad](assets/editability-blank-editor.png)
 

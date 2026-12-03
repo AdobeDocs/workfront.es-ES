@@ -6,12 +6,18 @@ description: Como administrador de Adobe Workfront, puede configurar los colabor
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: c95c5a71a2706d4ddbf3e53a579b348bd072a04e
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 8%
+source-wordcount: '721'
+ht-degree: 4%
 ---
 # Configuración de colaboradores de IA pregenerados
+
+<!--
+becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
+-->
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
 ## Información general
 
@@ -31,7 +37,7 @@ Para obtener más información acerca de los agentes de trabajo y otros tipos de
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] paquete</td> 
-   <td><p>Seleccionar, Prime o Ultimate</p></td> 
+   <td><p>Select, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licencia</td> 
@@ -48,15 +54,31 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 +++
 
+<!--
+becky check me: Updated the steps below for the new Add Collaborator page. Confirm that the Adobe Native cards and the Ready to use toggles are how an administrator turns on a prebuilt collaborator, and confirm the Ready to use list.
+-->
+
 ## Requisitos previos
 
 Su organización debe tener Adobe CX Coworker habilitado. Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 ## Configuración de un colaborador de IA creado previamente
 
+### En el entorno de producción
+
 Puede configurar un colaborador de IA creado previamente al configurar un agente de trabajo. En el área **Elegir el origen del agente**, seleccione **Adobe Native** y, a continuación, seleccione el Collaborator generado previamente que desee utilizar en la lista siguiente.
 
-Para ver los pasos completos, consulte [Configurar un agente de trabajo en Workfront](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
+Para ver los pasos completos, consulte [Configurar un agente de trabajo en el entorno de producción](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
+
+### En el entorno de vista previa
+
+<div class="preview">
+
+Activa un colaborador de IA creado previamente desde la página **Agregar colaborador**. En **Colaboradores nativos de Adobe**, haga clic en el colaborador que desee configurar, como **Coordinador de admisión** o **CX Coworker**. Algunos colaboradores creados previamente se enumeran en **Listo para usar**, donde se activan mediante un conmutador.
+
+Para ver los pasos de las áreas Detalles y Déclencheur, consulte [Configuración de un colaborador en el entorno de vista previa](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
+
+</div>
 
 Una vez configurado el Collaborator, los usuarios podrán asignarlo a tareas o problemas. Para obtener más información, vea [Usar agentes de trabajo](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
 
@@ -77,38 +99,47 @@ El coordinador de admisión comprueba los detalles, los formularios personalizad
 >Puede asignar el coordinador de admisión a una regla de enrutamiento cuando se cree la regla, pero no puede asignarla posteriormente.
 
 <!--
-### Context Carrier {#context-carrier}
+becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
+1. The four collaborators and their descriptions. The descriptions come from the Add Collaborator page cards, combined with earlier source descriptions.
+2. The Requirement lines. They came from earlier sources (Context Carrier, Production Specialist, Version Comparer, Metadata Manager). Confirm they are still accurate.
+3. The Context Summarizer was called Context Carrier and Campaign Summarizer in earlier sources. Confirm that they are the same collaborator.
+4. The steps for turning on and using each collaborator are not documented yet (the previous "Steps to be added" placeholders were removed from the visible text). The only information is that you turn each one on with a toggle on the Add Collaborator page.
+5. Whether more Ready to use collaborators display below the screenshot, such as the Resource PTO Detector (still commented out below).
+-->
 
-The Context Carrier keeps brief information flowing downstream so that context doesn't get scattered. It helps campaign managers and project managers keep the project team current without writing reports.
+## Preparado para usar los colaboradores de IA
 
-Requirements: A Workfront project and a Workfront Planning project must be connected to a Planning record. The Context Carrier must be triggered to run.
+<div class="preview">
 
-Steps to be added.
+Los siguientes colaboradores de IA están listos para usar. En la página **Agregar colaborador**, en el área **Listo para usar**, active la opción para el colaborador que desee usar.
 
-### Production Specialist {#production-specialist}
+### Resumen de contexto {#context-summarizer}
 
-The Production Specialist produces images in every size you need, so designers don't have to resize them manually.
+El resumen de contexto resume una campaña y publica el resumen como una actualización de sus proyectos conectados. Mantiene información breve fluyendo río abajo para que el contexto no se disperse. Ayuda a los administradores de campaña y de proyecto a mantener al equipo de proyecto actualizado sin tener que escribir informes.
 
-Requirement: Users must assign the Production Specialist to a task or issue.
+Requisitos: Un proyecto de Workfront y un proyecto de Workfront Planning deben estar conectados a un registro de Planning. El generador de resumen de contexto debe activarse para ejecutarse.
 
-Steps to be added.
+### Especialista en producción {#production-specialist}
 
-### Version Comparer {#version-comparer}
+El especialista en producción produce imágenes en todos los tamaños que necesite, por lo que los diseñadores no tienen que cambiar su tamaño manualmente. Crea versiones cambiadas de tamaño en las listas de tareas y tareas antes de cargarlas.
 
-The Version Comparer compares versions of a document so project teams can move content faster instead of spotting differences by hand.
+Requisito: los usuarios deben asignar el especialista en producción a una tarea o un problema.
 
-Requirement: The document must have more than one version.
+### Comparador de versiones {#version-comparer}
 
-Steps to be added.
+El comparador de versiones compara dos versiones de un documento para que los equipos de proyecto puedan mover el contenido más rápido en lugar de ver las diferencias a mano. Comenta con un breve resumen de lo que ha cambiado.
 
-### Metadata Manager {#metadata-manager}
+Requisito: el documento debe tener más de una versión.
 
-The Metadata Manager helps marketing teams find, tag, and label documents while work is in progress instead of later in the process.
+### Administrador de metadatos {#metadata-manager}
 
-Requirement: The Metadata Manager is available when you upload a document. Users must trigger it from the toolbar.
+El administrador de metadatos ayuda a los equipos de marketing a encontrar, etiquetar y etiquetar documentos mientras el trabajo está en curso en lugar de más adelante en el proceso. Sugiere metadatos de imagen en los que se pueden buscar y pregunta antes de aplicarlos.
 
-Steps to be added.
+Requisito: el administrador de metadatos está disponible al cargar un documento. Los usuarios deben almacenarlo en déclencheur desde la barra de herramientas.
 
+</div>
+
+<!--
 ### Resource PTO Detector {#resource-pto-detector}
 
 The Resource PTO Detector helps project teams make sure delivery isn't affected by time off, by identifying tasks assigned to people who are out of office.
@@ -116,8 +147,4 @@ The Resource PTO Detector helps project teams make sure delivery isn't affected 
 Requirements: Tasks must be assigned, and PTO must be logged in Workfront.
 
 Steps to be added.
-
-### Campaign Summarizer {#campaign-summarizer}
-
-Description and steps to be added.
 -->
