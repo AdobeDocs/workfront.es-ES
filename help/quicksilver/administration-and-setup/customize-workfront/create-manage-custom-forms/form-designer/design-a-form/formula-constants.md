@@ -95,14 +95,14 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 >**Ejemplo:** La constante de fórmula siguiente calcula el número de días entre la fecha de inicio planeada de un proyecto y una fecha de lanzamiento personalizada.
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">Nombre</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">Expresión</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">Descripción</td><td>Calcula el número de días entre la fecha de inicio planificada y la fecha de lanzamiento.</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">Nombre</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">Expresión</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">Descripción</td><td>Calcula el número de días entre la fecha de inicio planificada y la fecha de lanzamiento.</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >Esta expresión combina un campo nativo (`plannedStartDate`) y un campo personalizado (`releaseDate`).
 
