@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
+source-wordcount: '2723'
 ht-degree: 9%
 ---
 
@@ -211,8 +211,8 @@ Las mejoras de esta página están disponibles en el entorno de vista previa. Es
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Los calendarios de Planning y los eventos de cronología ya están disponibles a través del servidor MCP de Workfront</a></p>
-                <p>Ahora puede crear y administrar calendarios, festividades y eventos personalizados de Workfront Planning mediante las herramientas de calendario de Planning en el servidor MCP de Workfront.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nueva página Agregar colaborador para colaboradores de IA</a></p>
+                <p>Cuando agrega un colaborador de IA, la nueva página Agregar colaborador organiza los colaboradores personalizados, nativos de Adobe y listos para usar, y agrega un área de Déclencheur.</p>
             </td>
             <td><p>3 de diciembre de 2026</p></td>
             <td><p>17 de diciembre de 2026</p></td>
@@ -220,8 +220,17 @@ Las mejoras de esta página están disponibles en el entorno de vista previa. Es
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configuración del colaborador de IA creado previamente por el especialista en producción</a></p>
-                <p>Los administradores ahora pueden configurar el especialista en producción, un colaborador de IA creado previamente, como un agente de trabajo que produce imágenes en todos los tamaños que necesite.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nuevos colaboradores de IA pregenerados listos para usar</a></p>
+                <p>Ahora puede activar los colaboradores de IA creados previamente con el Administrador de metadatos, el especialista en producción, el Comparador de versiones y el Resumen de contexto desde la página Añadir colaborador.</p>
+            </td>
+            <td><p>3 de diciembre de 2026</p></td>
+            <td><p>17 de diciembre de 2026</p></td>
+            <td><p>21 de enero de 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Los calendarios de Planning y los eventos de cronología ya están disponibles a través del servidor MCP de Workfront</a></p>
+                <p>Ahora puede crear y administrar calendarios, festividades y eventos personalizados de Workfront Planning mediante las herramientas de calendario de Planning en el servidor MCP de Workfront.</p>
             </td>
             <td><p>3 de diciembre de 2026</p></td>
             <td><p>17 de diciembre de 2026</p></td>
@@ -693,7 +702,7 @@ El Visor de corrección de escritorio se ha actualizado a la versión 2.3.0. Est
 
 * Se ha actualizado el marco subyacente (Electron) a la última versión, que se ejecuta en la versión 156 de Chrome, para mejorar el rendimiento y la seguridad.
 
-Para obtener información sobre cómo descargar y actualizar el Visor de corrección de escritorio, consulte [Actualizar el Visor de corrección de escritorio](https://experienceleague.adobe.com/es/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Para obtener información sobre cómo descargar y actualizar el Visor de corrección de escritorio, consulte [Actualizar el Visor de corrección de escritorio](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Anuncios
 
@@ -704,7 +713,7 @@ Para obtener información sobre cómo descargar y actualizar el Visor de correcc
 >Vista previa: 12 de noviembre de 2026
 >Versión rápida de producción: 12 de noviembre de 2026
 >Producción para todos: 12 de noviembre de 2026
->[!BADGE Versión simultánea &#x200B;]{type=Neutral}
+>[!BADGE Versión simultánea ]{type=Neutral}
 
 >[!NOTE]
 >
@@ -750,7 +759,7 @@ Para obtener información sobre las tasas de rol, consulte [Crear y administrar 
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=es).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
