@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
-ht-degree: 37%
+source-wordcount: '1085'
+ht-degree: 32%
 ---
 # Configuración de tipos de cambio
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -96,7 +98,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 1. Haga clic en **Agregar** para agregar la nueva moneda y su tipo de cambio.
 1. (Opcional) Para cambiar la divisa base (predeterminada), realice una de las siguientes acciones:
 
-   * Seleccione la casilla de verificación situada junto al nombre de la moneda y seleccione **Establecer como predeterminado** en la barra de acciones de la parte inferior de la pantalla.
+   * Select activa la casilla de verificación situada junto al nombre de la divisa y selecciona **Establecer como predeterminado** en la barra de acciones de la parte inferior de la pantalla.
    * Pase el ratón sobre el nombre de la moneda y haga clic en el menú **Más** que aparece. A continuación, seleccione **Establecer como predeterminado**.
 
      La nueva moneda predeterminada se actualiza con el icono ![Icono de moneda predeterminado](assets/default-icon.png).
@@ -105,7 +107,13 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
      >
      >La moneda predeterminada siempre aparece primero en la lista, independientemente de cómo esté ordenada.
 
-1. (Opcional) Para eliminar una moneda, seleccione la casilla de verificación situada junto al nombre de la moneda y seleccione **Eliminar** en la barra de acciones de la parte inferior de la pantalla. No puede eliminar la moneda predeterminada.
+1. <span class="preview">(Opcional) Para desactivar el uso de una divisa en los tipos de cambio, active la casilla de verificación situada junto al nombre de la divisa, seleccione **Desactivar** en la barra de acciones de la parte inferior de la pantalla y haga clic en **Desactivar** en el cuadro de confirmación. No puede desactivar la moneda predeterminada.</span>
+
+   <span class="preview">Al desactivar una moneda en lugar de eliminarla, podrá volver a activarla más tarde. Las monedas desactivadas no se muestran en las listas y no se puede establecer una moneda desactivada como predeterminada en un proyecto. Si un proyecto se establece con la moneda y la tasa de cambio antes de la desactivación, la moneda permanecerá en el proyecto.</span>
+
+   <span class="preview">Una moneda desactivada muestra la casilla **Activo** como desmarcada. Para volver a activar la moneda, selecciona la casilla de verificación que hay junto al nombre de la moneda, selecciona **Activar** en la barra de acciones de la parte inferior de la pantalla y haz clic en **Activar** en el cuadro de confirmación.</span>
+
+1. (Opcional) Para eliminar una moneda, seleccione la casilla de verificación situada junto al nombre de la moneda, seleccione **Eliminar** en la barra de acciones de la parte inferior de la pantalla y haga clic en **Eliminar** en el cuadro de confirmación. No puede eliminar la moneda predeterminada.
 
 ## Establecer fechas en vigor para los tipos de cambio de una divisa
 
@@ -122,7 +130,7 @@ Las fechas en vigor para los tipos de cambio de una divisa se configuran de modo
 {{step-1-to-setup}}
 
 1. Haga clic en **Preferencias del proyecto** > **Tasas de cambio**.
-1. Seleccione una moneda de la lista y haga clic en **Administrar fechas** en la barra de acciones.
+1. Escribe una divisa en la lista y haz clic en **Administrar fechas** en la barra de acciones.
 1. En el cuadro de diálogo **(nombre de moneda) tipos de cambio efectivos**, elija una **Fecha de finalización** para el tipo de cambio actual.
 
    O
