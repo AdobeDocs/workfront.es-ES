@@ -5,12 +5,14 @@ title: Creación de un informe de tabla dinámica en un panel de lienzo
 description: Puede agregar un informe de tabla dinámica a un panel de lienzo para ver los totales agregados de los datos en formato de tabla.
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 8%
+source-wordcount: '1588'
+ht-degree: 7%
 ---
 # Creación de un informe de tabla dinámica en un panel de lienzo
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -136,6 +138,12 @@ Hay muchas opciones de configuración disponibles para crear un informe de tabla
 
    1. Haga clic en **Agregar columna** y, a continuación, seleccione el campo que desee mostrar como columna en la tabla de desglose. Repita este proceso para cada columna que desee agregar.
 
+   1. <span class="preview">Configurar opciones de ordenación predeterminadas:</span>
+
+      1. <span class="preview">Para habilitar la ordenación de una columna, en la ficha **Columnas**, haga clic en el icono **Ordenar** ![Icono Ordenar](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Para establecer ascendente o descendente como predeterminado, haga clic en la ficha **Ordenar** cerca de la parte superior de la página y, a continuación, haga clic en el icono **Ascendente** ![Ascendente](assets/ascending-icon.png) o en el icono **Descendente** ![Descendente](assets/descending-icon.png) junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
+      1. <span class="preview">Para quitar la capacidad de ordenar por una columna, haga clic en la ficha **Ordenar** situada cerca de la parte superior de la página y, a continuación, haga clic en el **Eliminar** ![icono Ascendente](assets/delete.png) que aparece junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
+
 1. Haga clic en **Guardar** para crear el informe y agregarlo al tablero.
 
 ## Crear un ejemplo de informe de tabla dinámica
@@ -176,9 +184,9 @@ En esta sección, explicaremos los pasos para crear un informe de tabla dinámic
 1. Siga los pasos a continuación para configurar la sección **Filter**:
 
    1. En el panel izquierdo, haga clic en el icono **Filtro** ![Icono de filtro](assets/filter-icon.png).
-   1. Seleccione **Editar filtro** y luego **Agregar condición**.
+   1. Select **Editar filtro**, luego **Agregar condición**.
    1. Haga clic en el filtro de condición vacío y luego haga clic en **Elegir un campo**.
-   1. Seleccione **Estado**.
+   1. Select **Estado**.
    1. Cambie el operador a **Equal** y luego elija *in progress*.
 
 1. Siga los pasos a continuación para configurar la sección **Configuración de columna detallada**:

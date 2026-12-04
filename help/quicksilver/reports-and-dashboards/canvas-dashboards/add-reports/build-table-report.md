@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 12%
+source-wordcount: '1290'
+ht-degree: 11%
 ---
 # Generar un informe de tabla en un panel de control del lienzo
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -113,13 +115,18 @@ Hay muchas opciones de configuración disponibles para crear un informe de tabla
 
 1. Siga los pasos a continuación para configurar la sección **Generar tabla**:
 
-   1. En el panel izquierdo, haga clic en el icono **Columnas de tabla** ![Icono de crear tabla](assets/drilldown-column.png).
+1. En el panel izquierdo, haga clic en el icono **Columnas de tabla** ![Icono de crear tabla](assets/drilldown-column.png).
 
-   1. Haga clic en **Agregar columna** y, a continuación, seleccione el campo que desee mostrar como columna en la tabla. La columna aparece en la sección de vista previa de la derecha.
+   1. Agregar o quitar columnas:
 
+      1. Haga clic en **Agregar columna** y, a continuación, seleccione el campo que desee mostrar como columna en la tabla. La columna aparece en la sección de vista previa de la derecha.
+      1. Repita el paso anterior para cada columna que desee agregar.
 
+   1. <span class="preview">Configurar opciones de ordenación predeterminadas:</span>
 
-   1. Repita el paso anterior para cada columna que desee agregar.
+      1. <span class="preview">Para habilitar la ordenación de una columna, en la ficha **Columnas**, haga clic en el icono **Ordenar** ![Icono Ordenar](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Para establecer ascendente o descendente como predeterminado, haga clic en la ficha **Ordenar** cerca de la parte superior de la página y, a continuación, haga clic en el icono **Ascendente** ![Ascendente](assets/ascending-icon.png) o en el icono **Descendente** ![Descendente](assets/descending-icon.png) junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
+      1. <span class="preview">Para quitar la capacidad de ordenar por una columna, haga clic en la ficha **Ordenar** situada cerca de la parte superior de la página y, a continuación, haga clic en el **Eliminar** ![icono Ascendente](assets/delete.png) que aparece junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
 
 1. En el panel izquierdo, haga clic en el icono **Filtro** ![Icono de filtro](assets/filter-icon.png) y, a continuación, configure las condiciones que determinan qué datos se muestran.
 
@@ -200,7 +207,7 @@ Para obtener más información sobre ejemplos de informes de tabla, consulte [Cr
    1. En el panel izquierdo, haga clic en el icono **Filtrar** ![icono de ficha de filtro](assets/filter-tab.png).
    1. Haga clic en **Editar filtro** y luego en **Agregar condición**.
    1. Haga clic en el filtro de condición vacío y luego haga clic en **Elegir un campo**.
-   1. Seleccione **Estado**.
+   1. Select **Estado**.
    1. Cambie el operador a **Equal** y, a continuación, escriba _pending approval_ en el cuadro de texto.
       ![ejemplo de filtro de tabla de aprobación pendiente](assets/pending-approval-table-filter.png)
    1. (Opcional) Agregue filtros adicionales como se describe en la sección **Filtros opcionales** a continuación.

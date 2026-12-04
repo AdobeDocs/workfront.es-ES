@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
+source-wordcount: '493'
 ht-degree: 10%
 ---
 # Agrupar datos de informes en un panel de lienzo
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ En un informe de tabla, la agrupación organiza las filas del propio informe.
 
 1. Haga clic en **Agregar agrupación** y, a continuación, seleccione el campo por el que desee agrupar. La agrupación aparece en la vista previa a la derecha.
 
+1. <span class="preview">(Opcional) Para agrupar un campo de fecha por un período de tiempo específico, haga clic en **Agrupar por** y seleccione la opción que desee.</span>
+
 1. (Opcional) Repita el proceso para agregar más agrupaciones.
 
 ## Configurar agrupaciones de desglose en informes de gráficos y KPI
@@ -97,6 +101,8 @@ En los informes de gráficos y KPI, no se agrupa la visualización principal. En
 1. En el cuadro de diálogo **Configurar**, haga clic en el icono **Desglosar configuración de grupo** en el panel izquierdo.
 
 1. Haga clic en **Agregar agrupación** y, a continuación, seleccione el campo por el que desea agrupar la tabla de desglose.
+
+1. <span class="preview">(Opcional) Para agrupar un campo de fecha por un período de tiempo específico, haga clic en **Agrupar por** y seleccione la opción que desee.</span>
 
 ## Configuración de segmentos en un informe de tabla dinámica
 

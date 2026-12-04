@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
-ht-degree: 12%
+source-wordcount: '1425'
+ht-degree: 11%
 ---
 # Generar un informe de KPI en un panel de control de lienzo
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -117,7 +119,7 @@ Hay muchas opciones de configuración disponibles para crear un informe de KPI. 
 
    1. En el panel izquierdo, haga clic en el icono **Generar KPI** ![Generar icono de KPI](assets/build-kpi-icon.png).
 
-   1. Haga clic en **Seleccionar campo** y, a continuación, especifique el campo que desee agregar al informe.
+   1. Haga clic en **Campo de Select** y, a continuación, especifique el campo que desee agregar al informe.
 
    1. En el menú desplegable **Tipo de agregación**, seleccione cómo se acumulan los datos para generar el resultado de KPI. Las opciones de este campo varían en función del tipo de campo seleccionado en el paso anterior.
 
@@ -132,6 +134,12 @@ Hay muchas opciones de configuración disponibles para crear un informe de KPI. 
    1. (Opcional) Para actualizar cualquiera de las configuraciones de columna existentes, seleccione la columna que desee actualizar en la sección **Columnas actuales** y, a continuación, actualice la información que desee (por ejemplo: etiqueta, estado vinculado y reglas de formato).
 
    1. Haga clic en **Agregar columna** y, a continuación, seleccione el campo que desee mostrar como columna en la tabla. Repita este proceso para cada columna que desee agregar.
+
+   1. <span class="preview">Configurar opciones de ordenación predeterminadas:</span>
+
+      1. <span class="preview">Para habilitar la ordenación de una columna, en la ficha **Columnas**, haga clic en el icono **Ordenar** ![Icono Ordenar](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Para establecer ascendente o descendente como predeterminado, haga clic en la ficha **Ordenar** cerca de la parte superior de la página y, a continuación, haga clic en el icono **Ascendente** ![Ascendente](assets/ascending-icon.png) o en el icono **Descendente** ![Descendente](assets/descending-icon.png) junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
+      1. <span class="preview">Para quitar la capacidad de ordenar por una columna, haga clic en la ficha **Ordenar** situada cerca de la parte superior de la página y, a continuación, haga clic en el **Eliminar** ![icono Ascendente](assets/delete.png) que aparece junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
 
 1. En el panel izquierdo, haga clic en el icono **Configuración del grupo de desglose** ![Icono del grupo de desglose](assets/drilldown-group-icon.png) y, a continuación, agregue agrupaciones para la tabla de desglose.
 
@@ -166,11 +174,11 @@ Para obtener más información sobre ejemplos de informes KPI, consulte [Crear u
 
    1. En el panel izquierdo, haga clic en el **KPI de compilación** ![icono de KPI de compilación](assets/build-kpi-icon.png).
 
-   1. Haga clic en **Seleccionar campo**.
+   1. Haga clic en **campo Select**.
 
    1. Busque y seleccione la carpeta **Aprobación de documento**.
 
-   1. Seleccione **Estado**.
+   1. Select **Estado**.
 
    1. En el menú desplegable **Tipo de agregación**, seleccione **Recuento**.
 
@@ -178,7 +186,7 @@ Para obtener más información sobre ejemplos de informes KPI, consulte [Crear u
 
    1. En el panel izquierdo, haga clic en el icono **Filtro** ![Icono de filtro](assets/filter-icon.png).
 
-   1. Seleccione **Editar filtro**.
+   1. Select **Editar filtro**.
 
    1. Haga clic en **Agregar condición**.
 
