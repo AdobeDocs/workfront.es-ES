@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 98%
+source-wordcount: '651'
+ht-degree: 92%
 ---
 # Crear una prueba para este documento
 
@@ -88,7 +88,8 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
    >[!TIP]
    >
-   >Puede habilitar la configuración **Generar revisiones automáticamente al cargar documentos** en su perfil de usuario para automatizar este proceso. Para obtener más información, consulte [Configurar mis opciones](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+   >Puede habilitar la configuración **Generar revisiones automáticamente al cargar documentos** en su perfil de usuario para automatizar este proceso. Para obtener más información, consulte [Configurar mis opciones](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md). <br>
+   >Esta configuración no funciona si el documento se carga en una carpeta vinculada a Adobe Experience Manager Assets. Para obtener más información, consulte [Probar un recurso vinculado para Experience Manager Assets o Assets Essentials](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md).
 
 1. En la página **Nueva prueba** que aparece, puede
 
