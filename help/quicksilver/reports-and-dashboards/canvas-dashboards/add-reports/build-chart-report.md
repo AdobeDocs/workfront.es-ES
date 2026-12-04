@@ -23,12 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
-ht-degree: 9%
+source-wordcount: '1957'
+ht-degree: 8%
 ---
 # Creación de un informe de gráfico en un panel de control de lienzo
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -139,7 +141,7 @@ Hay muchas opciones de configuración disponibles para crear un informe de gráf
 1. (Opcional) Active **Ocultar eje**.
 1. (Opcional) Escriba un **Valor de línea de referencia** para establecer un objetivo o umbral en el gráfico.
 1. Elija **Tipo de línea** en el menú desplegable.
-1. Seleccione el botón **Actualizar campo** de la segunda sección y, a continuación, busque y seleccione el segundo campo que desee mostrar en el gráfico.
+1. Select usa el botón **Actualizar campo** de la segunda sección y, a continuación, busca y selecciona el segundo campo que deseas mostrar en el gráfico.
 
 
 ### Gráfico circular
@@ -188,13 +190,21 @@ Siga los pasos a continuación para configurar la sección **Configuración de c
 
 1. Haga clic en **Agregar columna** y, a continuación, seleccione el campo que desee mostrar como columna en la tabla. Repita este proceso para cada columna que desee agregar.
 
+1. <span class="preview">Configurar opciones de ordenación predeterminadas:</span>
+
+   1. <span class="preview">Para habilitar la ordenación de una columna, en la ficha **Columnas**, haga clic en el icono **Ordenar** ![Icono Ordenar](assets/add-sort-icon.png).</span>
+   1. <span class="preview">Para establecer ascendente o descendente como predeterminado, haga clic en la ficha **Ordenar** cerca de la parte superior de la página y, a continuación, haga clic en el icono **Ascendente** ![Ascendente](assets/ascending-icon.png) o en el icono **Descendente** ![Descendente](assets/descending-icon.png) junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
+   1. <span class="preview">Para quitar la capacidad de ordenar por una columna, haga clic en la ficha **Ordenar** situada cerca de la parte superior de la página y, a continuación, haga clic en el **Eliminar** ![icono Ascendente](assets/delete.png) que aparece junto a la columna que desee. La vista previa de tabla se actualiza para reflejar el nuevo orden de clasificación.</span>
+
 ### Configuración del grupo de desglose
 
-En el panel izquierdo, haga clic en el icono **Configuración de grupo de desglose** ![Configuración de grupo](assets/drilldown-group-icon.png) y, a continuación, agregue agrupaciones para la tabla de desglose.
+1. En el panel izquierdo, haga clic en el icono **Configuración de grupo de desglose** ![Configuración de grupo](assets/drilldown-group-icon.png) y, a continuación, agregue agrupaciones para la tabla de desglose.
 
-Para obtener más información, consulte [Configurar agrupaciones de desglose en informes de gráficos y KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) en [Agrupar datos de informes en un panel de lienzo](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+1. <span class="preview">(Opcional) Para agrupar un campo de fecha por un período de tiempo específico, haga clic en **Agrupar por** y seleccione la opción que desee.</span>
 
-Haga clic en **Guardar** para crear el informe y agregarlo al tablero.
+   Para obtener más información, consulte [Configurar agrupaciones de desglose en informes de gráficos y KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) en [Agrupar datos de informes en un panel de lienzo](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+
+1. Haga clic en **Guardar** para crear el informe y agregarlo al tablero.
 
 ## Crear un ejemplo de informe de gráfico
 
@@ -226,11 +236,11 @@ En esta sección, veremos los pasos para crear un gráfico de columnas que muest
 
    1. En la lista desplegable **Tipo de columna**, seleccione **Simple**.
 
-   1. Seleccione el botón **Actualizar campo** en la sección **Eje inferior (X)**, luego busque y seleccione el campo **Tarea** > **Proyecto** > **Propietario** > **Nombre**.
+   1. Select muestra el botón **Actualizar campo** en la sección **Eje inferior (X)**, luego busca y selecciona el campo **Tarea** > **Proyecto** > **Propietario** > **Nombre**.
 
       ![Actualizar campo](assets/bottom-x-axis.png)
 
-   1. Haga clic en el botón **Seleccionar campo** de la sección **Eje izquierdo (Y)**, a continuación, busque y seleccione el campo **Tarea** > **Nombre**.
+   1. Haga clic en el botón **Campo de Select** en la sección **Eje izquierdo (Y)**, a continuación, busque y seleccione el campo **Tarea** > **Nombre**.
 
    1. En el menú desplegable **Tipo de agregación**, seleccione **Recuento**.
 
@@ -240,19 +250,19 @@ En esta sección, veremos los pasos para crear un gráfico de columnas que muest
 
    1. En el panel izquierdo, haga clic en el icono **Filtro**.
 
-   1. Seleccione **Editar filtro**.
+   1. Select **Editar filtro**.
 
    1. Haga clic en **Agregar condición**.
 
    1. Haga clic en el área de condición vacía y luego seleccione **Seleccionar campo**.
 
-   1. Seleccione el campo **Porcentaje completado**.
+   1. Select el campo **Porcentaje completado**.
 
    1. En el menú desplegable **Operadores**, seleccione **Menor que** y, a continuación, escriba *100* en el campo de evaluador.
 
    1. Haga clic en **Agregar condición** y luego en **Seleccionar campo**.
 
-   1. Seleccione el campo **Fecha planificada de finalización**.
+   1. Select cambió el campo **Fecha planificada de finalización**.
 
    1. En el menú desplegable **Operadores**, seleccione **Menos que**.
 
