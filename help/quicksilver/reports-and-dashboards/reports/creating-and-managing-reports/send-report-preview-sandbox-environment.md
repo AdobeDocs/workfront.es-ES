@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 98%
+source-wordcount: '520'
+ht-degree: 90%
 ---
 # Enviar un informe en el entorno de zona protegida de vista previa
 
@@ -88,22 +88,13 @@ Para obtener más información sobre el contenido de esta tabla, consulte [Requi
 
 ## Programar informes en el entorno de vista previa
 
-* [Programar informes en el entorno de vista previa](#schedule-reports-in-the-preview-environment)
-
-### Programar informes en el entorno de vista previa
-
-El hecho de que un informe enviado se produzca o no en el entorno de vista previa depende de si la opción **Recibir correos electrónicos de este entorno de prueba** está habilitada o no.
-
-Para obtener información sobre cómo habilitar correos electrónicos desde el entorno de zona protegida, consulte [Habilitar el envío de correos electrónicos desde el entorno de zona protegida de vista previa](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md).
-
-![Recibir correos electrónicos de la opción de espacio aislado](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 Programar informes para su envío en el entorno de vista previa es idéntico a la programación de informes en el entorno de producción. Para obtener información sobre cómo programar el envío de un informe, consulte [Información general sobre el envío de informes](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
-Cuando se programa un informe para su envío en el entorno de vista previa, se presentan los siguientes escenarios:
+>[!IMPORTANT]
+>
+>Cuando se programa un informe para su envío en el entorno de vista previa, el sistema no envía un correo electrónico al usuario que recibe el informe y no se genera ningún archivo, aunque la configuración Recibir correos electrónicos de este entorno de prueba esté habilitada.
 
-* Cuando **Recibir correos electrónicos de este entorno de prueba** está deshabilitado para el usuario que va a recibir el informe, no se genera ningún archivo al programar el informe para su envío.
-* Cuando **Recibir correos electrónicos de este entorno de prueba** está habilitado para el usuario que va a recibir el informe, el archivo que se genera al programar el informe para su envío se añade a la pestaña Documentos del usuario.
 
 ## Programar informes en el entorno de zona protegida de actualización personalizada
 
