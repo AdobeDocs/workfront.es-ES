@@ -412,7 +412,7 @@ La siguiente tabla es una lista de los términos más utilizados en Adobe Workfr
        </tr> 
        <tr> 
         <td>[!UICONTROL Bud. Hours]</td> 
-        <td> <p>Informe de [!UICONTROL Budgeted Hour]</p><p>El objeto [!UICONTROL Budgeted Hour] del informe de Hora presupuestada hace referencia a información relacionada con una herramienta de administración de recursos obsoleta. Solo el campo "[!UICONTROL . Hours]" en este informe hace referencia a las horas presupuestadas en el área de [!UICONTROL Resource Planner] o [!UICONTROL Resource Budgeting] del [!UICONTROL Business Case] del proyecto. </p> <p>Para obtener más información acerca de cómo crear un informe, consulte el artículo <a href="../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md" class="MCXref xref">Crear un informe personalizado</a>.</p> </td> 
+        <td> <p>Informe de [!UICONTROL Budgeted Hour]</p><p>El objeto [!UICONTROL Budgeted Hour] del informe de Hora presupuestada hace referencia a información relacionada con una herramienta de administración de recursos obsoleta. Solo el campo "[!UICONTROL. Hours]" en este informe hace referencia a las horas presupuestadas en el área de [!UICONTROL Resource Planner] o [!UICONTROL Resource Budgeting] del [!UICONTROL Business Case] del proyecto. </p> <p>Para obtener más información acerca de cómo crear un informe, consulte el artículo <a href="../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md" class="MCXref xref">Crear un informe personalizado</a>.</p> </td> 
        </tr> 
        <tr> 
         <td>[!UICONTROL Resource Planner Budgeted Hours] </td> 
@@ -2104,7 +2104,7 @@ The designated full time equivalency for users. A full-time user should have 100
   </tr> 
   <tr> 
    <td>[!UICONTROL Routing Rule]</td> 
-   <td>Un ajuste en proyectos y temas en cola que asigna automáticamente un problema a un usuario, rol o equipo, o mueve el problema a otro proyecto o tema en cola. Las reglas de enrutamiento se utilizan generalmente con colas de solicitudes de ayuda para asignar automáticamente problemas entrantes.</td> 
+   <td>Un ajuste en proyectos y temas en cola que asigna automáticamente un problema a un usuario, función o equipo, o mueve el problema a otro proyecto o tema en cola. Las reglas de enrutamiento se utilizan generalmente con colas de solicitudes de ayuda para asignar automáticamente problemas entrantes.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -2433,7 +2433,7 @@ The designated full time equivalency for users. A full-time user should have 100
   </tr> 
   <tr> 
    <td>[!UICONTROL Unassigned Task]</td> 
-   <td>Una tarea que no está asignada a ningún usuario, rol o equipo.</td> 
+   <td>Una tarea que no está asignada a ningún usuario, función o equipo.</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Update Type]</td> 
