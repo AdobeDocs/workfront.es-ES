@@ -152,7 +152,7 @@ Para obtener información sobre cómo crear un informe, consulte [Crear un infor
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>Color de texto</strong></td> 
-      <td> <p>Seleccione el color en el que se muestra el texto mediante el selector de color.</p> <p><b>NOTA</b></p> <p> Si el campo contiene un hipervínculo, las selecciones de color del texto no se aplican a este campo.</p> </td> 
+      <td> <p>Select el color en el que se muestra el texto mediante el selector de color.</p> <p><b>NOTA</b></p> <p> Si el campo contiene un hipervínculo, las selecciones de color del texto no se aplican a este campo.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Formato de texto</strong></td> 
@@ -164,7 +164,7 @@ Para obtener información sobre cómo crear un informe, consulte [Crear un infor
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Contexto</strong></td> 
-      <td>Seleccione el color del fondo del texto con el selector de color.</td> 
+      <td>Select muestra el color del fondo del texto mediante el selector de color.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostrar icono</strong></td> 

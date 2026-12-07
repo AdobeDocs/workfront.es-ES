@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
-ht-degree: 85%
-
+source-wordcount: '1781'
+ht-degree: 86%
 ---
-
 # Copiar y duplicar tareas
 
 Puede copiar una tarea de un proyecto a otro o duplicar una tarea dentro del mismo proyecto.
@@ -119,13 +117,13 @@ Al copiar una tarea, tenga en cuenta lo siguiente:
 * Al copiar una tarea de un proyecto a otro, es posible que se recalculen las fechas de las tareas. Para realizar un nuevo cálculo se tendrá en consideración la programación que utiliza el nuevo proyecto y la información de Programación desde del proyecto.
 * Los formularios personalizados se copian con la tarea. La información de los campos personalizados se transfiere a las tareas copiadas únicamente cuando selecciona copiar Datos personalizados al copiar la tarea.
 * Tiene la oportunidad de seleccionar copiar algunos elementos asociados con la tarea a la tarea copiada durante el proceso de copia. Sin embargo, de forma predeterminada, los siguientes objetos no se transfieren a la tarea copiada:
-   * Problemas
-   * Horas registradas
-   * Comentarios de usuarios <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * Problemas
+  * Horas registradas
+  * Comentarios de usuarios <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * Los siguientes elementos se mueven a la tarea copiada de forma predeterminada:
 
-   * Los hitos se transfieren a la tarea copiada y se eliminan de la tarea original.
-   * Las subtareas se transfieren a la nueva tarea.
+  * Los hitos se transfieren a la tarea copiada y se eliminan de la tarea original.
+  * Las subtareas se transfieren a la nueva tarea.
 
 * Puede copiar una tarea a la vez, o puede copiar varias tareas a la vez cuando edita tareas en una lista.
 
@@ -286,7 +284,7 @@ Además de copiar tareas en una lista de tareas, también puede copiar una tarea
    O
 
    Haga clic en **Copiar tareas** cuando seleccione varias tareas en una lista.
-Las tareas copiadas ahora se encuentran en el proyecto especificado y son subtareas de la tarea principal seleccionada o de las últimas tareas del proyecto.
+   Las tareas copiadas ahora se encuentran en el proyecto especificado y son subtareas de la tarea principal seleccionada o de las últimas tareas del proyecto.
 
 ## Duplicar tareas
 
@@ -302,14 +300,14 @@ Puede duplicar rápidamente una tarea en una lista de tareas si necesita una tar
 * No puede seleccionar qué información está duplicada en la nueva tarea. Casi toda la información de la tarea original se transferirá a la tarea duplicada, incluida la relación con la tarea principal, de forma predeterminada.
 * Los elementos siguientes no se transfieren a la nueva tarea:
 
-   * Horas registradas
-   * Notas
-   * Problemas
-   * Solo las tareas predecesoras que están en el mismo grupo de tareas copiadas también se copian con sus tareas sucesoras.
+  * Horas registradas
+  * Notas
+  * Problemas
+  * Solo las tareas predecesoras que están en el mismo grupo de tareas copiadas también se copian con sus tareas sucesoras.
 
-     **EJEMPLO**
+    **EJEMPLO**
 
-     Por ejemplo, si copia la Tarea 2 y su predecesora, la Tarea 1, al mismo tiempo, tendrá una copia de la Tarea 2 y una copia de la Tarea 1. La copia de la Tarea 1 será la predecesora de la copia de la Tarea 2. Pero si copia solo la Tarea 2 sin copiar su predecesora, su copia no tendrá predecesora.
+    Por ejemplo, si copia la Tarea 2 y su predecesora, la Tarea 1, al mismo tiempo, tendrá una copia de la Tarea 2 y una copia de la Tarea 1. La copia de la Tarea 1 será la predecesora de la copia de la Tarea 2. Pero si copia solo la Tarea 2 sin copiar su predecesora, su copia no tendrá predecesora.
 
 * Al duplicar una tarea principal, también se duplican todas las tareas secundarias, incluso cuando estas últimas no están seleccionadas.
 * Puede duplicar una o varias tareas al mismo tiempo.
@@ -330,10 +328,10 @@ Puede duplicar rápidamente una tarea en una lista de tareas si necesita una tar
 
    * (Condicional) Haga clic en el icono **Modo de planificación** ![Modo de lista o en el icono pequeño del modo de guardado](assets/qs-list-mode-or-save-mode-icon-small.png) > **Guardar de forma manual** > **Estándar** o **Planificación de la cronología** y, a continuación, haga lo siguiente:
 
-      1. Seleccione la tarea o tareas que desee duplicar y haga clic en **Duplicar**.
-      1. (Opcional) Haga clic en **Deshacer** para revertir los cambios y no duplicar las tareas.
-      1. (Opcional y condicional) Haga clic en **Rehacer** si anteriormente había hecho clic en **Deshacer** para conservar los cambios y duplicar las tareas.
+     1. Seleccione la tarea o tareas que desee duplicar y haga clic en **Duplicar**.
+     1. (Opcional) Haga clic en **Deshacer** para revertir los cambios y no duplicar las tareas.
+     1. (Opcional y condicional) Haga clic en **Rehacer** si anteriormente había hecho clic en **Deshacer** para conservar los cambios y duplicar las tareas.
 
-      1. Haga clic en **Guardar** para guardar los cambios.
+     1. Haga clic en **Guardar** para guardar los cambios.
 
-         Las tareas se duplican y se añaden al mismo proyecto que las tareas originales.
+        Las tareas se duplican y se añaden al mismo proyecto que las tareas originales.

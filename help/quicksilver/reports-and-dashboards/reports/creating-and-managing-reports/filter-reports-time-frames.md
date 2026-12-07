@@ -86,9 +86,9 @@ Para obtener más información sobre la creación de informes, consulte [Crear u
 
 1. En la página **Nuevo informe**, seleccione la pestaña **Filtros**.
 
-1. Haga clic en **Agregar una regla de filtro** y luego **Seleccione un campo**.
+1. Haga clic en **Agregar una regla de filtro** y, a continuación, **Select un campo**.
 
-1. En el cuadro de diálogo **Seleccionar un campo**, seleccione **Hora** y después **Fecha de entrada**.
+1. En el cuadro de diálogo **Select a field**, seleccione **Hora** y después **Fecha de entrada**.
    ![Filtrado del informe de horas por intervalo de tiempo](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
 
 1. En la lista desplegable que aparece, seleccione una de las siguientes opciones:
@@ -98,12 +98,12 @@ Para obtener más información sobre la creación de informes, consulte [Crear u
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">Igual (distingue mayúsculas y minúsculas)</td> 
+      <td role="rowheader">Igual (con distinción de mayúsculas y minúsculas)</td> 
       <td>Después de seleccionar este modificador, especifique la fecha en la que se introdujeron las horas.</td> 
      </tr>
 
    <tr> 
-      <td role="rowheader">No es igual a (distingue mayúsculas y minúsculas)</td> 
+      <td role="rowheader">No es igual a (con distinción de mayúsculas y minúsculas)</td> 
       <td>Después de seleccionar este modificador, especifique la fecha en la que se ingresaron las horas para excluir esta fecha del informe. El informe muestra las horas registradas en todas las fechas, excepto en la fecha especificada.</td> 
      </tr>
 

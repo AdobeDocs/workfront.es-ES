@@ -73,6 +73,6 @@ Al importar un KickStart de usuario con el campo **setCountry**, esos datos no l
 
 ### Respuesta
 
-Si el usuario está habilitado para Unified User Management (UUM) o Adobe Identity Management System (IMS), el campo **País** solo acepta valores de código de país (por ejemplo, US, GB, IN). Compruebe que el campo **setCountry** de la plantilla de KickStart esté usando valores de código de país antes de realizar la importación.
+Si el usuario está habilitado para Unified User Management (UUM) o el sistema de administración de identidades (IMS) de Adobe, el campo **País** solo acepta valores de código de país (por ejemplo, US, GB, IN). Compruebe que el campo **setCountry** de la plantilla de KickStart esté usando valores de código de país antes de realizar la importación.
 
 Para obtener más información sobre cómo importar correctamente datos en Workfront mediante Kick-Starts, consulte [Importar datos a Adobe Workfront mediante una plantilla de Kick-Start](/help/quicksilver/administration-and-setup/manage-workfront/using-kick-starts/import-data-via-kickstarts.md).
