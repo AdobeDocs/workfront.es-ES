@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
 workflow-type: tm+mt
-source-wordcount: 1417
+source-wordcount: '1417'
 ht-degree: 46%
-
 ---
-
 # Mover tareas
 
 <!--Audited: 5/2025-->
@@ -135,15 +133,15 @@ Tenga en cuenta lo siguiente al mover una tarea:
 
 * Puede mover algunos elementos asociados con la tarea a la tarea desplazada durante el proceso de movimiento. Sin embargo, de forma predeterminada, los siguientes objetos se transfieren a la tarea desplazada:
 
-   * Problemas
-   * Horas registradas
-   * Comentarios del usuario
-   * Información de formularios y campos personalizados
-   * Subtareas
+  * Problemas
+  * Horas registradas
+  * Comentarios del usuario
+  * Información de formularios y campos personalizados
+  * Subtareas
 
 * De forma predeterminada, los siguientes elementos no se mueven con la tarea:
 
-   * Hitos
+  * Hitos
 
 * Cuando su organización utiliza el almacenamiento en la nube heredado de Workfront y Adobe, no puede mover tareas entre proyectos que utilicen diferentes tipos de almacenamiento.
 
@@ -196,7 +194,7 @@ Además de mover tareas de una lista de tareas, puede mover una tarea al nivel d
    >
    >![Mostrar nombres de tareas](assets/move-task-multiple-tasks-box-with-list-of-task-names-nwe-350x142.png)
 
-1. En el campo **Seleccionar proyecto de destino**, escriba el nombre del proyecto al que desea mover la tarea. Si desea mover la tarea dentro del mismo proyecto, escriba el nombre del proyecto actual.
+1. En el campo **Proyecto de destino de Select**, escriba el nombre del proyecto al que desea mover la tarea. Si desea mover la tarea dentro del mismo proyecto, escriba el nombre del proyecto actual.
 
    >[!TIP]
    >
@@ -288,7 +286,7 @@ Además de mover tareas de una lista de tareas, puede mover una tarea al nivel d
 
 
 
-1. (Opcional) En la sección **Seleccionar principal**, seleccione la tarea en el proyecto de destino que se convertirá en la principal de la tarea desplazada.
+1. (Opcional) En la sección **Select Parent**, seleccione la tarea del proyecto de destino que será la principal de la tarea que se haya movido.
 
    >[!TIP]
    >
@@ -301,7 +299,7 @@ Además de mover tareas de una lista de tareas, puede mover una tarea al nivel d
 
    La tarea se muestra en la lista.
 
-   ![Seleccione la tarea principal al mover una tarea con la funcionalidad de búsqueda &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Seleccione la tarea principal al mover una tarea con la funcionalidad de búsqueda ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >

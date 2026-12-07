@@ -144,7 +144,7 @@ Puede aplicar el siguiente filtro a un informe de tareas para mostrar las tareas
 1. Seleccione **Igual (con distinción de mayúsculas y minúsculas)** para el modificador y, a continuación, escriba **0** para el número de elementos tareas secundarias.
 1. Haga clic en **Agregar otra regla de filtro**.
 1. En el **Empiece a escribir el nombre del campo ...**, empiece a escribir la línea **Id. principal** y, a continuación, seleccione **Tarea >> Id. principal** en la lista.
-1. Seleccione **Está en blanco** para el modificador.
+1. Select **está en blanco** para el modificador.
 
    ![El identificador principal está en blanco y no hay elementos secundarios](assets/filter-parent-id-blank-and-zero-children-350x121.png)
 
