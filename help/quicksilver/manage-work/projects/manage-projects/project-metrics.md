@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
-ht-degree: 90%
-
+source-wordcount: '1248'
+ht-degree: 83%
 ---
-
 # Comprender las métricas del proyecto
 
 Las métricas del proyecto proporcionan una vista general en formato de gráfico sobre el rendimiento de un proyecto.
@@ -123,7 +121,9 @@ En el área Métricas, puede ver el estado general de un proyecto, así como:
 * Quién tiene elementos de trabajo abiertos asignados
 * Detalles sobre tareas o problemas que han vencido o que están cerca de la fecha planificada de finalización
 
-También puede explorar en profundidad cada gráfico para ver con más detalle las tareas o problemas de una categoría específica.
+Las tareas completadas, incompletas y vencidas, el gráfico de barras de tareas, el gráfico de anillos, el gráfico de barras de personas asignadas y las listas se abren al hacer clic en ellas.
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 Para obtener más información sobre cómo ver estas tareas o problemas, consulte [Ver detalles de métricas](#view-metrics-details).
 
@@ -143,11 +143,12 @@ Los indicadores clave de rendimiento (KPI) se muestran en la parte superior del 
 
 Estos KPI se dividen en las siguientes categorías:
 
-| Tareas completadas | **Tareas completadas** muestra el número de tareas en estado Completado. Este número también incluye las tareas con un estado personalizado que equivale a Completado. |
+| Categorías de KPI | Definición |
 |---|---|
+| Tareas completadas | **Tareas completadas** muestra el número de tareas en estado Completado. Este número también incluye las tareas con un estado personalizado que equivale a Completado. |
 | Tareas incompletas | **Tareas incompletas** muestra el número de tareas que no se encuentran en estado Completado o Cerrado, o un estado equivalente a Completado. |
 | Tareas vencidas | **Tareas vencidas** muestra el número de tareas que han pasado la Fecha planificada de finalización y no están en estado Completado ni Cerrado, o tienen un estado equivalente a Completado o Cerrado. |
-| Tareas totales | **Tareas totales** muestra el número total de tareas del proyecto. |
+| Tareas totales | **Tareas totales** muestra el número de tareas del proyecto que no tienen subtareas. No se cuentan las tareas principales. <!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -179,10 +180,11 @@ El gráfico de anillo situado debajo de los KPI del proyecto le permite ver la r
 
 ![Tareas o problemas por estado completo](assets/tasks-issues-by-complete-status-350x250.png)
 
-En el menú desplegable situado encima del gráfico, puede seleccionar:
+En el menú desplegable situado encima del gráfico, puede seleccionar los siguientes objetos:
 
-| Todas las tareas | Al seleccionar **tareas**, se muestra el número total de tareas del proyecto, así como la relación entre las tareas completadas y las incompletas. |
+| Objeto | Descripción |
 |---|---|
+| Todas las tareas | Al seleccionar **tareas**, se muestra el número de tareas del proyecto que no tienen subtareas <!--old: shows you the total number of tasks in the project-->, así como la relación entre las tareas completadas y las incompletas. No se cuentan las tareas principales. |
 | Todos los problemas | Al seleccionar **problemas**, se muestra el número total de problemas del proyecto, así como la relación entre los problemas completados y los incompletos. |
 
 >[!TIP]
