@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 27%
 ---
 # Habilitar o deshabilitar el Asistente de IA
 
 >[!IMPORTANT]
 >
->A partir de septiembre de 2026, AI Assistant pasará a ser CX Enterprise Coworker, una interfaz conversacional para realizar el trabajo. Para obtener información sobre el compañero, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>A partir de septiembre de 2026, AI Assistant pasará a ser CX Enterprise Coworker, una interfaz conversacional para realizar el trabajo. El asistente de IA no estará disponible después del 15 de abril de 2027. Para obtener información sobre el compañero, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Como administrador de Workfront, puede controlar qué usuarios de su organización tienen habilitado el asistente de IA. Esto se administra mediante niveles de acceso.
 
@@ -71,14 +71,14 @@ Para habilitar el Asistente de IA para su organización:
 
 {{step-1-to-setup}}
 
-1. Seleccione **Sistema** en el panel de navegación izquierdo, luego seleccione **Preferencias**.
+1. Select **System** en el panel de navegación izquierdo, luego selecciona **Preferencias**.
 1. Desplácese hacia abajo hasta la sección **Preferencias de IA**.
 1. Active la opción **Habilitar IA**.
 
 >[!IMPORTANT]
 >
 >Debe tener un acuerdo de IA general firmado con Adobe para poder utilizar el Asistente de IA.
->Para obtener más información sobre el Acuerdo de IA general, consulte [Firmar el acuerdo de IA general de Adobe](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) en el artículo Asistente de IA en Workfront.
+>Para obtener más información sobre el Contrato de IA general, consulte [Firmar el Contrato de IA general de Adobe](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Habilitar o deshabilitar el Asistente de IA para un nivel de acceso
 
@@ -87,7 +87,7 @@ Para habilitar el asistente de IA para un nivel de acceso determinado:
 {{step-1-to-setup}}
 
 1. Seleccione **Niveles de acceso** en el panel de navegación izquierdo.
-1. Seleccione el nivel de acceso deseado y luego haga clic en el icono **Editar** ![Editar icono](assets/edit-icon.png) situado encima de la lista.
+1. Select tiene el nivel de acceso deseado y luego haz clic en el icono **Editar** ![Editar](assets/edit-icon.png) que se encuentra arriba de la lista.
 1. En el área **Establecer restricciones adicionales...** del cuadro **Editar nivel de acceso**, desmarque la casilla de verificación **Deshabilitar el Asistente de IA de Workfront**.
 1. Haga clic en **Guardar**.
 1. Repita los pasos del 3 al 5 para cada nivel de acceso para el que desee habilitar el Asistente de IA.
