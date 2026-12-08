@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 8%
 ---
 # Utilice Rellenar formulario con tecnología de IA para rellenar una solicitud mediante mensajes o documentos
@@ -84,10 +84,10 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 Para usar el relleno de formulario con tecnología de IA para rellenar una solicitud mediante un aviso o documento, se deben aplicar **todas** las siguientes opciones:
 
-* Su organización debe tener un paquete Select, Prime o Ultimate Workfront o Workflow
+* Su organización debe tener un paquete de Select, Prime o Ultimate Workfront o Workflow
 * Adobe debe tener un acuerdo firmado en el archivo de Adobe Gen AI
 
-  Para obtener más información sobre la firma del acuerdo, consulte [Firmar el acuerdo de IA de Adobe Gen](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) en el artículo Información general del Asistente de IA.
+  Para obtener más información sobre la firma del acuerdo, consulte [Firmar el acuerdo de Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * El asistente de IA debe estar habilitado en la configuración del sistema de su organización. Esto lo administra el administrador de Workfront.
 
   Para obtener más información sobre cómo habilitar el Asistente de IA en la configuración del sistema, consulte [Habilitar o deshabilitar el Asistente de IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
@@ -157,7 +157,7 @@ Para utilizar sugerencias basadas en un mensaje de texto pegado:
 
    O
 
-   Seleccione **Aceptar todo** o **Rechazar todo** en la parte superior de la página para aceptar o rechazar todas las sugerencias.
+   Select **Acepta todas** o **Rechaza todas** en la parte superior de la página para aceptar o rechazar todas las sugerencias.
 
    >[!NOTE]
    >
@@ -295,7 +295,7 @@ Los tipos de campo de Workfront afectan a si un campo determinado se puede relle
 <li>Campo de fecha</li>
 <li>Casilla de verificación</li>
 <li>Botones de radio</li>
-<li>desplegables de selección única y múltiple</li>
+<li>desplegables de Select únicos y múltiples</li>
 <li>Búsqueda externa</li>
 <li>Búsqueda interna</li>
 <li>Referencia</li>
@@ -345,7 +345,7 @@ Puede cargar un documento para aplicarlo a todo el formulario o a una sola secci
 
    O
 
-   Seleccione **Aceptar todo** o **Rechazar todo** en la parte superior de la página para aceptar o rechazar todas las sugerencias.
+   Select **Acepta todas** o **Rechaza todas** en la parte superior de la página para aceptar o rechazar todas las sugerencias.
 
    >[!NOTE]
    >
@@ -381,7 +381,7 @@ Puede agregar un vínculo a un proyecto, tarea o problema existente para que se 
 
    O
 
-   Seleccione **Aceptar todo** o **Rechazar todo** en la parte superior de la página para aceptar o rechazar todas las sugerencias.
+   Select **Acepta todas** o **Rechaza todas** en la parte superior de la página para aceptar o rechazar todas las sugerencias.
 
    >[!NOTE]
    >

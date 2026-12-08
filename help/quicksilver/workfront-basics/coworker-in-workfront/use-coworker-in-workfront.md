@@ -10,16 +10,12 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4ce90527f9255cab318f64d6a489d0e81822bf4b
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '518'
 ht-degree: 8%
 ---
 # Uso de CX Enterprise Coworker en Workfront
-
->[!IMPORTANT]
->
->CX Enterprise Coworker no está disponible actualmente para organizaciones de atención médica, finanzas u otros sectores con datos confidenciales. Estas organizaciones disponen de un asistente de IA. Para obtener más información, consulte [Descripción general del Asistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 Puede acceder a CX Enterprise Coworker desde Workfront.
 
@@ -80,7 +76,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
      * Hacer referencia a un objeto
    * **Modo de planificación**: pídale a Coworker Chat que proponga un plan paso a paso y que haga una pausa para su aprobación antes de que actúe. Desactívela para permitir que Coworker Chat actúe directamente.
    * **Vista de transcripción**: controla la cantidad de actividad interna de Coworker Chat que se muestra: Normal, Enfoque o Detallada.
-   * **Micrófono**: dicta tu mensaje con la entrada de voz. Seleccione de nuevo para detener la grabación.
+   * **Micrófono**: dicta tu mensaje con la entrada de voz. Select para detener la grabación.
    * **Enviar**: envía el mensaje. Mientras Coworker Chat está respondiendo, esto se convierte en un control Stop que puede utilizar para interrumpir.
 
    Para obtener detalles sobre estas acciones, consulte [El cuadro de entrada de chat](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) en la documentación de Adobe CX Enterprise Coworker.

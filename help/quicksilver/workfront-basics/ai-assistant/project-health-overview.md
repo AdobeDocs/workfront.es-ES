@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 4%
 ---
 # Información general del estado del proyecto
 
 >[!IMPORTANT]
 >
->* A partir de septiembre de 2026, AI Assistant pasará a ser CX Enterprise Coworker, una interfaz conversacional para realizar el trabajo. Para obtener información sobre el compañero, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* A partir de septiembre de 2026, AI Assistant pasará a ser CX Enterprise Coworker, una interfaz conversacional para realizar el trabajo. El asistente de IA no estará disponible después del 15 de abril de 2027. Para obtener información sobre el compañero, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 >* Actualmente, la función Estado del proyecto solo está disponible para los usuarios que participan en la fase beta.
 
 La función Project Health de Adobe Workfront utiliza la potencia de AI Assistant para ofrecerle instantáneamente una evaluación del rendimiento de sus proyectos, qué áreas necesitan su atención y cómo evitar problemas que pueden costarle tiempo y dinero.
@@ -55,8 +55,8 @@ Para obtener más información sobre el Asistente de IA, consulte [Descripción 
 <tr> 
    <td role="rowheader"><p>Paquete de Adobe Workfront</p></td> 
    <td> 
-<p>Seleccionar o superior </p> 
-<p>Selección de flujo de trabajo o superior</p>
+<p>Select o superior </p> 
+<p>Flujo de trabajo Select o superior</p>
    </td> 
 <tr> 
  <tr> 
@@ -93,7 +93,7 @@ Su organización debe tener habilitado el Asistente para IA para poder usar Proj
 
 Para habilitar el Asistente de IA y el Estado del proyecto para su organización, deben aplicarse todas las siguientes condiciones:
 
-* Su organización debe tener un paquete Workfront o Workflow Select, Prime o Ultimate.
+* Su organización debe tener un paquete de Workfront o Workflow Select, Prime o Ultimate.
 * La experiencia unificada de Adobe debe estar habilitada.
 * Adobe debe tener registrado un acuerdo de Adobe Gen AI.
 * El administrador de Workfront debe habilitar el asistente de IA para los usuarios de su organización. El asistente de IA se habilita mediante niveles de acceso.
