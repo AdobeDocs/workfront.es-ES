@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1032'
-ht-degree: 45%
+source-wordcount: '1036'
+ht-degree: 44%
 ---
 # Configurar las actualizaciones del sistema
 
@@ -135,17 +135,17 @@ Puede añadir los campos en los que desee que [!DNL Workfront] realice un seguim
 {{step-1-to-setup}}
 
 1. En el panel de la izquierda, haz clic en **[!UICONTROL Interfaz]** y luego en **[!UICONTROL Actualizar fuentes]**.
-1. (Opcional) En la pestaña **Campos rastreados**, haga clic en una de las siguientes subpestañas, según los tipos de campos que desee rastrear en la fuente de actualización:
+1. (Opcional) En la pestaña **Campos rastreados**, según los tipos de campos que desee rastrear en la fuente de actualización, seleccione una de las siguientes opciones del menú desplegable:
 
+   * **Todos los campos**: muestra una lista de campos integrados y personalizados.
    * **Campos integrados**: Muestra una lista de campos integrados.
    * **Campos personalizados**: Muestra una lista de campos personalizados. Debe crear los campos personalizados antes de que estén disponibles en la lista.
-   * **Todos los campos**: muestra una lista de campos integrados y personalizados.
 
 1. Haga clic en **[!UICONTROL Agregar campos]** y, a continuación, seleccione el objeto sobre el que desea realizar el seguimiento en la lista desplegable.
 
    La selección manual de campos no está disponible para todos los objetos que tienen un área de Actualizaciones.
 
-   Seleccione entre los campos para los siguientes objetos:
+   Select de campos para los siguientes objetos:
 
    * Proyecto
    * Tarea
@@ -175,7 +175,7 @@ Puede quitar campos sobre los que no desea que el sistema realice un seguimiento
 
 1. En la ficha **[!UICONTROL Campos rastreados]**, seleccione la subpestaña **[!UICONTROL Todos los campos]**. Se muestran los campos integrados y personalizados que se están rastreando actualmente.
 
-1. Seleccione el campo cuyo seguimiento desea detener y, a continuación, haga clic en el icono **[!UICONTROL Quitar]** ![Quitar icono](assets/remove-icon.png).
+1. Select el campo cuyo seguimiento desea detener y luego haga clic en el icono **[!UICONTROL Quitar]** ![Quitar icono](assets/remove-icon.png).
 
 1. En el cuadro **[!UICONTROL Remove Field]** que aparece, haga clic en **[!UICONTROL Yes, Remove It]** para confirmar.
 
@@ -266,7 +266,7 @@ Para configurar de qué acciones desea que [!DNL Workfront] realice un seguimien
 
 1. Haga clic en la ficha **[!UICONTROL Actions]**.
 
-1. Seleccione la casilla de verificación de una acción para activarla o desactívela para desactivarla.
+1. Select muestra una casilla de verificación de una acción para activarla o anula su selección para desactivarla.
 1. Haga clic en **[!UICONTROL Guardar]**.
 
    <span class="preview">El botón **Guardar** se ha eliminado del entorno de vista previa y los cambios se guardan automáticamente. </span>

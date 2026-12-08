@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 75%
+source-wordcount: '577'
+ht-degree: 69%
 ---
 # Crear y administrar plantillas de diseño
 
@@ -100,16 +100,16 @@ Para obtener más información sobre las plantillas de diseño, consulte [Planti
 
 1. En el panel izquierdo, haga clic en **Interfaz** > **Plantillas de diseño**.
 
-1. Haga clic en **Nueva plantilla de diseño**
+1. Haga clic en **Nueva plantilla de diseño**.
 
    Para editar una plantilla de diseño:
 
    * Haga clic en el nombre de la plantilla de diseño que desee modificar o bien
-   * <span class="preview">Seleccione la casilla de verificación situada junto a la plantilla de diseño en la lista y haga clic en **Editar** en la barra de acciones de la parte inferior de la pantalla.</span>
+   * <span class="preview">Select muestra la casilla de verificación que está junto a la plantilla de diseño en la lista y hace clic en **Editar** en la barra de acciones de la parte inferior de la pantalla.</span>
 
      Para obtener información acerca de la barra de acciones y otras características de las listas mejoradas, vea [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-1. Si está creando una nueva plantilla de diseño, escriba un **nombre de plantilla de diseño** y (opcional) una **descripción** para él.
+1. Si está creando una plantilla de diseño, escriba un **nombre de plantilla de diseño** y (opcional) una **descripción** para ella.
 
 1. Personalice las áreas de la interfaz de usuario, tal como se describe en los siguientes artículos:
 
@@ -123,6 +123,10 @@ Para obtener más información sobre las plantillas de diseño, consulte [Planti
    * [Personalizar la página de destino con una plantilla de diseño](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [Personalización de filtros, vistas y agrupaciones mediante una plantilla de diseño](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [Personalizar la terminología de la interfaz de usuario con una plantilla de diseño](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (Opcional) Haga clic en Exportar para exportar una lista de plantillas de diseño a un archivo con los siguientes formatos:
+
+   * CSV
+   * XLSX
 
 1. Continúe probando la plantilla de diseño y poniéndola a disposición de los usuarios, tal como se describe en los artículos siguientes:
 

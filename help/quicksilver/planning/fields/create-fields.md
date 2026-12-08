@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '6327'
 ht-degree: 41%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=es ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -305,6 +305,12 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
     -->
    <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
 
    >[!IMPORTANT]
@@ -686,7 +692,7 @@ Para obtener más información, consulte [Información general sobre campos de f
    >
    >* Puede hacer referencia a un campo que esté hasta 4 campos (y objetos) fuera del tipo de registro actual. Por ejemplo, si está creando un campo de fórmula para un tipo de registro Actividad (1) y la actividad está conectada al tipo de registro Campaña (2) que está conectado a un proyecto Workfront (3), puede hacer referencia al campo Presupuesto del proyecto (4) en la fórmula que está creando para el tipo de registro Actividad.
    >
-   >![Se quitaron cuatro campos del presupuesto del proyecto de ejemplo de fórmula &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Se quitaron cuatro campos del presupuesto del proyecto de ejemplo de fórmula ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Haga clic en **Maximizar** para abrir el cuadro Fórmula en un área más grande.
@@ -716,7 +722,7 @@ Para obtener más información, consulte [Información general sobre campos de f
      >
      >Si el resultado de la fórmula no coincide con el formato seleccionado, el campo mostrará un mensaje de error donde se muestra.
 
-1. &#x200B;
+1. 
    * Actualice el campo **Acceso al campo** para indicar los permisos que desea que tengan otros usuarios en este campo.
 
 1. Haga clic en **Crear**.
@@ -949,8 +955,31 @@ No se puede modificar manualmente el valor de un campo de Id. de registro.
 
    El nuevo campo de tipo Record ID se agrega como una columna al tipo de registro y sus valores se rellenan previamente con un valor alfanumérico.
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type
