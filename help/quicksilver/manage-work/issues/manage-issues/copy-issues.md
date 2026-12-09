@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 85%
-
+source-wordcount: '1175'
+ht-degree: 77%
 ---
-
 # Copiar problemas
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Tenga en cuenta lo siguiente al copiar problemas que contienen documentos o est�
 * **Cuando un problema está asociado a una cola de solicitudes:** cuando se copia un problema en otro objeto y el problema está asociado a una cola de solicitudes, el problema copiado ya no se asocia a la cola original desde la que se originó el primer problema.
 * **Cuando se adjunta un documento al problema:** cuando se copia un problema en otro objeto y el problema tiene un documento adjunto, el documento y sus versiones también se transfieren al nuevo problema. Las pruebas o aprobaciones asociadas al documento no se transfieren.
 * **Cuando un problema está vinculado a un documento o a una carpeta:** al copiar un problema que tiene documentos o carpetas vinculados a un servicio de terceros como Google Drive, los vínculos a los documentos se transfieren al problema copiado.
-* **Cuando copia problemas entre proyectos con diferentes tipos de almacenamiento**: no puede copiar un problema de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de nube de Adobe. Lo contrario también es cierto. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
+* **Cuando copia problemas entre proyectos con diferentes tipos de almacenamiento**: puede copiar un problema de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de nube de Adobe. No puede copiar un problema de un proyecto de almacenamiento en la nube de Adobe a un proyecto de almacenamiento de Workfront heredado. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
 
-  Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Cuando copia un problema de un proyecto de almacenamiento heredado de Workfront en un proyecto de almacenamiento en la nube de Adobe**:
+
+  * Se copian los campos personalizados y las asignaciones.
+  * Los comentarios se copian al seleccionar la opción Actualizaciones. Los archivos adjuntos del documento en los comentarios no se copian.
+  * Los documentos, las carpetas de archivos, las pruebas y las aprobaciones de trabajo no se copian.
+
+  Workfront cambia automáticamente el nombre del problema copiado si el nombre no sigue las reglas de nomenclatura del almacenamiento en la nube de Adobe. Para obtener más información, consulte [Reglas de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiar problemas en una lista
 
@@ -215,7 +221,8 @@ Puede copiar un problema al verlo.
      </tr> 
      <tr> 
       <td role="rowheader">Documentos</td> 
-      <td><span style="line-height: 1.5;">Quita todo lo que hay en la ficha de documentos, incluidas las versiones de documentos, los documentos vinculados y las carpetas.</span> <br>De manera predeterminada, las revisiones y aprobaciones de documentos no se pueden copiar en otro problema.</td> 
+      <td><span style="line-height: 1.5;">Quita todo lo que hay en la ficha de documentos, incluidas las versiones de documentos, los documentos vinculados y las carpetas.</span> <br>De manera predeterminada, las revisiones y aprobaciones de documentos no se pueden copiar en otro problema.
+      <p>Cuando copia un problema de un proyecto de almacenamiento heredado de Workfront a un proyecto de almacenamiento en la nube de Adobe, esta opción no está seleccionada y no está disponible.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Permisos</td> 

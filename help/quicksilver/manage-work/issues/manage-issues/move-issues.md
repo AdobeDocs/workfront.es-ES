@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
-ht-degree: 82%
-
+source-wordcount: '1054'
+ht-degree: 72%
 ---
-
 # Mover problemas
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Tenga en cuenta lo siguiente al mover problemas que contienen documentos o está
 * **Cuando un problema está asociado con una cola de solicitudes:** cuando mueve un problema a otro objeto y el problema está asociado con una cola de solicitudes, el problema movido ya no se asocia con la cola original desde la que se originó el primer problema.
 * **Cuando se adjunta un documento al problema:** cuando se mueve un problema a otro objeto y el problema tiene un documento adjunto, el documento, sus versiones y revisiones también se mueven al nuevo problema. Las aprobaciones asociadas con el documento no se mueven.
 * **Cuando un problema está vinculado a un documento o a una carpeta:** cuando mueve un problema que tiene documentos o carpetas vinculados a un servicio de terceros como Google Drive, los vínculos a los documentos se mueven con el problema.
-* **Cuando mueve problemas entre proyectos con diferentes tipos de almacenamiento**: no puede copiar un problema de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de nube de Adobe. Lo contrario también es cierto. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
+* **Cuando mueve problemas entre proyectos con diferentes tipos de almacenamiento**: puede mover un problema de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de nube de Adobe. No puede mover un problema de un proyecto de Adobe Cloud Storage a un proyecto de Workfront Storage heredado. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
 
-  Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Cuando mueve un problema de un proyecto de almacenamiento heredado de Workfront a un proyecto de almacenamiento en la nube de Adobe**:
+
+  * Los comentarios, los campos personalizados y las asignaciones se mueven con el problema.
+  * Los documentos, las carpetas de archivos, las pruebas y los flujos de trabajo de aprobación permanecen en el proyecto original.
+  * Se eliminan las aprobaciones de trabajo y los enlaces de objetos de resolución.
+  * Se eliminan los archivos adjuntos del documento en los comentarios.
+
+  Workfront cambia automáticamente el nombre del problema si el nombre no sigue las reglas de nomenclatura del almacenamiento en la nube de Adobe.
+
+  Para obtener más información, consulte [Reglas de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Desplazamiento de problemas a una lista
 
@@ -215,8 +224,9 @@ Puede mover un problema al verlo.
    Si decide que los documentos no se muevan con el problema, los documentos se eliminarán y se enviarán a la papelera de reciclaje durante 30 días. Un administrador puede restaurarlos y se restaurarán en el problema movido.
 
    Si el problema se elimina después de haberlo movido, los documentos restaurados se colocarán en el área Documentos de la página del usuario del administrador que los restaura.
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>Cuando se mueve un problema de un proyecto de almacenamiento heredado de Workfront a un proyecto de almacenamiento en la nube de Adobe, esta opción no está seleccionada y no está disponible. Los documentos permanecen en el proyecto original.</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">Permisos</td> 
       <td>Elimina las entidades con las que se comparte el problema. </td> 

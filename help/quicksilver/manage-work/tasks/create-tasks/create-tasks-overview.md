@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
-ht-degree: 11%
-
+source-wordcount: '952'
+ht-degree: 10%
 ---
-
 # Información general sobre la creación de tareas
 
 Solo puede crear tareas en un proyecto una vez creado el proyecto.
@@ -95,9 +93,9 @@ Al definir la información predeterminada que se asociará con las tareas agrega
 * Puede modificar esta configuración predeterminada al agregar tareas mediante el cuadro Editar tarea, pero no al agregar tareas en la edición en línea.
 * Puede definir el proceso de aprobación y los formularios personalizados para las tareas de una plantilla.
 
-   * Cuando se crea un proyecto a partir de esta plantilla, el proceso de aprobación y los formularios personalizados se aplican automáticamente al proyecto.
-   * Cuando se adjunta una plantilla a un proyecto existente, el proyecto conserva el proceso de aprobación de tareas original y la configuración de los formularios personalizados si están definidos. Si no están definidos, los ajustes de la plantilla se convertirán en los ajustes del proyecto.
-   * Cuando se adjunta una plantilla a un proyecto existente, las tareas agregadas al proyecto desde la plantilla conservan el proceso de aprobación y la configuración de formularios personalizados que tenían en la plantilla, independientemente de la configuración de tareas del proyecto.
+  * Cuando se crea un proyecto a partir de esta plantilla, el proceso de aprobación y los formularios personalizados se aplican automáticamente al proyecto.
+  * Cuando se adjunta una plantilla a un proyecto existente, el proyecto conserva el proceso de aprobación de tareas original y la configuración de los formularios personalizados si están definidos. Si no están definidos, los ajustes de la plantilla se convertirán en los ajustes del proyecto.
+  * Cuando se adjunta una plantilla a un proyecto existente, las tareas agregadas al proyecto desde la plantilla conservan el proceso de aprobación y la configuración de formularios personalizados que tenían en la plantilla, independientemente de la configuración de tareas del proyecto.
 
   Para obtener información acerca de cómo adjuntar una plantilla a un proyecto, vea [Adjuntar una plantilla a un proyecto](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
 
@@ -114,6 +112,6 @@ Al definir la información predeterminada que se asociará con las tareas agrega
 
   Para obtener información sobre cómo mover tareas, consulte [Mover tareas](../../../manage-work/tasks/manage-tasks/move-tasks.md).
 
-* Cuando su organización utiliza el almacenamiento en la nube heredado de Workfront y Adobe, no puede mover ni copiar tareas entre proyectos que utilizan diferentes tipos de almacenamiento.
+* Cuando su organización utiliza el almacenamiento heredado de Workfront y el almacenamiento en la nube de Adobe, puede mover o copiar tareas de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento en la nube de Adobe. No puede mover ni copiar tareas de un proyecto de Adobe Cloud Storage a un proyecto de Workfront Storage heredado.
 
-  Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).

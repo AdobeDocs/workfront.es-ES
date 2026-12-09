@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
-ht-degree: 87%
+source-wordcount: '8298'
+ht-degree: 86%
 ---
 # Editar proyectos
 
@@ -312,7 +312,7 @@ Para obtener información sobre cómo crear un proyecto a partir de una plantill
       <p><b>NOTAS</b></p>
       <ul>
       <li>Debe tener permisos de administración en el portafolio para poder añadirlo al proyecto o quitarlo de él.</li>
-      <li>Cuando su organización utiliza el almacenamiento en la nube heredado de Workfront y Adobe, no puede copiar tareas entre proyectos que utilizan diferentes tipos de almacenamiento. </li>
+      <li>Cuando su organización utiliza el almacenamiento heredado de Workfront y el almacenamiento en la nube de Adobe, puede mover o copiar tareas entre proyectos que utilicen el mismo modelo de almacenamiento. También puede mover o copiar tareas de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de Adobe en la nube. No puede mover ni copiar tareas de un proyecto de Adobe Cloud Storage a un proyecto de Workfront Storage heredado. Para obtener más información, consulte <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">Portabilidad de objetos</a> en <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">Novedades del almacenamiento en la nube de Adobe</a>.</li>
       <li>No puede mover un proyecto de almacenamiento heredado a un portafolio o programa de almacenamiento en la nube de Adobe, ni un proyecto de almacenamiento en la nube de Adobe a un portafolio o programa heredado.</li>
       </ul> <p>Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.</p>
       Para obtener más información, vea <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Información general sobre la administración de documentos de proyectos y objetos relacionados</a>. 
@@ -454,7 +454,7 @@ Para editar campos en el área Finanzas:
     <tbody> 
      <tr>
       <td><strong>Usar tipos de cambio de fecha efectiva del sistema</strong></td>
-      <td><p>Seleccione esta opción para utilizar siempre las tasas de cambio efectivas por fecha a nivel del sistema y evitar las anulaciones de tasas de cambio en el proyecto.</p><p>Para obtener más información sobre las tasas de cambio, consulte <a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">Configurar tasas de cambio</a>. </p></td> 
+      <td><p>Select utiliza esta opción para usar siempre las tasas de cambio efectivas por fecha a nivel de sistema y evitar las anulaciones de tasas de cambio en el proyecto.</p><p>Para obtener más información sobre las tasas de cambio, consulte <a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">Configurar tasas de cambio</a>. </p></td> 
      </tr>
      <tr><td><strong>Fecha de tasa de cambio</strong></td>
      <td><p>Al seleccionar la opción para utilizar los tipos de cambio con fecha en vigor del sistema, también debe seleccionar una fecha. Esta fecha se utiliza para definir los tipos de cambio de los costes e ingresos planificados.</p><p>Por ejemplo, si la fecha de tipo de cambio es el 12 de febrero, Workfront utiliza el tipo de cambio del sistema el 12 de febrero para las conversiones planificadas de divisas de costes e ingresos, incluso cuando el trabajo planificado se produce en otras fechas.</p><p>Para el coste y los ingresos reales, se utiliza el tipo de cambio de la fecha en la que se registran las horas.</p></td>
