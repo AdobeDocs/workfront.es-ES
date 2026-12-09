@@ -3,9 +3,9 @@ user-guide-title: Guía de Workfront
 user-guide-description: Utilice los siguientes documentos, tutoriales y recursos adicionales para aprender a implementar y utilizar Adobe Workfront de forma eficaz en su organización.
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14809'
 ht-degree: 90%
 ---
 # Guía de Workfront {#using}
@@ -2270,7 +2270,7 @@ ht-degree: 90%
     * [Lista de plantillas de Workspace](planning/architecture/workspace-templates.md)
   * Campos de Planificación de Workfront de Adobe {#adobe-workfront-planning-fields}
     * [Campos: índice de artículos](planning/fields/fields-information.md)
-    * [Información general de campos](planning/fields/fields-overview.md)
+    * [Información general sobre los campos de Workfront Planning](planning/fields/fields-overview.md)
     * [Crear campos](planning/fields/create-fields.md)
     * [Editar configuración de campo](planning/fields/edit-fields.md)
     * [Eliminación de campos](planning/fields/delete-fields.md)
@@ -2697,7 +2697,7 @@ ht-degree: 90%
     * [Configure y utilice las aplicaciones OAuth 2 personalizadas de la organización mediante el flujo JWT](wf-api/api/oauth-app-jwt-flow.md)
     * [Configure y utilice las aplicaciones OAuth 2 personalizadas de su organización mediante el flujo PKCE](wf-api/api/oauth-app-pkce-flow.md)
     * [Obsolescencia de la API interna](wf-api/api/deprecation-api-internal.md)
-    * [Novedades de la versión 22 de la API](/help/quicksilver/wf-api/api/new-api-version-22.md)
+    * [Novedades de la versión 22](/help/quicksilver/wf-api/api/new-api-version-22.md) de la API
     * [Novedades de la versión 21 de la API](/help/quicksilver/wf-api/api/new-api-version-21.md)
     * [Novedades de la versión 20 de la API](/help/quicksilver/wf-api/api/new-api-version-20.md)
     * [Novedades de la versión 19 de la API](wf-api/api/new-api-version-19.md)
