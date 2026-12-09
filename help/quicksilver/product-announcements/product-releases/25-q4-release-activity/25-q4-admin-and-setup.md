@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 18%
@@ -91,7 +91,7 @@ Anteriormente, los administradores del sistema no podían habilitar las funcione
 
 Para obtener más información sobre cómo establecer las preferencias del sistema, consulte [Configurar las preferencias del sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-Para conocer los requisitos previos para habilitar las características de IA, consulte [Requisitos previos para el asistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+Para conocer los requisitos previos para habilitar las características de IA, consulte [Requisitos previos para el asistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 
 

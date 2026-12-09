@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 18%
@@ -43,13 +43,13 @@ El compañero preserva todo lo que hace el asistente de IA hoy en día, a la vez
 
 Funciona dentro de los controles de acceso de nivel de producto existentes en su organización, por lo que los usuarios solo pueden realizar acciones para las que ya están permitidos en Workfront, con acceso de solo lectura de forma predeterminada y acceso de escritura controlado por los administradores de Workfront.
 
-Los compañeros de trabajo utilizan las capacidades del servidor MCP de Workfront para realizar acciones en su nombre. Para obtener más información, consulte [Aptitudes de Workfront en CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Los compañeros de trabajo utilizan las capacidades del servidor MCP de Workfront para realizar acciones en su nombre. Para obtener más información, consulte [Aptitudes de Workfront en CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 >[!IMPORTANT]
 >
 >Actualmente, los compañeros de trabajo no están disponibles para las organizaciones de atención médica, finanzas u otras industrias con datos confidenciales. Estas organizaciones disponen de un asistente de IA.
 >
->Para obtener más información, consulte [Descripción general del Asistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Para obtener más información, consulte [Descripción general del Asistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Requisitos de acceso
@@ -110,7 +110,7 @@ Para obtener más información acerca de los requisitos de acceso de Workfront, 
 
 * El compañero debe estar habilitado para su organización antes de que esté disponible para los usuarios de su empresa.
 
-  Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+  Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 * Una vez que Workfront ha habilitado el agente para la instancia de Workfront, estará disponible para el administrador principal de Workfront y podrá habilitarlo para su organización. Para obtener más información, consulte [Configurar las preferencias del sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
@@ -131,7 +131,7 @@ Para obtener más información acerca de los requisitos de acceso de Workfront, 
 
 ## Funcionalidad disponible actualmente para el compañero en Workfront Planning
 
-Actualmente, el elemento Compañero está disponible en el área de Planificación de Workfront y utiliza un conjunto de aptitudes para acceder a la información de los objetos de Planificación y manipularla. Para obtener más información, consulte [Aptitudes de Workfront en CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Actualmente, el elemento Compañero está disponible en el área de Planificación de Workfront y utiliza un conjunto de aptitudes para acceder a la información de los objetos de Planificación y manipularla. Para obtener más información, consulte [Aptitudes de Workfront en CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Puede utilizar Compañero de trabajo para realizar las siguientes acciones:
 

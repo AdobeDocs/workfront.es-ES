@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3286'
 ht-degree: 6%
@@ -95,7 +95,7 @@ La actualización incluye las siguientes capacidades:
 * El nuevo trabajo concede, revoca o conserva el acceso en función de los derechos
 * Cobertura completa del ciclo vital mediante el aprovisionamiento, la creación de cuentas y los cambios continuos de autorizaciones.
 
-El artículo de [Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md) se actualizará después de la fecha de lanzamiento.
+El artículo de [Workfront Data Connect data dictionary](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md) se actualizará después de la fecha de lanzamiento.
 
 
 ## Establecer permisos predeterminados para los registros
@@ -394,7 +394,7 @@ Para obtener más información, consulte [Administrar el espacio de trabajo de G
 
 Ahora se puede acceder a las funciones de Workfront Planning desde el servidor MCP de Workfront, de modo que los equipos puedan hacer referencia al contexto de Planning y ejecutar la configuración y las aprobaciones con las nuevas herramientas del conector MCP.
 
-Para obtener más información, consulte [Herramientas de servidor MCP de Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Para obtener más información, consulte [Herramientas de servidor MCP de Adobe Workfront](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Actualizaciones de vista de lista
 

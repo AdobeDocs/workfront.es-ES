@@ -4,7 +4,7 @@ content-type: reference
 description: Aprenda a utilizar el Coordinador de proyectos, un colaborador de IA incorporado que supervisa el estado del proyecto y realiza un seguimiento de las tareas vencidas.
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 8%
@@ -16,9 +16,9 @@ El coordinador del proyecto es un colaborador de IA incorporado que supervisa el
 
 El uso de un coordinador de proyectos no requiere que configure un agente fuera de Workfront.
 
-Para obtener instrucciones sobre cómo configurar un coordinador de proyecto, consulte [Configurar un coordinador de proyecto](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) en el artículo Configurar colaboradores de IA.
+Para obtener instrucciones sobre cómo configurar un coordinador de proyecto, consulte [Configurar un coordinador de proyecto](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) en el artículo Configurar colaboradores de IA.
 
-Para obtener información sobre los colaboradores de IA en general, consulte [Configuración de colaboradores de IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Para obtener información sobre los colaboradores de IA en general, consulte [Configuración de colaboradores de IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Requisitos de acceso
 
@@ -30,7 +30,7 @@ Para obtener información sobre los colaboradores de IA en general, consulte [Co
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] paquete</td> 
-   <td><p>Seleccionar, Prime o Ultimate</p></td> 
+   <td><p>Select, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licencia</td> 
@@ -76,7 +76,7 @@ Para asignar un coordinador de proyecto a un proyecto:
 
 1. Vaya al proyecto para el que desea asignar un coordinador de proyecto.
 1. En el encabezado del proyecto, haga clic en el campo **Coordinador del proyecto**.
-1. Seleccione el coordinador del proyecto que desee asignar.
+1. Select es el coordinador de proyecto que desea asignar.
 
    La ventana muestra una descripción del coordinador del proyecto seleccionado, así como las acciones que realiza el coordinador del proyecto.
 1. Haga clic en **Aplicar**.
@@ -100,4 +100,4 @@ Para mencionar al Coordinador del Proyecto:
 
 ## Configuración del coordinador del proyecto
 
-Para obtener instrucciones sobre cómo configurar el coordinador del proyecto, consulte [Configurar el coordinador del proyecto](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) en el artículo Configurar colaboradores de IA.
+Para obtener instrucciones sobre cómo configurar el coordinador del proyecto, consulte [Configurar el coordinador del proyecto](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) en el artículo Configurar colaboradores de IA.

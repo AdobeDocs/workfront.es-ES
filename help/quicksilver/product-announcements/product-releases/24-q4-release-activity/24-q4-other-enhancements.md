@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 21%
@@ -41,9 +41,9 @@ Para facilitar la visualización rápida de los aspectos destacados de un proyec
 
 Anteriormente, los usuarios podían abrir el Ayudante de IA y escribir un mensaje para crear un resumen del proyecto o actualizar el flujo.
 
-El administrador de Workfront puede habilitar o deshabilitar el Asistente de IA para su organización. El asistente de IA está disponible para instancias con planes Select, Prime y Ultimate.
+El administrador de Workfront puede habilitar o deshabilitar el Asistente de IA para su organización. El asistente de IA está disponible para instancias con planes de Select, Prime y Ultimate.
 
-Para obtener más información, consulte [Resumir mediante el asistente de IA](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+Para obtener más información, consulte [Resumir mediante el asistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md).
 
 ## Adobe AI Assistant disponible en Workfront
 
@@ -57,6 +57,6 @@ Para facilitarle la realización de su trabajo, hemos agregado el asistente de I
 * Proporcionar información de la documentación de Experience League, incorporar instrucciones y material de referencia a Workfront y, al mismo tiempo, vincular a documentación más detallada.
 * Crear y refinar fórmulas para campos de formulario personalizados calculados, generar fórmulas a partir de peticiones de texto o localizar errores en fórmulas existentes.
 
-El administrador de Workfront puede habilitar o deshabilitar el Asistente de IA para su organización. El asistente de IA está disponible para instancias con planes Select, Prime y Ultimate.
+El administrador de Workfront puede habilitar o deshabilitar el Asistente de IA para su organización. El asistente de IA está disponible para instancias con planes de Select, Prime y Ultimate.
 
-Para obtener más información sobre el Asistente de IA en Workfront, consulte [Asistente de IA: índice de artículo](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md).
+Para obtener más información sobre el Asistente de IA en Workfront, consulte [Asistente de IA: índice de artículo](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md).

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27060a08f07aea5fb0d5ac18b8f903ad407510e6
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1464'
 ht-degree: 60%
@@ -168,7 +168,7 @@ La sección Actualizaciones muestra información en las siguientes pestañas:
   >
   >Debe firmar el contrato de asistente de IA o habilitar las preferencias de colaborador y MCP en el área de configuración para usar la pestaña **Resumir comentarios**. Su organización puede tener el asistente de IA o CX Enterprise Coworker para Workfront.
   >
-  >Para obtener más información, consulte [Asistente de IA en Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) y [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+  >Para obtener más información, consulte [Asistente de IA en Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) y [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 
 ### Similitudes y diferencias entre las áreas de Actualizaciones de diferentes objetos
