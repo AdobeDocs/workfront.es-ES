@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 46%
+source-wordcount: '1589'
+ht-degree: 41%
 ---
 # Mover tareas
 
@@ -143,9 +143,20 @@ Tenga en cuenta lo siguiente al mover una tarea:
 
   * Hitos
 
-* Cuando su organización utiliza el almacenamiento en la nube heredado de Workfront y Adobe, no puede mover tareas entre proyectos que utilicen diferentes tipos de almacenamiento.
+* Cuando su organización utiliza el almacenamiento heredado de Workfront y el almacenamiento en la nube de Adobe, puede mover tareas entre proyectos que utilicen el mismo modelo de almacenamiento. También puede mover tareas de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de Adobe en la nube. No puede mover tareas de un proyecto de Adobe Cloud Storage a un proyecto de Workfront Storage heredado.
 
-  Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Cuando mueve una tarea de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de Adobe en la nube:
+
+  * Las subtareas y los problemas se mueven con la tarea.
+  * Los documentos, las carpetas de archivos, las pruebas y los flujos de trabajo de aprobación permanecen en el proyecto original.
+  * Se eliminan las aprobaciones de trabajo y los enlaces de objetos de resolución.
+  * Se eliminan los archivos adjuntos del documento en los comentarios.
+
+  Workfront cambia automáticamente el nombre de la tarea y sus subtareas si sus nombres no siguen las reglas de nomenclatura del almacenamiento en la nube de Adobe.
+
+  Para obtener más información, consulte [Reglas de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Mover tareas a una lista
 
@@ -246,7 +257,8 @@ Además de mover tareas de una lista de tareas, puede mover una tarea al nivel d
      </tr> 
      <tr> 
       <td role="rowheader">Proceso de aprobación</td> 
-      <td>Todos los procesos de aprobación se eliminan de la tarea.</td> 
+      <td><p>Todos los procesos de aprobación se eliminan de la tarea.</p>
+      <p>Cuando se mueve una tarea de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de nube de Adobe, esta opción no está seleccionada y no está disponible.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progreso</td> 
@@ -266,6 +278,8 @@ Además de mover tareas de una lista de tareas, puede mover una tarea al nivel d
       <p>Nota: Si opta por no mover los documentos con la tarea, los documentos se eliminarán y se enviarán a la papelera de reciclaje durante 30 días. Un administrador puede restaurarlos y se restaurarán en la tarea trasladada. </p>
 
    <p>Si la tarea se elimina después de moverla, los documentos restaurados se colocarán en el área Documentos de la página del usuario del administrador que los restaura.</p>
+
+   <p>Cuando se mueve una tarea de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de nube de Adobe, esta opción no está seleccionada y no está disponible. Los documentos permanecen en el proyecto original.</p>
 
    </td> 
      </tr> 

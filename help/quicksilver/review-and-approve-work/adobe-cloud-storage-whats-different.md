@@ -6,10 +6,10 @@ description: Comprenda las principales diferencias en los objetos de almacenamie
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Diferencias en el almacenamiento en la nube de Adobe
 
@@ -40,7 +40,7 @@ El mayor cambio diario con el almacenamiento en la nube de Adobe es el nuevo ár
 | [Asignación de permisos de objeto](#object-permissions-mapping) | Los permisos de Administrar y Contribuir se asignan a Editar y compartir en Frame.io. Ver asignaciones de Solo comentario. | Los permisos se administran en Workfront. Tanto los usuarios de Administrar como los de Contribute obtienen la capacidad de compartir contenido externo en Frame.io. |
 | [Visor de revisión y aprobación](#review-and-approval-viewer) | El visor Frame.io reemplaza al visor de revisión de Workfront. | Se incluye para todos los usuarios de Workfront, incluidos los usuarios externos asignados a una revisión o aprobación. Admite marcado, comentarios con marca de tiempo, historial de versiones, móvil, más de 40 formatos y archivos de hasta 500 GB. |
 | [Reglas de nomenclatura de objetos](#object-naming-rules) | Se aplican reglas de nomenclatura estrictas: nombres únicos dentro de un portafolio o proyecto, sin caracteres especiales, sin punto final ni espacio y un límite de 255 caracteres. | Workfront cambia automáticamente el nombre de los caracteres no válidos de los nombres de portafolio y proyecto. Muestra un error para programas, tareas, problemas y solicitudes. Audite las plantillas que generan nuevos nombres y estructura de proyecto. |
-| [Portabilidad del objeto](#object-portability) | En la mayoría de los casos, solo se pueden mover, copiar y convertir objetos entre modelos de almacenamiento similares. | Puede convertir un objeto heredado al almacenamiento en la nube de Adobe en tres casos específicos. Los documentos y las carpetas de documentos no se mueven del almacenamiento heredado durante la conversión. |
+| [Portabilidad del objeto](#object-portability) | Puede mover o copiar objetos entre proyectos que utilicen el mismo modelo de almacenamiento. También puede mover o copiar algunos objetos del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe. | Al mover o copiar un objeto del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe, los documentos, las carpetas de archivos, las pruebas y los flujos de trabajo de aprobación permanecen en el proyecto o plantilla original. Puede convertir un objeto heredado al almacenamiento en la nube de Adobe en tres casos específicos. |
 | [Funciones no disponibles](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, el visualizador de documentos de Workfront, los documentos favoritos y los documentos de solicitud no forman parte de la experiencia. | Los objetos heredados conservan estas funciones. Workfront Proof no recibirá nuevas inversiones y se retirará en una versión futura. |
 | [Cuota de almacenamiento](#storage-quota) | El almacenamiento se agrupa para proyectos de Workfront heredados y proyectos de almacenamiento en la nube de Adobe a 60 GB por usuario con licencia sin tapa dura. | Los administradores del sistema pueden ver el uso del almacenamiento en la página Información del cliente en Configuración. |
 | [Límite anual de revisión de vídeo](#annual-video-review-cap) | Hay un límite a nivel de organización para las solicitudes de revisión de vídeo en el 10% de las licencias de usuario pagadas de Workfront (estándar y básica). | Una vez que alcances el límite, no puedes crear nuevas revisiones de video hasta el próximo período anual. Recibirá notificaciones en la aplicación al 80 % y al 100 %. El límite no se aplica a los clientes de Frame.io Enterprise. |
@@ -113,13 +113,45 @@ Las siguientes reglas se aplican a los proyectos de Adobe Cloud Storage:
 
 Si introduce caracteres no válidos en el nombre de un portafolio o proyecto, Workfront cambiará automáticamente el nombre. Si introduce caracteres no válidos en un nombre de programa, tarea, problema o solicitud, Workfront muestra un error.
 
+Cuando mueve o copia una tarea, un problema o una tarea de plantilla del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe, Workfront cambia automáticamente el nombre del objeto y sus subtareas si sus nombres no siguen estas reglas. Por ejemplo, Workfront reemplaza cada carácter prohibido con un guión (-).
+
 >[!TIP]
 >
 >Si crea proyectos de almacenamiento en la nube de Adobe a partir de plantillas, revise las plantillas existentes para que los nombres y la estructura de proyecto que generan se ajusten a las reglas anteriores.
 
 ## Portabilidad de objetos
 
-En la mayoría de los casos, los objetos de Workfront solo se pueden mover, copiar y convertir entre modelos de almacenamiento similares. Por ejemplo, puede mover una tarea de un proyecto de almacenamiento en la nube de Adobe a otro proyecto de almacenamiento en la nube Adobe. En tres casos específicos, puede convertir un objeto de almacenamiento de Workfront heredado al almacenamiento en la nube de Adobe.
+En la tabla siguiente se muestra dónde puede mover o copiar objetos de Workfront según su modelo de almacenamiento:
+
+| De | Hasta | Tareas, subtareas, problemas y tareas de plantilla | Proyectos y programas |
+|---|---|---|---|
+| Almacenamiento de Workfront heredado | Almacenamiento de Workfront heredado | Sí | Sí |
+| Almacenamiento en la nube de Adobe | Almacenamiento en la nube de Adobe | Sí | Sí |
+| Almacenamiento de Workfront heredado | Almacenamiento en la nube de Adobe | Sí | No |
+| Almacenamiento en la nube de Adobe | Almacenamiento de Workfront heredado | No | No |
+
+### Mover y copiar objetos de almacenamiento de Workfront heredados al almacenamiento en la nube de Adobe
+
+Cuando mueve una tarea, un problema o una tarea de plantilla del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe:
+
+* Las subtareas y otros objetos secundarios, como comentarios, campos personalizados y asignaciones, se mueven con el objeto.
+* Los documentos, las carpetas de archivos, las pruebas y los flujos de trabajo de aprobación permanecen en el proyecto o plantilla original.
+* Se eliminan las aprobaciones de trabajo, los vínculos de objeto de resolución y los archivos adjuntos del documento en los comentarios.
+
+Al copiar una tarea, un problema o una tarea de plantilla del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe:
+
+* Las subtareas se incluyen en la copia.
+* Los documentos, las carpetas de archivos, las pruebas, las aprobaciones de trabajo y los archivos adjuntos de los documentos en los comentarios no se copian.
+
+### Conversión de objetos de almacenamiento de Workfront heredados al almacenamiento en la nube de Adobe
+
+En tres casos específicos, puede convertir un objeto de almacenamiento de Workfront heredado al almacenamiento en la nube de Adobe:
+
+* Convierta una tarea de almacenamiento de Workfront heredada en un proyecto de almacenamiento en la nube de Adobe.
+* Convierta una cartera de productos de almacenamiento de Workfront heredados en una cartera de productos de almacenamiento en la nube de Adobe.
+* Cree un proyecto de almacenamiento en la nube de Adobe a partir de una plantilla de almacenamiento de Workfront heredada.
+
+Para obtener más información, consulte [Convertir objetos heredados al almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Para obtener más información, consulte [Convertir objetos heredados al almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Funciones no disponibles en los objetos de almacenamiento en la nube de Adobe
 

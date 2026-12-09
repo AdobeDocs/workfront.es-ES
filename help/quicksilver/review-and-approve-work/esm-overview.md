@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 1%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # información general sobre el almacenamiento en nube Adobe
 
@@ -111,7 +111,24 @@ Los objetos de Workfront incluyen portafolios, programas, proyectos, plantillas,
 
 ### Mover, copiar y convertir objetos
 
-En la mayoría de los casos, puede mover, copiar y convertir objetos de Workfront entre modelos de almacenamiento similares. Por ejemplo, puede mover una tarea de un proyecto de almacenamiento en la nube de Adobe a otro proyecto de almacenamiento en la nube Adobe.
+Puede mover, copiar y convertir objetos entre el almacenamiento en la nube de Adobe y el almacenamiento de Workfront heredado, con algunas limitaciones.
+
+### Mover y copiar objetos
+
+En la tabla siguiente se muestra dónde puede mover o copiar objetos de Workfront, según su modelo de almacenamiento:
+
+| De | Hasta | Tareas, subtareas, problemas y tareas de plantilla | Proyectos y programas |
+|---|---|---|---|
+| Almacenamiento de Workfront heredado | Almacenamiento de Workfront heredado | Sí | Sí |
+| Almacenamiento en la nube de Adobe | Almacenamiento en la nube de Adobe | Sí | Sí |
+| Almacenamiento de Workfront heredado | Almacenamiento en la nube de Adobe | Sí | No |
+| Almacenamiento en la nube de Adobe | Almacenamiento de Workfront heredado | No | No |
+
+>[!NOTE]
+>
+>Al mover o copiar un objeto de almacenamiento de Workfront heredado a Adobe Cloud Storage, sus documentos, carpetas de archivos, pruebas y flujos de trabajo de aprobación permanecen en el proyecto o plantilla original. Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+### Convertir objetos
 
 En tres casos específicos, puede convertir un objeto de almacenamiento de Workfront heredado al almacenamiento en la nube de Adobe:
 
@@ -121,7 +138,8 @@ En tres casos específicos, puede convertir un objeto de almacenamiento de Workf
 
 Los documentos y las carpetas de documentos no se mueven del almacenamiento heredado de Workfront al almacenamiento en la nube de Adobe durante ninguna de estas conversiones.
 
-Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) en [Mover a Workfront en el almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Para obtener más información, consulte [Convertir objetos heredados al almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+
 
 ## Habilitar el almacenamiento en la nube de Adobe
 

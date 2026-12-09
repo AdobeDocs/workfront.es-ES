@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
-ht-degree: 86%
+source-wordcount: '1937'
+ht-degree: 79%
 ---
 # Copiar y duplicar tareas
 
@@ -127,9 +127,19 @@ Al copiar una tarea, tenga en cuenta lo siguiente:
 
 * Puede copiar una tarea a la vez, o puede copiar varias tareas a la vez cuando edita tareas en una lista.
 
-* Cuando su organización utiliza el almacenamiento en la nube heredado de Workfront y Adobe, no puede copiar tareas entre proyectos que utilizan diferentes tipos de almacenamiento.
+* Cuando su organización utiliza el almacenamiento heredado de Workfront y el almacenamiento en la nube de Adobe, puede copiar tareas entre proyectos que utilicen el mismo modelo de almacenamiento. También puede copiar tareas de un proyecto de almacenamiento de Workfront heredado a un proyecto de almacenamiento de Adobe en la nube. No puede copiar tareas de un proyecto de almacenamiento en la nube de Adobe a un proyecto de almacenamiento de Workfront heredado.
 
-  Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Cuando copia una tarea de un proyecto de almacenamiento de Workfront heredado en un proyecto de almacenamiento de Adobe en la nube:
+
+  * Las subtareas se incluyen en la copia.
+  * Los documentos, las carpetas de archivos, las pruebas y las aprobaciones de trabajo no se copian.
+  * No se copian los comentarios ni los documentos adjuntos de los comentarios.
+
+  Workfront cambia automáticamente el nombre de la tarea copiada y de sus subtareas si sus nombres no siguen las reglas de nomenclatura del almacenamiento en la nube de Adobe.
+
+  Para obtener más información, consulte [Reglas de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiar tareas en una lista {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Además de copiar tareas en una lista de tareas, también puede copiar una tarea
      </tr> 
      <tr> 
       <td role="rowheader">Proceso de aprobación</td> 
-      <td>Todos los procesos de aprobación se eliminan de la tarea.</td> 
+      <td><p>Todos los procesos de aprobación se eliminan de la tarea.</p>
+      <p>Cuando copia una tarea de un proyecto de almacenamiento de Workfront heredado en un proyecto de almacenamiento de Adobe en la nube, esta opción no está seleccionada y no está disponible.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progreso</td> 
@@ -239,7 +250,8 @@ Además de copiar tareas en una lista de tareas, también puede copiar una tarea
      </tr> 
      <tr> 
       <td role="rowheader">Documentos</td> 
-      <td> <p>Los documentos adjuntos a la tarea no se transfieren a la tarea copiada. Esto incluye versiones, pruebas y documentos vinculados.</p> <p>Esto no incluye las aprobaciones de documentos. Las aprobaciones de documentos nunca se pueden copiar cuando se copia una tarea.</p> </td> 
+      <td> <p>Los documentos adjuntos a la tarea no se transfieren a la tarea copiada. Esto incluye versiones, pruebas y documentos vinculados.</p> <p>Esto no incluye las aprobaciones de documentos. Las aprobaciones de documentos nunca se pueden copiar cuando se copia una tarea.</p>
+      <p>Cuando copia una tarea de un proyecto de almacenamiento de Workfront heredado en un proyecto de almacenamiento de Adobe en la nube, esta opción no está seleccionada y no está disponible.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notificaciones de recordatorio</td> 

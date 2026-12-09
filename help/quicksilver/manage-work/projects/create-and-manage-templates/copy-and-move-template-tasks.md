@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 2229
-ht-degree: 88%
-
+source-wordcount: '2554'
+ht-degree: 77%
 ---
-
 # Copiar y mover tareas de plantilla
 
 <!--Audited: 05/2026-->
@@ -110,33 +108,48 @@ Tenga en cuenta lo siguiente a la hora de copiar tareas de plantilla:
 
 * La siguiente información no se transfiere a la tarea copiada:
 
-   * Hitos
+  * Hitos
 
 * Puede seleccionar copiar algunos elementos asociados con la tarea de plantilla en la tarea copiada durante el proceso de copia. Sin embargo, de forma predeterminada, los siguientes objetos no se transfieren a la tarea copiada:
 
-   * Comentarios del usuario
+  * Comentarios del usuario
 
 * Los formularios personalizados se copian con la tarea de plantilla al copiar una tarea de plantilla. La información de los campos personalizados se transfiere a la nueva tarea de plantilla solo cuando selecciona copiar Datos personalizados.
 
 * Los siguientes elementos se transfieren a la tarea de plantilla copiada de forma predeterminada:
 
-   * Subtareas
+  * Subtareas
 
 Tenga en cuenta lo siguiente a la hora de mover tareas de plantilla:
 
 * La siguiente información se transfiere a la tarea movida de forma predeterminada:
 
-   * Información de formularios y campos personalizados
-   * Subtareas
-   * Comentarios del usuario
+  * Información de formularios y campos personalizados
+  * Subtareas
+  * Comentarios del usuario
 
 * La siguiente información no se transfiere a la tarea movida:
 
-   * Hitos.
+  * Hitos.
 
-* No puede copiar ni mover una tarea de plantilla de una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de Adobe en la nube. Lo contrario también es cierto. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
+* Puede copiar o mover una tarea de plantilla entre plantillas que utilicen el mismo modelo de almacenamiento. También puede copiar o mover una tarea de plantilla de una plantilla de almacenamiento heredada de Workfront a una plantilla de almacenamiento en la nube de Adobe. No puede copiar ni mover una tarea de plantilla de una plantilla de almacenamiento en la nube de Adobe a una plantilla de almacenamiento de Workfront heredada. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
 
-  Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Cuando copia una tarea de plantilla de una plantilla de almacenamiento heredada de Workfront a una plantilla de almacenamiento en la nube de Adobe:
+
+  * Las subtareas se incluyen en la copia.
+  * Los documentos, las carpetas de archivos, las pruebas y las aprobaciones de trabajo no se copian.
+  * Los archivos adjuntos del documento en los comentarios no se copian.
+
+* Cuando mueve una tarea de plantilla de una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de Adobe en la nube:
+
+  * Las subtareas se mueven con la tarea de plantilla.
+  * Los documentos, las carpetas de archivos, las pruebas y los flujos de trabajo de aprobación permanecen en la plantilla original.
+  * Se eliminan las aprobaciones de trabajo y los enlaces de objetos de resolución.
+  * Se eliminan los archivos adjuntos del documento en los comentarios.
+
+* Cuando copia o mueve una tarea de plantilla de una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de Adobe en la nube, Workfront cambia automáticamente el nombre de la tarea de plantilla y sus subtareas si sus nombres no siguen las reglas de nomenclatura de almacenamiento de Adobe en la nube. Para obtener más información, consulte [Reglas de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiar tareas de plantilla
 
@@ -148,7 +161,7 @@ Puede copiar una sola tarea de plantilla o copiar varias tareas de plantilla por
    * Seleccione el nombre de una tarea de plantilla para abrirla.
    * Seleccione una o varias tareas de plantilla en la lista.
 1. (Condicional) Haga clic en el menú **Más** ![Icono de más](assets/more-icon.png) en la parte superior de la lista de tareas de plantilla o a la derecha del nombre de la tarea de plantilla si ha abierto la tarea y, a continuación, haga clic en **Copiar en** o **Copiar**, según desde dónde acceda a la opción Copiar.
-Se abrirá el cuadro Copiar tarea de plantilla.
+Se abre el cuadro Copiar tarea de plantilla.
    ![Copiar cuadro de tareas de plantilla](assets/copy-template-task-box-unshimmed.png)
 1. (Opcional) Cambie el nombre de la tarea de plantilla en el campo **Nombre de tarea de plantilla**.
 
@@ -166,9 +179,9 @@ Se abrirá el cuadro Copiar tarea de plantilla.
 
    >[!TIP]
    >
-   >Debe elegir una plantilla con un tipo de almacenamiento de documento similar. No puede copiar tareas de plantilla en una plantilla con un tipo de almacenamiento diferente al de la plantilla original. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
+   >Puede copiar tareas de plantilla en una plantilla con el mismo modelo de almacenamiento o desde una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de nube de Adobe. No puede copiar tareas de plantilla de una plantilla de almacenamiento en la nube de Adobe a una plantilla de almacenamiento de Workfront heredada. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
    >
-   >Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 
 1. (Condicional) Haga clic en **solicitar acceso** para solicitar acceso a la plantilla de destino si no tiene acceso a la plantilla seleccionada.
@@ -212,7 +225,8 @@ Se abrirá el cuadro Copiar tarea de plantilla.
      </tr> 
      <tr> 
       <td role="rowheader">Proceso de aprobación</td> 
-      <td>Todos los procesos de aprobación se eliminan de la tarea de plantilla.</td> 
+      <td><p>Todos los procesos de aprobación se eliminan de la tarea de plantilla.</p>
+      <p>Cuando copia una tarea de plantilla de una plantilla de almacenamiento heredada de Workfront a una plantilla de almacenamiento en la nube de Adobe, esta opción no está seleccionada y no está disponible.</p></td> 
      </tr>
 
    <tr> 
@@ -232,7 +246,8 @@ Se abrirá el cuadro Copiar tarea de plantilla.
       <td role="rowheader">Documentos</td> 
       <td> <p>Los documentos adjuntos a la tarea de plantilla no se transfieren a la tarea de plantilla copiada. Esto incluye versiones, pruebas y documentos vinculados.</p> <p><b>NOTA</b></p>
 
-   <p>Esto no incluye las aprobaciones de documentos. Las aprobaciones de documentos nunca se pueden copiar cuando se copia una tarea de plantilla.</p> </td> 
+   <p>Esto no incluye las aprobaciones de documentos. Las aprobaciones de documentos nunca se pueden copiar cuando se copia una tarea de plantilla.</p>
+      <p>Cuando copia una tarea de plantilla de una plantilla de almacenamiento heredada de Workfront a una plantilla de almacenamiento en la nube de Adobe, esta opción no está seleccionada y no está disponible.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notificaciones de recordatorio</td> 
@@ -278,7 +293,7 @@ Puede mover una tarea de plantilla a otra tarea de plantilla de la misma plantil
    * Seleccione el nombre de una tarea de plantilla para abrirla.
    * Seleccione una o varias tareas de plantilla en la lista.
 1. (Condicional) Haga clic en el menú **Más** ![Icono de más](assets/more-icon.png) en la parte superior de la lista de tareas de plantilla o a la derecha del nombre de la tarea de plantilla si ha abierto la tarea y, a continuación, haga clic en **Mover a** o **Mover**, según desde dónde acceda a la opción Mover.
-Se abrirá el cuadro Mover tarea de plantilla.
+Se abre el cuadro Mover tarea de plantilla.
    ![Mover cuadro de tarea de plantilla](assets/move-template-task-box-unshimmed.png)
 
 1. (Opcional) Cambie el nombre de la tarea de plantilla en el campo **Nombre de tarea de plantilla**.
@@ -293,9 +308,9 @@ Se abrirá el cuadro Mover tarea de plantilla.
    >
    >* También puede empezar a escribir el número de referencia o introducir el ID de la plantilla. Esto puede ayudarle a distinguir entre plantillas con nombres idénticos.
    >
-   >* Debe elegir una plantilla con un tipo de almacenamiento de documento similar. No puede copiar tareas de plantilla en una plantilla con un tipo de almacenamiento diferente al de la plantilla original. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
+   >* Puede mover tareas de plantilla a una plantilla con el mismo modelo de almacenamiento o de una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de nube de Adobe. No puede mover tareas de plantilla de una plantilla de almacenamiento en la nube de Adobe a una plantilla de almacenamiento de Workfront heredada. Es posible que la instancia de Workfront no tenga ambos tipos de almacenamiento de documentos.
    >
-   >Para obtener más información, vea [Información general sobre la administración de documentos de proyectos y objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Para obtener más información, consulte [Portabilidad de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) en [Novedades del almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 1. (Condicional) Haga clic en **solicitar acceso** para solicitar acceso a la plantilla si no tiene acceso a la plantilla de destino.
 1. (Condicional) Continúe moviendo la tarea de plantilla a la plantilla de destino seleccionada sin solicitar acceso si tiene acceso para añadir tareas de plantilla a una de las tareas de plantilla de la plantilla de destino.
@@ -341,7 +356,8 @@ Se abrirá el cuadro Mover tarea de plantilla.
      </tr> 
      <tr> 
       <td role="rowheader">Proceso de aprobación</td> 
-      <td>Todos los procesos de aprobación se eliminan de la tarea de plantilla.</td> 
+      <td><p>Todos los procesos de aprobación se eliminan de la tarea de plantilla.</p>
+      <p>Cuando se mueve una tarea de plantilla de una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de nube de Adobe, esta opción no está seleccionada y no está disponible.</p></td> 
      </tr>
 
    <tr> 
@@ -367,6 +383,8 @@ Se abrirá el cuadro Mover tarea de plantilla.
       <li>Si opta por no mover los documentos con la tarea de plantilla, los documentos se eliminan y se colocan en la papelera de reciclaje durante 30 días. Un administrador puede restaurarlos y estos se restaurarán en la tarea de plantilla que se ha movido.
 
    Si la tarea de plantilla se elimina después de moverla, los documentos restaurados se colocarán en el área Documentos de la página de usuario del administrador que los restaura. </li> </ul>
+
+   <p>Cuando se mueve una tarea de plantilla de una plantilla de almacenamiento de Workfront heredada a una plantilla de almacenamiento de nube de Adobe, esta opción no está seleccionada y no está disponible. Los documentos permanecen en la plantilla original.</p>
 
    </td> 
      </tr> 
