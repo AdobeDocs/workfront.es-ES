@@ -26,19 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
-ht-degree: 88%
-
+source-wordcount: '2393'
+ht-degree: 90%
 ---
-
 # Creación y edición de planes en [!DNL Scenario Planner]
 
-<span class="preview">La información de esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Puede crear planes como parte del uso de [!DNL Workfront Scenario Planner] al priorizar la estrategia de nivel superior de su compañía. Para obtener más información sobre los planes, consulte [Información general sobre los planes en [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
 
@@ -147,7 +146,7 @@ Para crear o editar un plan:
 
 Se muestra una lista de los planes existentes que ha creado en [!DNL Workfront Scenario Planner].
 
-1. (Opcional) Haga clic en el icono **[!UICONTROL Filtro]** ![Icono de filtro](assets/filter-icon-34x37.png), <span class="preview">o en el icono **Tabla** ![Icono de tabla](assets/table-icon.png)</span> en la parte superior de la lista y seleccione una de las siguientes opciones:
+1. (Opcional) En el menú desplegable **Icono de tabla** ![Icono de tabla](assets/table-icon.png), seleccione una de las siguientes opciones:
 
    | Filtro | Descripción |
    |---|---|
@@ -239,7 +238,7 @@ Se muestra una lista de los planes existentes que ha creado en [!DNL Workfront S
 
    >[!TIP]
    >
-   >La unidad de asignación de roles (ETC u horas) que [!DNL Workfront] utiliza para este plan se muestra entre paréntesis en el título del cuadro.
+   >La unidad de asignación de funciones (ETC u horas) que [!DNL Workfront] utiliza para este plan se muestra entre paréntesis en el título del cuadro.
 
    ![Agregando personas al plan](assets/adding-people-to-plan-350x206.png)
 

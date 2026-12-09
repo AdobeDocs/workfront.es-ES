@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '1184'
 ht-degree: 8%
@@ -137,7 +137,7 @@ Además, puede mejorar su experiencia con documentos de [!DNL Workfront] con int
 
 1. (Opcional) Para almacenar documentos en una aplicación de servicios de documentos y no en [!DNL Workfront], seleccione **[!UICONTROL Impedir que los usuarios almacenen documentos en [!DNL Workfront]].**
 
-1. Seleccione las integraciones que desee activar.
+1. Select habilita las integraciones que desea.
 1. Haga clic en **[!UICONTROL Guardar]**.
 
 Si está configurando integraciones con [!DNL Workfront DAM], puede permitir que [!DNL Workfront] incluya metadatos con los documentos. Para obtener información acerca de la asignación de metadatos, vea [Configurar la asignación de metadatos](../../administration-and-setup/configure-integrations/set-up-metadata-mapping.md).
@@ -255,8 +255,8 @@ Para configurar [!DNL Workfront] para enviar metadatos a [!DNL Workfront DAM]:
 
 1. Haga clic en **[!UICONTROL Documentos]** > **[!UICONTROL Asignación de metadatos]**.
 
-1. En el campo **[!UICONTROL Seleccionar campo de Source para asignación]**, empiece a escribir el nombre del campo de Workfront que desea asignar a [!DNL Workfront DAM] y, a continuación, selecciónelo cuando lo vea en la lista.
-1. En **[!UICONTROL Seleccionar campo de destino para asignación]**, seleccione el campo [!DNL Workfront DAM] que desee rellenar con la información del campo [!DNL Workfront] seleccionado.
+1. En el campo **[!UICONTROL Campo de Source de Select para la asignación]**, empiece a escribir el nombre del campo de Workfront que desea asignar a [!DNL Workfront DAM] y, a continuación, selecciónelo cuando lo vea en la lista.
+1. En el **[!UICONTROL Campo de destino de Select para la asignación]**, seleccione el campo [!DNL Workfront DAM] que desee rellenar con la información del campo [!DNL Workfront] seleccionado.
 
    >[!NOTE]
    >

@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 43%
@@ -114,7 +114,7 @@ Para crear una tarea predecesora para una tarea de proyecto:
 
    ![Cuadro de diálogo Agregar predecesora](assets/add-predecessor-dialog-box.png)
 
-1. Seleccione la casilla de verificación **Forzado** si desea forzar la relación de predecesoras entre las dos tareas.
+1. Select marcó la casilla de verificación **Forzada** si desea forzar la relación de predecesoras entre las dos tareas.
 
    Para obtener más información, vea [Aplicar predecesoras](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md).
 

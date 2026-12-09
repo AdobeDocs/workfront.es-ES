@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '2139'
+source-wordcount: '2144'
 ht-degree: 6%
 ---
 <!--update metadata with real information at release-->
@@ -330,13 +330,15 @@ Debe quitar su acceso al espacio de trabajo si desea que no tengan permisos para
 
 No puede quitar un usuario de los permisos heredados.
 
+### Quitar el permiso de un usuario de un registro
+
 {{step1-to-planning}}
 
 1. Abra el espacio de trabajo cuyos registros desee dejar de compartir y, a continuación, haga clic en una tarjeta de tipo de registro. Se abre la página de tipo de registro.
 1. Realice una de las siguientes acciones:
 
    * En la vista de tabla, pase el ratón sobre el nombre de un registro, haga clic en el menú **Más** ![Menú más](assets/more-menu.png) y, a continuación, haga clic en **Compartir**.
-   * En la vista de tabla, seleccione uno o varios registros y, a continuación, haga clic en **Compartir** en la barra de herramientas azul situada en la parte inferior de la lista.
+   * En la vista de tabla, seleccione un registro y, a continuación, haga clic en **Compartir** en la barra de herramientas azul situada en la parte inferior de la lista.
 
      Debe seleccionar registros creados en el mismo espacio de trabajo.
    * En cualquier vista, haga clic en el nombre de un registro y, a continuación, haga clic en **Compartir** en la esquina superior derecha de la página de detalles del registro.
@@ -351,3 +353,31 @@ No puede quitar un usuario de los permisos heredados.
    Las personas ya no tienen los permisos indicados para el registro. Sin embargo, aún tienen permisos para el tipo de registro y el espacio de trabajo, a menos que también los quite de esos permisos.
 
    No hay notificación para los usuarios que se han eliminado del acceso al registro de que ya no tienen estos permisos.
+
+<!--   
+
+<div class="preview">
+
+### Remove users' record permissions in bulk
+
+{{step1-to-planning}}
+
+1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
+1. From the table view, click to select the records you want to remove permissions for, then click **Share** in the blue bar at the bottom of the view. 
+
+   The **Share** box opens.
+1. Add the name of a user, group, team, company, or job role whose permissions you want to remove, then expand the permissions drop-down menu to the right of their name, and click **Cancel past sharing**. 
+
+   ![Remove record permissions in bulk](assets/remove-record-permissions-in-bulk.png)
+
+   (********************check the ui text above - sent changes to team******************)
+
+1. Click **Save**.
+
+   People no longer have the indicated permissions to the records. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
+   
+   There is no notification for the users that have been removed from accessing the records that they no longer have these permissions.
+
+</div>
+
+-->

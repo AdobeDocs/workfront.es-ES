@@ -25,10 +25,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 59%
+source-wordcount: '868'
+ht-degree: 58%
 ---
 # Crear cuadro de resultados
 
@@ -145,7 +145,7 @@ Puede crear un informe de valoración copiando y editando uno existente.
 {{step-1-to-setup}}
 
 1. Haga clic en **[!UICONTROL Cuadros de resultados]** en el panel izquierdo.
-1. Seleccione un cuadro de mandos en la lista y, a continuación, haga clic en **Copiar** en la parte superior de la lista del cuadro de mandos <span class="preview"> o en **Copiar** ![Copiar icono del cuadro de mandos](assets/copy-scorecard-icon.png) en la parte inferior de la lista</span>.
+1. Select un cuadro de mandos en la lista y, a continuación, haga clic en **Copiar** en la parte superior de la lista del cuadro de mandos <span class="preview"> o en **Copiar** ![Copiar icono del cuadro de mandos](assets/copy-scorecard-icon.png) en la parte inferior de la lista</span>.
 
    Se abre el cuadro de resultados **Copiar**.
 
@@ -164,6 +164,7 @@ Puede crear un informe de valoración copiando y editando uno existente.
 1. Haga clic en **Guardar**.
 
    Esto crea un nuevo cuadro de resultados con la misma información que el original. Los jefes de proyecto ahora pueden adjuntarlo a su caso empresarial de proyecto.
+1. (Opcional) Haga clic en **Exportar** y, a continuación, elija **CSV** o **XLSX** para exportar una lista de cuadros de resultados a un archivo de Excel o separado por comas.
 
 ## Aplicar un cuadro de resultados a un proyecto
 

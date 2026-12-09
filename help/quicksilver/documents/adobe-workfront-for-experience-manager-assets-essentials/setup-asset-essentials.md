@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
-ht-degree: 88%
+source-wordcount: '689'
+ht-degree: 86%
 ---
 # Configurar la integración de Experience Manager Assets Essentials
 
@@ -97,8 +97,11 @@ Para obtener más información sobre esta tabla, consulte [Requisitos de acceso 
 
 {{step-1-to-setup}}
 
-1. Seleccione **Documentos** ![icono de documentos](assets/document-icon.png) en el panel izquierdo y luego seleccione **Experience Manager Assets**.
-1. Seleccione **Añadir integración de Experience Manager**.
+1. **Documentos** ![icono de documentos](assets/document-icon.png) de Select en el panel izquierdo y, a continuación, seleccione **Experience Manager Assets**.
+1. Haga clic en **Agregar integración de Experience Manager**.
+
+Se abre la casilla **Experience Manager Assets**.
+
 1. Especifique lo siguiente:
 
    <table>

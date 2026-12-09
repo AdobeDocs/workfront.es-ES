@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
-ht-degree: 72%
+source-wordcount: '1012'
+ht-degree: 71%
 ---
 # Crear temas de la cola
 
@@ -135,7 +135,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
    Para obtener información sobre la creación de grupos de temas, consulte [Crear grupos de temas](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md).
 
 1. Haga clic en **Temas de cola** en el panel izquierdo.
-1. Haga clic en **Nuevo tema de la cola**.
+1. Haga clic en **Nuevo tema de cola**.
 1. En el formulario **Nuevo tema de la cola**, escriba lo siguiente:
 
    <table style="table-layout:auto"> 
@@ -197,6 +197,10 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 1. Haga clic en **Guardar**.\
    El tema de la cola ya está disponible para usar y se puede ver en el área de solicitudes de Workfront, después de seleccionar una cola de solicitudes y un grupo de temas.
+1. (Opcional) Haga clic en **Exportar** en una lista de temas de la cola para exportar la lista a uno de los siguientes archivos:
+
+   * CSV
+   * XLSX
 
 ## Editar un tema de cola
 
@@ -204,7 +208,7 @@ Para editar un tema de la cola existente:
 
 1. Vaya al proyecto o plantilla que contiene el tema de la cola que desea editar.
 1. Haga clic en **Temas de cola** en el panel izquierdo.
-1. Seleccione la casilla de verificación situada junto al tema de la cola que desee editar y haga clic en **Editar** en la barra de acciones azul de la parte inferior de la pantalla.
+1. Select activó la casilla de verificación situada junto al tema de la cola que desea editar y, a continuación, hizo clic en **Editar** en la barra de acciones azul de la parte inferior de la pantalla.
 
 Para obtener información acerca de las opciones de edición disponibles, vea [Crear un tema de cola](#create-a-queue-topic) en este artículo.
 
