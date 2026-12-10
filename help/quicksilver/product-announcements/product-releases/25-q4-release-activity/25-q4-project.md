@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 27%
@@ -43,7 +43,7 @@ La nueva función Project Health utiliza la potencia de AI Assistant para ofrece
 
 El Asistente de inteligencia artificial puede generar una evaluación del estado del proyecto para un proyecto, un programa y varios proyectos.
 
-Para obtener más información, consulte [Resumen de estado del proyecto](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+Para obtener más información, consulte [Resumen de estado del proyecto](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 Esta función se encuentra actualmente en fase beta.
 

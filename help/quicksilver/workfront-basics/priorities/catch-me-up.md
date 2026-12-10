@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 27%
@@ -32,7 +32,7 @@ Póngase al día (con tecnología del asistente de IA de Workfront) que resume l
 
 >[!NOTE]
 >
->Esta función solo está disponible para los clientes en la experiencia de Unified Adobe mediante el asistente de IA. Para obtener más información sobre el Asistente de IA, consulte [Descripción general del Asistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Esta función solo está disponible para los clientes en la experiencia de Unified Adobe mediante el asistente de IA. Para obtener más información sobre el Asistente de IA, consulte [Descripción general del Asistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 ## Requisitos de acceso
 
@@ -66,7 +66,7 @@ Para obtener más información sobre el contenido de esta tabla, consulte [Requi
 
    ![botón para ponerme al día](assets/catch-me-up-button.png)
 
-1. Seleccione el periodo de tiempo deseado:
+1. Select el periodo de tiempo deseado:
    * **Resumir las últimas 24 horas**
    * **Resumir los últimos 3 días**
    * **Resumir los últimos 7 días**

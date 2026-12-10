@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '913'
 ht-degree: 7%
@@ -124,6 +124,6 @@ Para aclarar cómo AI Assistant encuentra respuestas a preguntas sobre proyectos
 
 Anteriormente, esta información no estaba disponible en la respuesta del asistente de IA.
 
-Para obtener información sobre cómo usar el Asistente de IA para obtener información sobre los elementos de Workfront, vea [Usar el Asistente de IA para trabajar con proyectos, tareas y problemas](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Para obtener información sobre cómo usar el Asistente de IA para obtener información sobre los elementos de Workfront, vea [Usar el Asistente de IA para trabajar con proyectos, tareas y problemas](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 

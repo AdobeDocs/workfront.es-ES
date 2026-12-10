@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '954'
+source-wordcount: '955'
 ht-degree: 4%
 ---
 # Introducción al Revisor de IA de Workfront
@@ -53,7 +53,7 @@ Cualquier usuario puede agregar el revisor de IA a una solicitud de revisión y 
 * Su organización debe tener GenStudio Foundation.
   * El revisor de IA de Workfront proporciona la funcionalidad disponible en GenStudio Foundation para los flujos de trabajo de revisión y aprobación de recursos. No es necesario que acceda directamente a GenStudio Foundation para completar su trabajo. El acceso a la funcionalidad de GenStudio Foundation a través de AI Reviewer se encuentra dentro de los términos de su contrato de Workfront.
 * Adobe debe tener registrado un acuerdo de Adobe Gen AI.
-Para obtener más información sobre la firma del acuerdo, consulte [Firmar el acuerdo de Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Para obtener más información sobre la firma del acuerdo, consulte [Firmar el acuerdo de Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * El revisor de IA no está disponible en entornos de espacio aislado.
 
 
@@ -96,7 +96,7 @@ Una vez que se ha configurado al menos una marca, los administradores de Workfro
 
 Los revisores de IA se pueden asignar a plantillas de aprobación y a solicitudes de revisión y aprobación individuales.
 
-Para obtener más información, consulte [Configuración de colaboradores de IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Para obtener más información, consulte [Configuración de colaboradores de IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Qué evalúa AI Reviewer {#what-ai-reviewer-evaluates}
 

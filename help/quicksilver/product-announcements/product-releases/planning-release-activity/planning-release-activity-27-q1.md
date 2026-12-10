@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '4014'
 ht-degree: 2%
@@ -91,7 +91,7 @@ El tipo de registro de activación ahora incluye un campo de conexión de marca 
 
 Ahora puede crear y administrar calendarios, festividades y eventos personalizados de Workfront Planning mediante las herramientas de calendario de Planning en el servidor MCP de Workfront. Estas herramientas funcionan desde cualquier cliente de IA compatible con MCP, incluidos Claude, Copilot y otros mazos de IA.
 
-Para obtener más información, consulte [Herramientas de servidor MCP de Adobe Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Para obtener más información, consulte [Herramientas de servidor MCP de Adobe Workfront](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Configuración de eventos personalizados y festivos
 
