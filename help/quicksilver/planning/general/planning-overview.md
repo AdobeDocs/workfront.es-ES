@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
-ht-degree: 64%
+source-wordcount: '1347'
+ht-degree: 62%
 ---
 # Introducción a Planificación de Workfront de Adobe
 
@@ -195,7 +195,8 @@ Para localizar Planificación de Workfront:
 
 * [Introducción a la integración de Planificación de Workfront de Adobe y Adobe GenStudio for Performance Marketing](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md): puede administrar registros desde GenStudio for Performance Marketing en el área de trabajo de GenStudio en Planificación de Workfront. Debe adquirir una licencia de GenStudio for Performance Marketing.
 
-* [Información general sobre paneles de lienzo](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md): puede ver información de Workfront Planning en un informe en Workfront mediante el panel de lienzo de Workfront. Debe adquirir una licencia de flujo de trabajo de Workfront para tener acceso al panel de lienzo.
+* [Información general sobre paneles de lienzo](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta): puede ver la información de Workfront Planning en un informe en Workfront mediante el panel de lienzo de Workfront. Debe adquirir una licencia de flujo de trabajo de Workfront para tener acceso al panel de lienzo.
+* [Espacio de ideación para Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta): capacidad de ideación estratégica impulsada por IA de Adobe, integrada directamente en Workfront Planning. Proporciona a los equipos de marketing un punto de partida estructurado y basado en datos para la estrategia de campaña, y reemplaza la investigación manual y las conjeturas por informes generados por IA basados en el historial de rendimiento real de una organización.
 
 
 <!--

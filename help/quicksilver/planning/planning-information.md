@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '796'
-ht-degree: 66%
+source-wordcount: '869'
+ht-degree: 60%
 ---
 # Índice general de información y artículos para Adobe Workfront Planning
 
@@ -122,11 +122,13 @@ Las secciones siguientes contienen artículos que describen en detalle las funci
 
 * [Usar el servidor MCP de Workfront para objetos de Planning](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md): El servidor MCP de Adobe Workfront le permite buscar, crear, actualizar y administrar elementos de Workfront solicitando una plataforma auténtica de IA en lenguaje natural. La plataforma decide qué acciones de Workfront llamar y gestiona la conversación con Workfront por usted.
 
+* [Información general sobre Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md): Una interfaz conversacional en la que se describe un objetivo en lenguaje sencillo y, a continuación, se planifica, ejecuta y valida el trabajo en Workfront Planning y en otros sistemas Adobe conectados antes de devolverlo para su aprobación. CX Enterprise Coworker preserva todo lo que hace AI Assistant hoy en día, a la vez que agrega capacidades integrales más potentes tanto en una nueva experiencia de pantalla completa como en el carril derecho de Workfront.
+
 * [Configurar automatizaciones de Planificación de Workfront de Adobe](/help/quicksilver/planning/records/configure-automations-to-create-records.md): puede configurar automatizaciones en Planificación de Workfront de Adobe que, cuando se activen, creen objetos en Workfront o registros en Planificación de Workfront cuando se activen a partir de un registro de Planificación.
 
 * [Integración de Adobe Workfront Planning y Adobe GenStudio for Performance Marketing: índice de artículo](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md): puede administrar registros desde GenStudio for Performance Marketing en el área de trabajo de GenStudio en Workfront Planning.
 
-* **Funciones de informes de Workfront Planning**: puede ver información de Workfront Planning en un informe mediante el panel de lienzo de Workfront o en Workfront Data Connect que usa tecnología de Snowflake. Para obtener más información, consulte [Informes de Adobe Workfront Planning: índice de artículo](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md).
+* **Funciones de informes de Workfront Planning**: puede ver la información de Workfront Planning en un informe mediante Workfront Canvas Dashboard (Beta) o en Workfront Data Connect, que usa la tecnología Snowflake. Para obtener más información, consulte [Informes de Adobe Workfront Planning: índice de artículo](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md).
 
 * [Prácticas recomendadas de Adobe Workfront Planning: índice de artículos](/help/quicksilver/planning/best-practices.md/best-practices-article-index.md): Obtenga información sobre cómo implementar Adobe Workfront Planning en su organización mediante una estrategia que priorice la seguridad, minimice las interrupciones y ofrezca ventajas rápidas.
 
