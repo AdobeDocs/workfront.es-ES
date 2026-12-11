@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 9%
@@ -238,9 +238,9 @@ Las mejoras de esta página están disponibles en el entorno de vista previa. Es
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configuración del colaborador de IA creado previamente por el coordinador de admisión</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurar el colaborador de IA creado previamente para el revisor de solicitudes</a></p>
                 <p>[!BADGE Versión simultánea]{type=Neutral}</p>
-                <p>Los administradores ahora pueden configurar el coordinador de admisión, un colaborador de IA creado previamente, como un agente de trabajo que comprueba los problemas para ver si falta información, si no está clara o si es incoherente.</p>
+                <p>Los administradores ahora pueden configurar el Revisor de solicitudes, un colaborador de IA creado previamente, como un agente de trabajo que comprueba los problemas para ver si falta información, si no está clara o si es incoherente.</p>
             </td>
             <td><p>12 de noviembre de 2026</p></td>
             <td><p>12 de noviembre de 2026</p></td>

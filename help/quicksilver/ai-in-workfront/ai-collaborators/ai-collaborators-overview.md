@@ -16,7 +16,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 2%
@@ -27,7 +27,7 @@ Los colaboradores de IA son agentes de IA que se pueden asignar a tareas del mis
 
 Los tipos de colaborador de IA disponibles son Revisor de IA, Agentes de trabajo y Coordinadores de proyectos.
 
-Para los agentes de trabajo, puede conectar un agente desde una plataforma externa compatible, un colaborador de IA creado previamente, como el coordinador de admisión, o, si su organización tiene Adobe CX Coworker habilitado, el colaborador de CX Enterprise Coworker. La opción Adobe Native no requiere credenciales de plataforma externa. Para obtener una lista de opciones, consulte [Configuración de colaboradores de IA pregenerados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
+Para los agentes de trabajo, puede conectar un agente desde una plataforma externa compatible, un colaborador de IA creado previamente, como el revisor de solicitudes o, si su organización tiene Adobe CX Coworker habilitado, el colaborador de CX Enterprise Coworker. La opción Adobe Native no requiere credenciales de plataforma externa. Para obtener una lista de opciones, consulte [Configuración de colaboradores de IA pregenerados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
 ## Colaboradores de IA en el trabajo
 
