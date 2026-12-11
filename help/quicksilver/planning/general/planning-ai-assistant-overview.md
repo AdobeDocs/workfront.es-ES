@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '928'
-ht-degree: 52%
+source-wordcount: '1006'
+ht-degree: 48%
 ---
 # Información general sobre el asistente de IA de Planificación de Workfront de Adobe
 
@@ -53,7 +53,19 @@ Los comandos del usuario y la ejecución por parte de la IA de esos comandos fun
 
 >[!IMPORTANT]
 >
->En algunas organizaciones, el Asistente para IA fue sustituido por CX Enterprise Coworker. Para obtener más información, consulte [Descripción general de Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md).
+>A partir de septiembre de 2026, AI Assistant pasará a ser CX Enterprise Coworker, una interfaz conversacional para realizar el trabajo.
+>
+>El asistente de IA no estará disponible después del 15 de abril de 2027.
+>
+>Actualmente, los compañeros de trabajo no están disponibles para las organizaciones de atención médica, finanzas u otras industrias con datos confidenciales.
+>
+>Estas organizaciones disponen de un asistente de IA si aceptaron el acuerdo de IA antes del lanzamiento de CX Enterprise Coworker.
+>
+>Consulte también los siguientes artículos:
+>
+>* Para obtener información acerca de Coworker for Workfront: [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+>
+>* Para obtener información acerca de Coworker para Workfront Planning: [Descripción general de Adobe Workfront Planning CX Enterprise Coworker](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
 
 ## Requisitos de acceso
 
