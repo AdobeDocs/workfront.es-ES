@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
-ht-degree: 71%
+source-wordcount: '542'
+ht-degree: 59%
 ---
 # Información general sobre los campos de Workfront Planning
 
@@ -53,9 +53,30 @@ Añada nuevos campos en Planificación de Workfront de Adobe que reflejen el cic
   * [Editar configuración de campo](/help/quicksilver/planning/fields/edit-fields.md)
   * [Eliminación de campos](/help/quicksilver/planning/fields/delete-fields.md)
 
+* Los nombres de campo son únicos para un tipo de registro.
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * Los campos asociados a un tipo de registro están disponibles para asociarse a todos los registros de ese tipo. <!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * Los campos asociados a un tipo de registro no se pueden añadir a otro tipo de registro. <!-- this will change when they open the Field library tab when creating a field-->
+
+* Los campos agregados a un tipo de registro global se agregan automáticamente a un espacio de trabajo secundario donde ese tipo de registro se importó anteriormente.
+
+<div class="preview">
+
+* Los campos añadidos al espacio de trabajo secundario de un tipo de registro solo existen en el espacio de trabajo secundario. No se agregan al espacio de trabajo principal del tipo de registro global.
+
+</div>
 
 * Puede crear campos manual o automáticamente de las siguientes maneras:
 
@@ -101,7 +122,7 @@ Añada nuevos campos en Planificación de Workfront de Adobe que reflejen el cic
 
 * No se puede acceder a los campos de Planificación de Workfront desde Workfront.
 
-* Los campos de Workfront solo son accesibles desde Planificación de Workfront cuando se conectan tipos de registro con tipos de objetos de Workfront y se añaden campos vinculados o de búsqueda desde objetos de Workfront. Para obtener más información, consulte [Conectar tipos de registros](/help/quicksilver/planning/architecture/connect-record-types.md).
+* Los campos de los objetos de Workfront solo son accesibles desde Workfront Planning cuando se conectan tipos de registro con tipos de objetos de Workfront y se agregan campos vinculados o de búsqueda desde objetos de Workfront. Para obtener más información, consulte [Conectar tipos de registros](/help/quicksilver/planning/architecture/connect-record-types.md).
 
 * Puede ver y actualizar la configuración de los campos que ha creado usted o cualquier otro usuario, si tiene permisos de administración en el espacio de trabajo y el tipo de registro al que pertenece el campo.
 

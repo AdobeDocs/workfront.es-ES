@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # Información general de jerarquía y ruta
@@ -55,6 +55,7 @@ Las siguientes son ventajas de utilizar jerarquías en los espacios de trabajo:
 
 * Se pueden crear hasta cinco jerarquías para un espacio de trabajo.
 * Puede tener hasta 4 tipos de registros y objetos conectados en una jerarquía.
+* Las conexiones entre tipos de registros se transfieren aún más a las conexiones entre registros de esos tipos. Puede ver las conexiones de registros en sus rutas de exploración <!--<span class="preview">or the hierarchy map tab</span>-->.
 * Sólo se pueden conectar los tipos de objeto siguientes en una jerarquía de espacio de trabajo:
   * Tipos de registro que pertenecen al espacio de trabajo en el que está creando las jerarquías.
   * Proyectos de Workfront. Los proyectos de Workfront no se pueden agregar como principales de otros tipos de registro. Siempre son el último tipo de objeto de una jerarquía.
@@ -106,6 +107,15 @@ Cuando se crean jerarquías entre tipos de registros, se generan rutas de explor
 Por ejemplo, si crea una jerarquía y conecta Campañas con Tácticas y, a continuación, con Actividades, cuando navega a un registro de cualquiera de los tipos conectados en la jerarquía, puede ver en qué parte de la jerarquía se coloca el registro. Si el registro se muestra en varios espacios de trabajo, puede ver las rutas en cada espacio de trabajo empezando por el nombre del espacio de trabajo en la ruta de exploración.
 
 ![Ruta de exploración](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 Tenga en cuenta lo siguiente:
 
