@@ -6,10 +6,10 @@ description: Descubra cómo el comparador de versiones, un colaborador de IA cre
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 8%
+source-wordcount: '366'
+ht-degree: 7%
 ---
 # Comparador de versiones
 
@@ -50,6 +50,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 * Un administrador de Workfront debe habilitar el comparador de versiones para poder utilizarlo.
 * Su organización debe utilizar la nueva experiencia Documentos. Para obtener más información, consulte [Información general sobre el almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Su organización debe tener Adobe CX Coworker habilitado. Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Debe tener suficientes créditos de CX Enterprise Coworker para realizar las operaciones que usa el comparador de versiones.
 
 ## Configurar el comparador de versiones

@@ -6,10 +6,10 @@ description: Obtenga información sobre cómo el generador de resumen de context
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
-ht-degree: 17%
+source-wordcount: '388'
+ht-degree: 16%
 ---
 # Generador de resumen de contexto
 
@@ -52,6 +52,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
   Para obtener instrucciones, consulte [Conectar registros](/help/quicksilver/planning/records/connect-records.md)
 * Un objeto de Workfront debe estar conectado a un registro de Workfront Planning antes de que el generador de resumen de contexto pueda actualizar ese objeto con cambios en el registro.
+* Su organización debe tener Adobe CX Coworker habilitado. Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Debe contar con créditos CX Enterprise Coworker suficientes para realizar las operaciones que utiliza el generador de resumen de contexto.
 
 ## Activación del resumen de contexto
