@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Configuración de colaboradores de IA pregenerados
-description: Como administrador de Adobe Workfront, puede configurar los colaboradores de IA creados previamente desde Adobe, como el coordinador de admisión, como agentes de trabajo que los usuarios pueden asignar a tareas y problemas.
+description: Como administrador de Adobe Workfront, puede configurar los colaboradores de IA creados previamente desde Adobe, como el revisor de solicitudes, como agentes de trabajo que los usuarios pueden asignar a tareas y problemas.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '716'
 ht-degree: 5%
 ---
 # Configuración de colaboradores de IA pregenerados
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
@@ -74,7 +70,7 @@ Para ver los pasos completos, consulte [Configurar un agente de trabajo en el en
 
 <div class="preview">
 
-Activa un colaborador de IA creado previamente desde la página **Agregar colaborador**. En **Colaboradores nativos de Adobe**, haga clic en el colaborador que desee configurar, como **Coordinador de admisión** o **CX Coworker**. Algunos colaboradores creados previamente se enumeran en **Listo para usar**, donde se activan mediante un conmutador.
+Activa un colaborador de IA creado previamente desde la página **Agregar colaborador**. En **Colaboradores nativos de Adobe**, haga clic en el colaborador que desee configurar, como **Revisor de solicitudes** o **CX Coworker**. Algunos colaboradores creados previamente se enumeran en **Listo para usar**, donde se activan mediante un conmutador.
 
 Para ver los pasos de las áreas Detalles y Déclencheur, consulte [Configuración de un colaborador en el entorno de vista previa](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -90,13 +86,13 @@ Un agente de CX Enterprise Coworker con tecnología de Adobe Agent Orchestrator.
 
 Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-### Coordinador de admisión {#intake-coordinator}
+### Revisor de solicitudes {#request-reviewer}
 
-El coordinador de admisión comprueba los detalles, los formularios personalizados y los archivos adjuntos de las solicitudes en busca de información que falte, que no sea clara o incoherente. Publica comentarios o realiza cambios con la aprobación del usuario.
+El revisor de solicitudes comprueba los detalles, los formularios personalizados y los archivos adjuntos de las solicitudes en busca de información que falte, que no sea clara o incoherente. Publica comentarios o realiza cambios con la aprobación del usuario.
 
 >[!NOTE]
 >
->Puede asignar el coordinador de admisión a una regla de enrutamiento cuando se cree la regla, pero no puede asignarla posteriormente.
+>Puede asignar el revisor de solicitudes a una regla de enrutamiento cuando se crea la regla, pero no puede asignarla posteriormente.
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -121,7 +117,7 @@ Requisitos: Un proyecto de Workfront y un proyecto de Workfront Planning deben e
 
 ### Especialista en producción {#production-specialist}
 
-El especialista en producción produce imágenes en todos los tamaños que necesite, por lo que los diseñadores no tienen que cambiar su tamaño manualmente. Crea versiones cambiadas de tamaño en las listas de tareas y tareas antes de cargarlas.
+El especialista en producción produce imágenes en todos los tamaños que necesite, por lo que los diseñadores no tienen que cambiar su tamaño manualmente. Crea versiones redimensionadas en los tamaños que enumera la tarea.
 
 Requisito: los usuarios deben asignar el especialista en producción a una tarea o un problema.
 
