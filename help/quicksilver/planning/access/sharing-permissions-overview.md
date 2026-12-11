@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
-ht-degree: 7%
+source-wordcount: '1587'
+ht-degree: 6%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
 
@@ -78,28 +78,15 @@ Puede compartir manualmente los siguientes objetos en Workfront Planning:
 
   Para obtener más información, consulte [Compartir registros](/help/quicksilver/planning/access/share-records.md).
 
-<!--
-* Fields
+* Campos
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * Puede compartir campos dentro de la organización con usuarios, grupos, equipos, empresas y roles.
+  * El acceso a un campo se obtiene combinando las siguientes configuraciones:
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **Permisos heredados**: De forma predeterminada, un campo hereda el mismo acceso que alguien tiene en el tipo de registro. Puede desactivar los permisos heredados y proporcionar a los usuarios un acceso al campo menor que el que tienen para el tipo de registro.
+    * Las **personas con acceso al tipo de registro pueden ver** o **Solo las personas invitadas pueden tener acceso a la selección**. Puede permitir que todos los usuarios con permisos en el espacio de trabajo vean el campo o conceder permisos solo a entidades individuales.
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  Para obtener más información, consulte [Compartir campos](/help/quicksilver/planning/access/share-fields.md).
 
 * Vistas
 
@@ -204,9 +191,10 @@ Sin embargo, no puede hacer lo siguiente:
 
 * Conceda permisos superiores al tipo de registro que los usuarios tienen en el espacio de trabajo.
 * Asigne a los administradores de espacio de trabajo permisos inferiores en un tipo de registro.
-* Quite los permisos de Vista en el tipo de registro o en el espacio de trabajo quitando usuarios de los permisos de tipo de registro.
+* Quite los permisos de Vista en el tipo de registro o en el espacio de trabajo quitando usuarios de los permisos de tipo de registro.\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-Se dan los siguientes escenarios:
+Existen los siguientes escenarios: <!--will this table change with manual permissions to "only invited users"??-->
 
 | Permisos de Workspace | Permisos heredados automáticos para un tipo de registro | Posibles permisos de Tipo de registro cuando los permisos heredados están desactivados (se conceden manualmente) |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ Se dan los siguientes escenarios:
 
 >[!NOTE]
 >
->Cuando se quitan permisos de un tipo de registro, los usuarios conservan los permisos de Vista en el espacio de trabajo y en todos los tipos de registros, a menos que se quiten sus permisos del espacio de trabajo.
+>*Cuando se quitan permisos de un tipo de registro, los usuarios conservan los permisos de Vista en el espacio de trabajo y en todos los tipos de registros, a menos que se quiten sus permisos del espacio de trabajo.
 
 ### Permisos para registros
 

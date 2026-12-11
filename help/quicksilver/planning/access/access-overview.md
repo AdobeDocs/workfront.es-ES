@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 12%
 ---
 # Información general de acceso a Planificación de Workfront de Adobe
@@ -176,13 +176,13 @@ Puede asignar las siguientes licencias de Planning a un nivel de acceso:
 
   >[!IMPORTANT]
   >
-  >Las licencias de Planning y las licencias de flujo de trabajo trabajan juntas para proporcionar a los usuarios acceso a Workfront.
+  >* Las licencias de Planning y las licencias de flujo de trabajo trabajan juntas para proporcionar a los usuarios acceso a Workfront.
   >
-  >Puede otorgar a un usuario diferentes niveles de acceso entre el flujo de trabajo y Planning, pero la licencia de flujo de trabajo no puede ser inferior a la licencia de Planning.
+  >* Puede otorgar a un usuario diferentes niveles de acceso entre el flujo de trabajo y Planning, pero la licencia de flujo de trabajo no puede ser inferior a la licencia de Planning, si su empresa ha adquirido cantidades coincidentes de licencias de flujo de trabajo y Planning.
   >
-  >Por ejemplo, si la organización adquirió licencias de Planning y Workflow en cantidades no coincidentes, puede otorgar a un usuario una licencia de Workflow Standard y una licencia de Planning Contributor, pero no puede otorgarles una licencia de Workflow Contributor y una licencia de Planning Standard.
+  >* Por ejemplo, si la organización ha adquirido cantidades coincidentes de licencias de Planning y Workflow, puede otorgar a un usuario una licencia de Workflow Standard y una licencia de Planning Contributor, pero no puede otorgarles una licencia de Workflow Contributor y una licencia de Planning Standard.
   >
-  >El tipo de licencia de flujo de trabajo no puede estar en blanco si el usuario debe acceder al flujo de trabajo o a Planning.
+  >* El tipo de licencia de flujo de trabajo no puede estar en blanco si el usuario debe acceder al flujo de trabajo o a Planning.
 
 Para obtener más información, consulte [Descripción general del tipo de licencia al usar Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 

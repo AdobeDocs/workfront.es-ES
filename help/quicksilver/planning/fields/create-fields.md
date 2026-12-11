@@ -28,10 +28,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
-ht-degree: 41%
+source-wordcount: '6351'
+ht-degree: 40%
 ---
 <!--
 Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=es ??
@@ -185,6 +185,7 @@ Old:
 * En el entorno de producción, se añaden los campos recién añadidos y son visibles desde todas las vistas de tabla.
 
   <span class="preview">En el entorno de vista previa, los campos recién agregados se agregan como campos ocultos en todas las vistas de tabla que los contienen. Los nuevos campos son visibles en la vista que se utiliza para agregarlos. </span>
+* Para obtener una lista completa de consideraciones acerca de los campos de registro, vea [Información general sobre los campos de Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Creación de campos conectando tipos de registro
 
@@ -310,6 +311,10 @@ Para obtener más información, consulte [Importar campos de Workfront](/help/qu
     -->
 
    >[!IMPORTANT]
+   >
+   >* Los nombres de campo deben ser únicos por tipo de registro.
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* No se puede cambiar el tipo de campo después de guardarlo.
    >

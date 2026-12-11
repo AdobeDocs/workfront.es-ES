@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 37%
+source-wordcount: '453'
+ht-degree: 31%
 ---
 # Previsualización de documentos
 
@@ -81,6 +81,8 @@ Vista previa de un documento:
    * Si no ha preparado el documento para su revisión, se mostrará en una nueva ficha del explorador.
    * Si ha preparado el documento para su revisión, se abrirá el visualizador de revisiones para mostrarlo.
 
+   Puede obtener una vista previa de los archivos .pdf que no se hayan preparado para su revisión en una nueva pestaña del explorador. Es posible que la configuración de PDF del explorador descargue el archivo en su lugar.
+
    Los siguientes formatos de archivo no pueden mostrarse en la ventana de vista previa:
 
    * .mp4
@@ -89,13 +91,15 @@ Vista previa de un documento:
    * .png
    * .tiff
    * .plain
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## Vista previa de un documento en la nueva área Documentos
 
 Si su organización utiliza el almacenamiento en la nube de Adobe, verá la nueva área Documentos al acceder a documentos en Workfront. Para obtener más información sobre el almacenamiento en la nube de Adobe, consulte [Información general sobre el almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
-Algunos formatos de archivo no se pueden previsualizar.
+&lt;!—!: algunos formatos de archivo no se pueden previsualizar. — esta petición Hub pidió que se eliminara: 29778450 — pidió que se reemplazara por la siguiente declaración—>
+
+Algunos formatos de archivo no se pueden mostrar en la ventana de vista previa del área de Documentos nueva. Estas limitaciones son independientes de la apertura de un documento en una ficha del explorador mediante Vista previa.
 
 +++Expanda para ver formatos de archivo no compatibles para obtener una vista previa de los documentos.
 

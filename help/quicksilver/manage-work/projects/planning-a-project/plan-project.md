@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1676
+source-wordcount: '1676'
 ht-degree: 1%
-
 ---
-
 # Información general sobre la planificación de un proyecto
 
 <!--Audited: 12/2025-->
@@ -104,8 +102,8 @@ Una programación define el tiempo que los usuarios tienen disponible para traba
 
 Considere la posibilidad de definir lo siguiente en una programación:
 
-* Vacaciones
-* Tiempo libre
+* Festividades
+* Días libres
 * Número de horas disponibles para trabajar durante un día o una semana
 
 Saber cuándo los usuarios están disponibles para trabajar es importante para comprender el progreso de las tareas en el proyecto.
@@ -175,11 +173,11 @@ Al definir tareas, tenga en cuenta lo siguiente:
 * Asigne cada tarea a un usuario o equipo responsable de completarla.
 * Compruebe la disponibilidad de los usuarios que está asignando a las tareas. Asegúrese de que son libres para trabajar y de que no están sobreasignados para poder completar las tareas asignadas. Si los usuarios están sobreasignados o tienen tiempo libre en sus programaciones, siga uno de estos procedimientos:
 
-   * Reduzca las horas planificadas de cada tarea.
-   * Agregue más usuarios a una tarea para asegurarse de que se puede completar durante el tiempo asignado para ella.
-   * Reasigne las tareas a usuarios que estén disponibles sin otras restricciones.\
-     Para obtener más información acerca de cómo planificar los recursos del proyecto, vea el artículo [Planificación de recursos: índice de artículos](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
-     Para obtener más información sobre cómo programar los recursos para que realicen el trabajo en un proyecto, vea [Resumen del Distribuidor de cargas de trabajo](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
+  * Reduzca las horas planificadas de cada tarea.
+  * Agregue más usuarios a una tarea para asegurarse de que se puede completar durante el tiempo asignado para ella.
+  * Reasigne las tareas a usuarios que estén disponibles sin otras restricciones.\
+    Para obtener más información acerca de cómo planificar los recursos del proyecto, vea el artículo [Planificación de recursos: índice de artículos](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
+    Para obtener más información sobre cómo programar los recursos para que realicen el trabajo en un proyecto, vea [Resumen del Distribuidor de cargas de trabajo](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
 
 ## Administrar la información adicional necesaria para planificar el proyecto {#manage-additional-information-needed-for-planning-the-project}
 
@@ -206,6 +204,6 @@ Considere la posibilidad de hacer las siguientes preguntas:
 
   Para obtener más información sobre las aprobaciones, consulte los siguientes artículos:
 
-   * [Crear un proceso de aprobación para elementos de trabajo](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
-   * [Revisar y aprobar el trabajo](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-   * [Funcionalidad disponible para aprobaciones de documentos](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [Crear un proceso de aprobación para elementos de trabajo](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+  * [Revisar y aprobar el trabajo](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
+  * [Funcionalidad disponible para aprobaciones de documentos](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)

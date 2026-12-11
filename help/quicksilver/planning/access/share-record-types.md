@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 6%
 ---
 
@@ -187,7 +187,20 @@ Old:
 
     Por ejemplo, si alguien tiene permiso para contribuir en el área de trabajo, puede cambiar su permiso a un tipo de registro específico a Ver. Sin embargo, si tienen permiso de visualización en el espacio de trabajo, no se les puede otorgar permiso de contribución a ningún tipo de registro.
 
-* No es posible eliminar el acceso a un tipo de registro para las personas en el espacio de trabajo. Todos los usuarios siempre tienen al menos permiso de visualización en todos los tipos de registro si tienen al menos permisos de visualización en el espacio de trabajo.
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* &#x200B;<!--In the Production environment,--> No es posible eliminar el acceso a un tipo de registro para las personas en el espacio de trabajo. Todos los usuarios siempre tienen al menos permiso de visualización en todos los tipos de registro si tienen al menos permisos de visualización en el espacio de trabajo.
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * Puede compartir un tipo de registro internamente con las siguientes entidades:
 
@@ -217,7 +230,11 @@ Puede ajustar los permisos a los tipos de registro individuales de un espacio de
 
    ![Permisos para tipos de registros con permisos heredados en](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. (Opcional) En el área **Que tiene acceso**, la opción **Todos los que están en el área de trabajo pueden ver** está seleccionada de forma predeterminada.  Todos los usuarios que tengan permisos de Vista o superiores en el espacio de trabajo pueden ver el tipo de registro.
+   <!--new screen shot above-->
+
+   La opción **Todos los usuarios del área de trabajo pueden ver** está seleccionada de forma predeterminada.  Todos los usuarios que tengan permisos de Vista o superiores en el espacio de trabajo pueden ver el tipo de registro.
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. (Opcional) Haga clic en el número de usuarios en la opción **Permisos heredados** para ver los usuarios, equipos, grupos, empresas o roles de trabajo que heredan los permisos del área de trabajo.
 
@@ -225,9 +242,9 @@ Puede ajustar los permisos a los tipos de registro individuales de un espacio de
    >
    >No se pueden quitar entidades individuales de la lista Permisos heredados.
 
-1. (Opcional y condicional) Si desea compartir el tipo de registro con entidades específicas y otorgarles un acceso al tipo de registro diferente del que ya tienen para el espacio de trabajo, haga lo siguiente:
+1. (Opcional y condicional) <!--reword this when "Only invited people..." is added--> Si desea compartir el tipo de registro con entidades específicas y otorgarles un acceso al tipo de registro diferente del que ya tienen para el área de trabajo, haga lo siguiente:
 
-   1. Seleccione **Deshabilitar** del menú desplegable **Permisos heredados**.
+   1. Select **Deshabilitar** del menú desplegable **Permisos heredados**.
 
       >[!TIP]
       >
@@ -237,6 +254,8 @@ Puede ajustar los permisos a los tipos de registro individuales de un espacio de
    1. (Opcional) Cuando comparta con un grupo, equipo, función o empresa, pase el ratón sobre el nombre de la entidad y haga clic en la flecha que señala a la derecha para expandir una lista de usuarios que reciben los permisos.
 
       ![Compartir tipo de registro con el grupo](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+
+      <!--new screen shot above-->
 
    1. Elija un nivel de permisos.
 

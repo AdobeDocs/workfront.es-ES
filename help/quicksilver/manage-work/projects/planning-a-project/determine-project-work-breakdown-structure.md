@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1755
+source-wordcount: '1755'
 ht-degree: 97%
-
 ---
-
 # Determinar la estructura de desglose de trabajo en un proyecto
 
 La definición de una estructura de desglose de trabajo (EDT) para un proyecto es un conjunto de actividades que, en última instancia, describe el plan del proyecto. La EDT divide el resultado del proyecto en elementos de trabajo manejables, que se pueden utilizar para definir hitos y organizar asignaciones de trabajo.
@@ -144,7 +142,7 @@ Para obtener información sobre las finanzas del proyecto, consulte la sección 
 
 ## Determinar puntos de aprobación para el proyecto
 
-Al crear los procesos de aprobación en Workfront, puede establecer puntos de revisión para el proyecto a fin de supervisar el progreso y las posibles áreas problemáticas. A través del proceso de aprobación, los propietarios de proyecto pueden discernir qué tareas se han retrasado y cuáles se han adelantado, ver los seguimientos de auditoría, que enumeran quién ha cambiado el estado de una tarea, y ver los historiales de problemas, incluyendo cómo se resolvieron y cuándo se cerraron. Al revisar un proyecto, los propietarios de proyecto pueden determinar qué pasos deben seguir, así como actualizar el plan del proyecto, si es necesario.
+Al crear los procesos de aprobación en Workfront, puede establecer puntos de revisión para el proyecto a fin de monitorizar el progreso y las posibles áreas problemáticas. A través del proceso de aprobación, los propietarios de proyecto pueden discernir qué tareas se han retrasado y cuáles se han adelantado, ver los seguimientos de auditoría, que enumeran quién ha cambiado el estado de una tarea, y ver los historiales de problemas, incluyendo cómo se resolvieron y cuándo se cerraron. Al revisar un proyecto, los propietarios de proyecto pueden determinar qué pasos deben seguir, así como actualizar el plan del proyecto, si es necesario.
 
 Para obtener información sobre las aprobaciones, consulte el artículo [Crear un proceso de aprobación para elementos de trabajo](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
 
