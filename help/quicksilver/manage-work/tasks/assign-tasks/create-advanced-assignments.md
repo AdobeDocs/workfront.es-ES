@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 1e6380b0422efdd98449ab1e74cadb4f330917f1
 workflow-type: tm+mt
-source-wordcount: 3361
-ht-degree: 31%
-
+source-wordcount: '3507'
+ht-degree: 30%
 ---
-
 # Crear asignaciones avanzadas
 
 <!-- Audited: 11/2025-->
@@ -135,7 +133,7 @@ Este diseño de Asignaciones avanzadas se aplica solo a tareas. Para problemas, 
 
    >[!TIP]
    >
-   >Puede realizar asignaciones avanzadas directamente en la lista de tareas. Haga clic dentro del campo **Asignaciones** en la misma línea que la tarea y, a continuación, haga clic en **Avanzadas** en la parte inferior de la lista o en el **icono Personas** en la esquina superior derecha del cuadro de asignaciones para abrir la ventana Asignaciones avanzadas. Pase al paso 5 para continuar creando asignaciones avanzadas.
+   >Puede realizar asignaciones avanzadas directamente en la lista de tareas. Haga clic dentro del campo **Asignaciones** en la misma línea que la tarea y, a continuación, haga clic en **Avanzadas** en la parte inferior de la lista o en el **icono Personas** en la esquina superior derecha del cuadro de asignaciones para abrir la ventana Asignaciones avanzadas. Vaya al paso 5 para continuar creando asignaciones avanzadas.
    >![Haga clic en Avanzadas o en el icono Personas](assets/access-aa-from-lists.png)
 
 1. Haga clic en **Asignar a** en el campo **Asignaciones** del encabezado de la tarea
@@ -160,7 +158,7 @@ Este diseño de Asignaciones avanzadas se aplica solo a tareas. Para problemas, 
    >
    >Si no se muestra una columna de datos que desee ver, puede agregarla. Consulte [Agregar y eliminar columnas en la lista de asignaciones avanzadas](#add-and-remove-columns-on-the-advanced-assignments-list), a continuación.
 
-1. (Opcional) Seleccione **Horas**, **ETC** o **Porcentaje** para ver las asignaciones.
+1. (Opcional) **Horas**, **ETC** o **Porcentaje** de Select para ver las asignaciones.
 
    Se puede ver la asignación de un usuario en horas planificadas, como porcentaje de su capacidad, o en FTE (equivalente a tiempo completo, escala 0-1). El valor predeterminado es Horas.
 
@@ -247,7 +245,7 @@ Este diseño de Asignaciones avanzadas se aplica solo a tareas. Para problemas, 
 
    * (Opcional) **Tarifa de facturación**: La tarifa de facturación puede provenir de otras áreas del sistema, como las tarjetas de tarifas. Para obtener más información, consulte [Información general sobre la jerarquía de ingresos y costos](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Puede anular manualmente la tarifa de facturación para esta asignación específica en este campo y anulará todas las demás tarifas para el usuario en los cálculos de ingresos.
    * (Opcional) **Tasa de costo**: La tasa de costo puede provenir de otras áreas del sistema. Para obtener más información, consulte [Información general sobre la jerarquía de ingresos y costos](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Puede reemplazar manualmente la tasa de costo de esta asignación específica en este campo y reemplazará todas las demás tasas para el usuario en los cálculos de costos.
-   * **Es facturable**: seleccione esta opción para incluir la asignación en los cálculos financieros. Desactive esta opción para excluir la asignación de los cálculos financieros.
+   * **Es facturable**: Select utiliza esta opción para incluir la asignación en los cálculos financieros. Desactive esta opción para excluir la asignación de los cálculos financieros.
 
      Este campo está activado de forma predeterminada para todas las asignaciones cuando la tarea tiene un tipo de ingresos.
 
@@ -263,7 +261,7 @@ Los campos deben existir antes de poder agregarlos a la lista.
 
    ![Administrador de columnas de asignaciones avanzadas](assets/aa-column-manager.png)
 
-1. Seleccione la ficha **Propiedades** o la ficha **KPI** para elegir el tipo de campo que desea agregar.
+1. Select usa la ficha **Propiedades** o la ficha **KPI** para elegir el tipo de campo que desea agregar.
 
    Las propiedades como ubicación o centro de coste proporcionan información contextual. KPI con fases temporales, como valores de desglose de ingresos o costes, entre períodos de tiempo.
 
@@ -294,16 +292,16 @@ La búsqueda avanzada le ayuda a localizar el usuario o la función de trabajo c
 1. Para abrir la ventana de búsqueda avanzada, siga uno de estos procedimientos:
 
    * Haga clic en **Búsqueda avanzada** en la parte superior derecha de la ventana Asignaciones avanzadas.
-   * Seleccione una fila de asignación y haga clic en **Búsqueda avanzada** en la barra de acciones de la parte inferior de la ventana Asignaciones avanzadas. Se abrirá la búsqueda avanzada con filtros aplicados automáticamente a esa asignación específica.
+   * Select una fila de asignación y haga clic en **Búsqueda avanzada** en la barra de acciones de la parte inferior de la ventana Asignaciones avanzadas. Se abrirá la búsqueda avanzada con filtros aplicados automáticamente a esa asignación específica.
 
-1. Seleccione la pestaña Usuarios o Funciones del puesto en la ventana de búsqueda avanzada.
+1. Select la pestaña Usuarios o Funciones del puesto en la ventana de búsqueda avanzada.
 1. Aplique los filtros según sea necesario:
 
    1. Haga clic en **Filtro** sobre la lista.
    1. En el cuadro Filtro, haga clic en **Agregar condición**.
-   1. Seleccione un campo por el que filtrar.
-   1. Seleccione un modificador de filtro, como &quot;Tiene cualquiera de&quot;, &quot;No tiene ninguno de&quot;, &quot;Es anterior a&quot; o &quot;Es posterior a&quot;. Las opciones del modificador son diferentes según el tipo de campo por el que esté filtrando.
-   1. Seleccione el valor o los valores del campo. Según el tipo de campo por el que filtre, se le puede pedir que seleccione el elemento de una lista, lo busque o utilice un calendario para seleccionar un intervalo de fechas.
+   1. Select muestra un campo por el que filtrar.
+   1. Select usa un modificador de filtro, como &quot;Tiene cualquiera de&quot;, &quot;No tiene ninguno de&quot;, &quot;Es antes de&quot; o &quot;Es después de&quot;. Las opciones del modificador son diferentes según el tipo de campo por el que esté filtrando.
+   1. Select muestra el valor o los valores del campo. Según el tipo de campo por el que filtre, se le puede pedir que seleccione el elemento de una lista, lo busque o utilice un calendario para seleccionar un intervalo de fechas.
 
    El filtro se aplica automáticamente a la lista. Para obtener más información sobre los filtros, consulte [Usar listas mejoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
@@ -312,7 +310,7 @@ La búsqueda avanzada le ayuda a localizar el usuario o la función de trabajo c
    Al buscar un usuario que coincida con una asignación de rol, solo se muestran las coincidencias completas (rol y todos los atributos).
 
 1. Haga clic en **+** para agregar columnas a la tabla. Para obtener más información, consulte [Agregar y quitar columnas en la lista de asignaciones avanzadas](#add-and-remove-columns-on-the-advanced-assignments-list).
-1. Seleccione uno o más usuarios o roles y haga clic en **Agregar usuarios** o **Agregar roles** en la barra de acciones de la parte inferior de la ventana.
+1. Use uno o más usuarios o roles de trabajo de Select y haga clic en **Agregar usuarios** o en **Agregar roles** en la barra de acciones de la parte inferior de la ventana.
 
    Las asignaciones se añaden a la ventana Asignaciones Avanzadas.
 
@@ -334,7 +332,7 @@ Tenga en cuenta que no se trata de una lista completa y que el campo que ha camb
 
 Sólo puede ver datos de asignación por fechas para un único usuario o rol.
 
-1. Seleccione la fila de tabla de un usuario o rol y haga clic en **Ver por fechas** en la barra de acciones de la parte inferior de la ventana Asignaciones avanzadas.
+1. Select la fila de tabla de un usuario o rol y haga clic en **Ver por fechas** en la barra de acciones de la parte inferior de la ventana Asignaciones avanzadas.
 
    Aparece la ventana **Ver por fechas**. Los datos son de solo lectura.
 
@@ -353,7 +351,7 @@ Este diseño de Asignaciones avanzadas se aplica tanto a tareas como a problemas
 
    >[!TIP]
    >
-   >Puede realizar asignaciones avanzadas directamente en la lista de tareas o problemas. Haga clic dentro del campo **Asignaciones** en la misma línea que la tarea o el problema y, a continuación, haga clic en **Avanzadas** en la parte inferior de la lista o en el **icono Personas** en la esquina superior derecha del cuadro de asignaciones para abrir la ventana Asignaciones avanzadas. Pase al paso 5 para continuar creando asignaciones avanzadas.
+   >Puede realizar asignaciones avanzadas directamente en la lista de tareas o problemas. Haga clic dentro del campo **Asignaciones** en la misma línea que la tarea o el problema y, a continuación, haga clic en **Avanzadas** en la parte inferior de la lista o en el **icono Personas** en la esquina superior derecha del cuadro de asignaciones para abrir la ventana Asignaciones avanzadas. Vaya al paso 5 para continuar creando asignaciones avanzadas.
    >![Haga clic en Avanzadas o en el icono Personas](assets/access-aa-from-lists.png)
 
 1. Haga clic en **Asignar a** en el campo **Asignaciones** del encabezado de la tarea o el problema

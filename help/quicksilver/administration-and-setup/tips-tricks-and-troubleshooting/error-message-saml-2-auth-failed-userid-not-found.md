@@ -73,7 +73,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 ## Solución
 
-1. Al editar la **[!UICONTROL INFORMACIÓN ADFS]**, en **[!UICONTROL Confianzas de usuario de confianza]** > Seleccionar objeto >**[!UICONTROL Editar reglas de notificación]**.
+1. Al editar la **[!UICONTROL INFORMACIÓN DE ADFS]**, en **[!UICONTROL Confianzas de usuario de confianza]** > Objeto de Select >**[!UICONTROL Editar reglas de notificación]**.
 
 1. El **[!UICONTROL atributo LDAP]** (columna izquierda) debe tener **[!UICONTROL direcciones de correo electrónico]** (o cualquier identificador único).
 

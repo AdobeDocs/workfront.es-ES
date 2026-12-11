@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 913
+source-wordcount: '913'
 ht-degree: 85%
-
 ---
-
 # Revise los gráficos para comprender las tendencias del progreso de las metas en Adobe Workfront Goals
 
 <!--Audited for P&P only: 4/2025-->

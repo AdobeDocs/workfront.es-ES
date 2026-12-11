@@ -24,11 +24,9 @@ role_v2:
     internal-label: User
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 397
+source-wordcount: '397'
 ht-degree: 99%
-
 ---
-
 # Información general sobre tareas
 
 <!-- Audited: 01/2024 -->
@@ -49,7 +47,7 @@ Los siguientes son tipos de tareas en un proyecto:
 
 ## Información general sobre las tareas principales  {#overview-of-parent-tasks}
 
-Puede dividir una tarea de mayor alcance en varias tareas más pequeñas que sean más fáciles de completar. Las tareas más pequeñas se convierten en tareas secundarias o subtareas de la tarea original. La tarea original se convierte en la tarea principal.
+Puede desglosar una tarea de mayor alcance en varias tareas más pequeñas que sean más fáciles de completar. Las tareas más pequeñas se convierten en tareas secundarias o subtareas de la tarea original. La tarea original se convierte en la tarea principal.
 
 Según el modo de finalización de resumen del proyecto, es posible que pueda completar una tarea principal independientemente de sus tareas secundarias. De forma predeterminada, no se puede completar ni actualizar una tarea principal independientemente de sus tareas secundarias.
 

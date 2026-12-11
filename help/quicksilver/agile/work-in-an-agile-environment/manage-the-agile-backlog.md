@@ -95,7 +95,7 @@ Puede reordenar las historias en la lista de trabajos pendientes mediante el mé
    >
    >Si una tarea o un problema tiene asignado un equipo Agile y el proyecto no está en un estado equivalente a Actual, no se muestran en el registro de pendientes. Sin embargo, sí afectan al recuento de trabajos pendientes en la columna Pedido.
 
-1. Seleccione uno o varios artículos y, a continuación, arrastre los artículos al orden en que desee que aparezcan en el registro de pendientes.
+1. Select muestra una o más historias y, a continuación, arrástrelas al orden en el que desee que aparezcan en el registro de pendientes.
    ![Arrastrar y soltar elementos de registro de pendientes](assets/agile-backlog-drag-and-drop.png)
 
 ### Desglose de historias {#break-down-stories}
@@ -113,7 +113,7 @@ Dado que las historias de un registro de pendientes varían en tamaño, los usua
 Para desglosar una historia:
 
 1. Vaya al registro de pendientes que contiene la historia que desea desglosar.
-1. Seleccione la historia que desee desglosar y, a continuación, haga clic en **[!UICONTROL Desglose de historia]**.
+1. Select la historia que deseas desglosar y luego haz clic en **[!UICONTROL Desglose de historia]**.
 Se muestra el cuadro de diálogo [!UICONTROL Desglose de historia].
    ![Cuadro de diálogo Desglose de historia](assets/backlog-breakdown-dialog.png)
 
@@ -142,7 +142,7 @@ Para crear una historia a partir del registro de pendientes:
 
 1. (Opcional) Haga clic en el icono **[!UICONTROL Cambiar de equipo]** ![Cambiar de icono de equipo](assets/switch-team-icon.png) y, a continuación, seleccione un nuevo equipo de Scrum en el menú desplegable o busque un equipo en la barra de búsqueda y selecciónelo cuando aparezca.
 
-1. Seleccione **[!UICONTROL Registro de pendientes]** en el panel izquierdo.
+1. Select **[!UICONTROL Registro de pendientes]** del panel izquierdo.
 1. Realice una de las siguientes acciones, en función de si desea crear una tarea o un problema:
 
    * **Para crear una tarea:** Haga clic en **[!UICONTROL Historias]**.
@@ -167,7 +167,7 @@ Para crear una historia a partir del registro de pendientes:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Ready]</strong></td>
-      <td> Seleccione si el artículo está listo para añadirse a una iteración. Esta configuración es solo informativa. Las historias se pueden agregar a una iteración independientemente del estado de esta configuración.</td>
+      <td> Select indica si la historia está lista para agregarse a una iteración. Esta configuración es solo informativa. Las historias se pueden agregar a una iteración independientemente del estado de esta configuración.</td>
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Estimate]</strong></td>
@@ -183,7 +183,7 @@ Para crear una historia a partir del registro de pendientes:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Custom Forms]</strong></td>
-      <td> (Opcional) Seleccione los formularios personalizados que desee agregar a este artículo.</td>
+      <td> (Opcional) Select cualquier formulario personalizado que desee agregar a esta historia.</td>
      </tr>
     </tbody>
    </table>
@@ -197,7 +197,7 @@ Puede asignar una tarea o un problema a un equipo Agile. Una vez asignada, la ta
 Para asignar una tarea o un problema a un equipo de Agile:
 
 1. Vaya al proyecto que contiene la tarea que desea asignar.
-1. Seleccione la tarea o el problema en la lista.
+1. Select la tarea o el problema en la lista.
 1. Haga clic en **[!UICONTROL Editar]**.
 1. Haga clic en **[!UICONTROL Asignaciones]**.
 1. (Opcional) Elimine los usuarios asignados existentes.
@@ -215,16 +215,16 @@ La tarea o el problema ya están disponibles en el registro de pendientes del eq
 ### Mover historias del registro de pendientes a una iteración o tablero
 
 1. Vaya al registro de pendientes del equipo de Agile.
-1. Seleccione las historias que desee mover a una iteración o panel Kanban y, a continuación, haga clic en **[!UICONTROL Más]** > **[!UICONTROL Mover a]**.
+1. Select muestra las historias que desea mover a una iteración o panel Kanban y, a continuación, haga clic en **[!UICONTROL Más]** > **[!UICONTROL Mover a]**.
 Si se mueve la historia al tablero [!UICONTROL Kanban], se mostrará la historia [!UICONTROL Mover historia al tablero Kanban].
 Si se mueve la historia a una iteración, aparecerá el cuadro de diálogo [!UICONTROL Mover historia a una iteración].
    ![Cuadro de diálogo Mover historia](assets/agile-backlog-addtoiteration.png)
 
 1. Realice una de las siguientes acciones:
 
-   * **Para equipos de Scrum:** En el campo **[!UICONTROL Seleccionar iteración]**, seleccione la iteración a la que desea mover las historias.
+   * **Para equipos de Scrum:** En el campo **[!UICONTROL Iteración de Select]**, seleccione la iteración a la que desea mover las historias.
 
-   * **Para equipos Kanban:** En el campo **[!UICONTROL Seleccionar Panel Kanban]**, seleccione el tablero [!UICONTROL Kanban] de su equipo. (Los equipos Kanban solo pueden tener un tablero [!UICONTROL Kanban]).
+   * **Para equipos Kanban:** En el campo **[!UICONTROL Panel Kanban de Select]**, seleccione el tablero [!UICONTROL Kanban] de su equipo. (Los equipos Kanban solo pueden tener un tablero [!UICONTROL Kanban]).
 
 1. Haga clic en **[!UICONTROL Mover historia]**.
 
