@@ -70,7 +70,7 @@ El objetivo de Prioridades es reemplazar la Página de inicio heredada y las nue
 
 Para obtener más información, consulte [Introducción a Prioridades](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[Vea un vídeo de demostración de esta función](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[Vea un vídeo de demostración de esta función](https://video.tv.adobe.com/v/3510318?captions=spa){target=_blank}
 
 ## Obsolescencia de la experiencia de inicio heredada con 24.10
 
