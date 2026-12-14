@@ -29,9 +29,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '1150'
+source-wordcount: '1134'
 ht-degree: 5%
 ---
 # Administrar tipos de hora
@@ -145,11 +145,11 @@ Para crear tipos de horas:
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Scope]</td> 
-      <td> <p>Seleccione si el tipo de hora es un tipo de hora general o específico del proyecto en el menú desplegable <strong>Ámbito</strong>.</p> <p>Los tipos de horas generales solo están visibles en las plantillas de horas y no pueden asociarse a proyectos, tareas o problemas.</p> <p><b>IMPORTANTE</b></p><p> Si tiene un tipo de hora personalizado [!UICONTROL Específico del proyecto] y lo cambia a [!UICONTROL General], todas las horas de tareas, problemas y proyectos existentes se establecen en sus tipos predeterminados del sistema.</p> </td> 
+      <td> <p>Select indica si el tipo de hora es un tipo de hora general o específico del proyecto en el menú desplegable <strong>Ámbito</strong>.</p> <p>Los tipos de horas generales solo están visibles en las plantillas de horas y no pueden asociarse a proyectos, tareas o problemas.</p> <p><b>IMPORTANTE</b></p><p> Si tiene un tipo de hora personalizado [!UICONTROL Específico del proyecto] y lo cambia a [!UICONTROL General], todas las horas de tareas, problemas y proyectos existentes se establecen en sus tipos predeterminados del sistema.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Contar como ingresos]</td> 
-      <td><p>Seleccione esta opción si desea que la entrada de horas asociada con este tipo de hora afecte a los cálculos de ingresos.</p>
+      <td><p>Select utiliza esta opción si desea que la entrada de horas asociada con este tipo de hora afecte a los cálculos de ingresos.</p>
       <p>El tiempo por enfermedad y el tiempo de vacaciones no se pueden contar como ingresos.</p>
       <p><b>NOTA</b></p>
       <p>Cuando los tipos de hora generales se cuentan como ingresos, la tasa de coste asociada al perfil del usuario que registra la hora se asocia al coste de la hora.  
@@ -175,7 +175,7 @@ Como administrador de [!DNL Workfront], puede editar los tipos de horas para su 
 
 1. En el panel izquierdo, haga clic en **Hoja de horas y horas**, luego haga clic en **Tipos de horas**.
 
-1. Haga clic en el nombre de un tipo de hora o seleccione el tipo de hora y, a continuación, haga clic en el icono **Editar** ![Editar icono](assets/edit-icon.png) que se encuentra en la parte superior de la lista.
+1. Haga clic en el nombre de un tipo de hora o seleccione el tipo de hora y luego haga clic en **Editar**.
 1. En el cuadro de diálogo **Editar tipos de horas**, especifique la siguiente información:
 
    <table style="table-layout:auto"> 
@@ -192,11 +192,11 @@ Como administrador de [!DNL Workfront], puede editar los tipos de horas para su 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Scope]</td> 
-      <td> <p>Seleccione si el tipo de hora es un tipo de hora general o específico del proyecto en el menú desplegable <strong>Ámbito</strong>.</p> <p>Los tipos de horas generales solo están visibles en las plantillas de horas y no pueden asociarse a proyectos, tareas o problemas.</p> <p><b>IMPORTANTE</b></p> <p>Si tiene un tipo de hora personalizado [!UICONTROL Específico del proyecto] y lo cambia a [!UICONTROL General], todas las horas de tareas, problemas y proyectos existentes se establecen en sus tipos predeterminados del sistema.</p> </td> 
+      <td> <p>Select indica si el tipo de hora es un tipo de hora general o específico del proyecto en el menú desplegable <strong>Ámbito</strong>.</p> <p>Los tipos de horas generales solo están visibles en las plantillas de horas y no pueden asociarse a proyectos, tareas o problemas.</p> <p><b>IMPORTANTE</b></p> <p>Si tiene un tipo de hora personalizado [!UICONTROL Específico del proyecto] y lo cambia a [!UICONTROL General], todas las horas de tareas, problemas y proyectos existentes se establecen en sus tipos predeterminados del sistema.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Contar como ingresos]</td> 
-      <td><p>Seleccione esta opción si desea que la entrada de horas asociada con este tipo de hora afecte a los cálculos de ingresos.</p>
+      <td><p>Select utiliza esta opción si desea que la entrada de horas asociada con este tipo de hora afecte a los cálculos de ingresos.</p>
       <p>El tiempo por enfermedad y el tiempo de vacaciones no se pueden contar como ingresos.</p>
       <p><b>NOTA</b></p>
       <p>Cuando los tipos de hora generales se cuentan como ingresos, la tasa de coste asociada al perfil del usuario que registra la hora se asocia al coste de la hora.  
@@ -229,13 +229,13 @@ Para desactivar un tipo de hora:
 
 1. En el panel izquierdo, haga clic en **[!UICONTROL Hoja de horas y horas]**, luego haga clic en **[!UICONTROL Tipos de horas]**.
 
-1. Seleccione el tipo de hora que desea desactivar. Puede seleccionar varios tipos de horas.
+1. Select el tipo de hora que desea desactivar. Puede seleccionar varios tipos de horas.
 
-1. Haga clic en **Más** y luego en **Desactivar**.
+1. Haga clic en **Desactivar**.
 
-   ![Activar y desactivar vínculos de tipo de hora](assets/activate-and-deactivate-hour-type-links.png)
+   ![Desactivar tipo de hora](assets/activate-and-deactivate-hour-type-links.png)
 
    El tipo de hora se desactiva y los usuarios ya no pueden encontrarlo al registrar horas.
 
-1. (Opcional) Para reactivar un tipo de hora, selecciónelo en la lista **Tipos de horas** y, a continuación, haga clic en **Más** > **Activar**.
+1. (Opcional) Para reactivar un tipo de hora, selecciónelo en la lista **Tipos de horas** y, a continuación, haga clic en **Activar**.
 

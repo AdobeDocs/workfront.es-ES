@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 11%
-
+source-wordcount: '370'
+ht-degree: 12%
 ---
-
 # Generar plantillas de horas manualmente
 
 Para permitir que los cambios realizados en los perfiles de plantilla de horas se reflejen en las plantillas de horas actuales, primero debe eliminar las plantillas de horas existentes y luego generar manualmente las nuevas. Puede generar manualmente plantillas de horas desde el área Plantillas de horas o el área Diagnóstico en Configuración, tal como se explica en este artículo.
@@ -83,10 +81,7 @@ Puede generar manualmente plantillas de horas a nivel del sistema o de grupo des
 
    Si está generando hojas de horas usadas por un grupo específico, haga clic en **Grupos** y luego haga clic en el nombre del grupo.
 
-1. Haga clic en **Perfiles de plantilla de horas**.
-1. Haga clic en el icono **Más** ![Icono de más](assets/more-icon.png) y luego en **Generar hojas de horas**.
-
-1. En la parte superior de la lista de perfiles de hojas de horas, haga clic en el icono **Más** ![Icono de más](assets/more-icon.png) para perfiles de hojas de horas de nivel de sistema o en **Más** para perfiles de hojas de horas de grupo y, a continuación, haga clic en **Generar hojas de horas**.
+1. Haga clic en **Perfiles de hojas de horas** y luego en **Generar hojas de horas**.
 
    Las nuevas hojas de horas se crean para un máximo de dos períodos de tiempo para los usuarios asociados con perfiles de hojas de horas.
 

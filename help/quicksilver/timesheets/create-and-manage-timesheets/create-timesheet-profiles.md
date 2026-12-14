@@ -26,13 +26,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77620c1b76d92d401efcf3d8c0ed311b0d6b1e04
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 1574
-ht-degree: 66%
-
+source-wordcount: '1593'
+ht-degree: 67%
 ---
-
 # Crear, editar y asignar perfiles de plantillas de horas
 
 <!--Audited: 06/2025-->
@@ -132,7 +130,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
      * **Su administrador**: este es el aprobador predeterminado, establecido por el sistema. En este caso, el usuario designado como su responsable aprueba la plantilla de horas cuando se envía para su aprobación.
      * **Personas específicas**: puede designar a usuarios específicos, por su nombre, como aprobadores de hojas de horas. Puede tener varios aprobadores en una plantilla de horas. En este caso, una vez que uno de los aprobadores apruebe la plantilla de horas, esta se marcará como **Cerrada** y desaparecerá de la lista de aprobaciones de plantillas de horas de todos los aprobadores restantes.
 
-   * **Puede editar el tiempo**: seleccione esta opción para permitir que los aprobadores editen las horas en la hoja de horas.
+   * **Puede editar el tiempo**: Select usa esta opción para permitir que los aprobadores editen las horas en la hoja de horas.
 
      Esta opción funciona junto con **Restringir la edición de plantillas de horas a propietarios y administradores** del área Configuración > Plantilla de horas y horas > Preferencias. Para obtener más información, consulte [Configurar preferencias de plantillas de horas y de horas](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/timesheet-and-hour-preferences.md).
 
@@ -153,7 +151,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
      >
      >Una vez enviada una plantilla de horas para su aprobación, ya no se pueden editar las horas. Para devolver una plantilla de horas enviada a un estado editable, recupere la plantilla de horas o solicite al aprobador que la rechace. Para obtener más información, consulte [Enviar una plantilla de horas para su aprobación](/help/quicksilver/timesheets/create-and-manage-timesheets/submit-timesheet-for-approval.md) y [Aprobar una plantilla de horas](/help/quicksilver/timesheets/create-and-manage-timesheets/timesheet-approvals.md).
 
-   * **Horas extra**: puede elegir ocultar el cuadro Horas extra en las hojas de horas. Esta opción está desactivada de forma predeterminada.
+   * **Ocultar horas extra**: puede elegir ocultar el cuadro Horas extra en las hojas de horas. Esta opción está desactivada de forma predeterminada.
    * **Tipos de horas disponibles**: esta configuración solo hace referencia a tipos de horas generales y no a tipos de horas específicos de proyectos.
 
      De forma predeterminada, los usuarios ven todas las horas generales en una hoja de horas. Sin embargo, si su organización desea que solo se muestren horas generales específicas para un conjunto determinado de usuarios, puede seleccionar las horas generales que necesitan ver en sus plantillas de horas seleccionándolas en el perfil de plantilla de horas en este campo. Si desea deshabilitar todas las horas generales, anule la selección de todos los tipos de horas para generar la plantilla de horas sin una sección para las horas generales.
@@ -176,7 +174,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 1. Haga clic en **Guardar**.
 
-1. En la parte superior de la lista de perfiles de hojas de horas, haga clic en el icono **Más** ![Icono de Más](assets/more-icon.png) y luego haga clic en **Generar hojas de horas**.
+1. Select muestra uno o más perfiles de hojas de horas en la lista y luego hace clic en **Generar hojas de horas**.
 
    En la parte inferior de la pantalla aparece una confirmación de que las plantillas de horas se han generado correctamente. Se generan nuevas plantillas de horas en función de los nuevos perfiles que haya creado.
 

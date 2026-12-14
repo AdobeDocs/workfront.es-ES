@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 2%
 ---
 # Uso de listas mejoradas
@@ -99,6 +99,7 @@ A continuación se muestran algunos tipos de listas de objetos de Workfront que 
 | Vista de administración de tableros | Tableros > Vista de administración |
 | Documentos en el almacenamiento en la nube de Adobe | Proyecto, tarea, problema, portafolio, programa, plantilla, tarea de plantilla > Documentos |
 | Listas de planes de escenario <!--and initiatives--> | Menú principal > Escenarios |
+| Listas de perfiles de hojas de horas y tipos de horas | <ul><li>Configuración > Hojas de horas y Horas > Perfiles de hojas de horas</li><li>Configuración > Plantillas de horas y Horas > Tipos de horas</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
