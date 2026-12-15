@@ -18,10 +18,10 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '259'
-ht-degree: 25%
+source-wordcount: '244'
+ht-degree: 26%
 ---
 # Eliminar perfiles de plantilla de horas
 
@@ -72,14 +72,10 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
    Si va a eliminar un perfil de hoja de horas de un grupo, haga clic en **Grupos** > haga clic en el nombre del grupo y, a continuación, haga clic en **Perfiles de hoja de horas**.
 
-1. Para el nivel del sistema, selecciona al menos un perfil de hoja de horas que quieras eliminar y luego haz clic en el **icono Más** ![Icono Más](assets/more-icon.png) > **Eliminar**.
-
-   O
-
-   Haga clic en **Más** > **Eliminar** para el perfil de hoja de horas de nivel de grupo.
+1. Para el nivel del sistema, seleccione al menos un perfil de hoja de horas que desee eliminar y luego haga clic en **Eliminar**.
 
 1. (Condicional) Si el perfil de hoja de horas ya está asignado a los usuarios, se muestra el cuadro **Perfil de hoja de horas de reemplazo**. Haga lo siguiente:
-   1. Seleccione otro perfil de hoja de horas en la lista desplegable. El perfil de hoja de horas que está eliminando será reemplazado por el perfil de hoja de horas con el que lo reemplaza para todos los usuarios asignados. Las plantillas de horas se generarán según el perfil recién asignado en el siguiente ciclo de generación de plantillas de horas.
+   1. Select agrega otro perfil de hoja de horas desde la lista desplegable. El perfil de hoja de horas que está eliminando será reemplazado por el perfil de hoja de horas con el que lo reemplaza para todos los usuarios asignados. Las plantillas de horas se generarán según el perfil recién asignado en el siguiente ciclo de generación de plantillas de horas.
    1. Haga clic en **Eliminarlo** para confirmar la eliminación.
 
 1. (Condicional) Si el perfil de hoja de horas no está asignado a los usuarios, se muestra el cuadro **Eliminar hoja de horas**.
