@@ -28,18 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 55%
+source-wordcount: '1080'
+ht-degree: 47%
 ---
 # Administrar comentarios de registros
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">La información resaltada en esta página hace referencia a una funcionalidad que aún no está disponible de forma general. Solo está disponible en el entorno de vista previa para todos los clientes. Después del lanzamiento en Vista previa, las mismas funciones también están disponibles mensualmente en el entorno de producción para los clientes que habilitaron lanzamientos rápidos. </span>
+
+<span class="preview">Para obtener información sobre las versiones rápidas, consulte [Habilitar o deshabilitar las versiones rápidas para su organización](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -238,15 +238,18 @@ Se abre la página de tipo de registro y se muestran todos los registros de ese 
 
    ![Nuevo icono de comentario en la vista de tabla](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview">(Opcional) Para organizar los comentarios, haga clic en el icono **Más** ![Icono de menú Más](assets/more-menu.png) a la derecha del comentario y, a continuación, haga clic en una de las siguientes opciones:</span>
+
+   * <span class="preview">**Pin**: los subprocesos anclados se muestran en la parte superior del área de Comentarios. Sólo se puede anclar el comentario original de un subproceso.</span>
+   * <span class="preview">**Resolver**: los comentarios resueltos se ocultan en el área Comentarios. No se pueden editar, eliminar, agregar como Me gusta ni anclar comentarios marcados como Resueltos.</span>
+   * <span class="preview">**Anular resolución**: Esto solo está disponible cuando ya resolvió un comentario.</span>
+   * <span class="preview">**Desanclar subproceso**: Esto solo está disponible cuando previamente ancló un subproceso.</span>
+
+1. <span class="preview">(Opcional y condicional) Si ha marcado los comentarios como resueltos pero considera que debe haber más interacción con ellos, haga clic en el icono **Filtro** en la esquina superior derecha del área **Comentarios** y anule la selección de la configuración **Ocultar comentarios resueltos**.</span>
+
+   <span class="preview">Para obtener más información, consulte [Trabajo de actualización](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+
 
 1. (Opcional) Haga clic en el icono **Más** ![Menú más](assets/more-menu.png) en la esquina superior derecha del comentario y, a continuación, haga clic en **Eliminar** para eliminar el comentario.
 1. (Opcional) Haga clic en el icono **Ocultar comentarios** ![Ocultar comentarios](assets/hide-comments-icon.png) para cerrar el panel derecho.
