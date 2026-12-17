@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '4014'
+source-wordcount: '4108'
 ht-degree: 2%
 ---
 # Actividad de la versión del primer trimestre de 2027 para Adobe Workfront Planning
@@ -28,6 +28,18 @@ ht-degree: 2%
 Este artículo describe las funciones que se lanzarán para Workfront Planning durante la versión del primer trimestre de 2027.
 
 Para obtener una lista de todas las características publicadas para Adobe Workfront Planning, consulte [Actividad de la versión de Adobe Workfront Planning: índice de artículo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Anclar y resolver subprocesos de comentarios de registro
+
+>[!NOTE]
+>
+>Vista previa: 16 de diciembre de 2026
+>Versión rápida de producción: 20 de enero de 2027
+>Producción para todos: 21 de enero de 2027
+
+Ahora puede anclar y resolver subprocesos de comentarios en Planning. Ancle un hilo para mantenerlo en la parte superior del área de Actualizaciones o resuelva el problema desde el menú Más del mensaje superior para ocultarlo del flujo de comentarios de todos los visualizadores. Los subprocesos resueltos son de solo lectura hasta que se anulan su resolución y se puede utilizar un filtro de la pestaña Actualizaciones para mostrarlos.
+
+Para obtener más información, consulte [Administrar comentarios de registro](/help/quicksilver/planning/records/manage-record-comments.md).
 
 ## Editar título y descripción de formulario de solicitud directamente en el generador de formularios
 
