@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4ba3c56fa21597952e3b9a13afa373e51b659772
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '506'
 ht-degree: 23%
 ---
 # Administración de plantillas de aprobación
@@ -70,7 +70,7 @@ Para obtener más información sobre el contenido de esta tabla, consulte [Requi
 Para editar una plantilla:
 
 1. En el panel izquierdo, haga clic en **Revisar y aprobar** > **Plantillas de aprobación**.
-1. Seleccione la casilla de verificación situada junto a la plantilla que desee editar. Aparece una barra en la parte inferior de la página.
+1. Select marca la casilla de verificación que está junto a la plantilla que desea editar. Aparece una barra en la parte inferior de la página.
 1. En la barra, haga clic en **Editar**.
 1. Actualice la plantilla según sea necesario.
 1. Haga clic en **Guardar**.
@@ -79,12 +79,12 @@ Puede editar las plantillas que ha creado. Los administradores del sistema puede
 
 ## Compartir una plantilla
 
-De forma predeterminada, una plantilla solo es visible para usted, el creador. Puede compartirlo con usuarios específicos o con todos los miembros de su organización para que puedan verlo y utilizarlo cuando soliciten una aprobación.
+De forma predeterminada, una plantilla solo es visible para usted, el creador. Puede compartirlo con usuarios específicos o con todos los miembros de su organización para que puedan verlo, editarlo y utilizarlo cuando soliciten una aprobación.
 
 Para compartir una plantilla:
 
 1. En el panel izquierdo, haga clic en **Revisar y aprobar** > **Plantillas de aprobación**.
-1. Seleccione la casilla de verificación situada junto a la plantilla que desee compartir. Aparece una barra en la parte inferior de la página.
+1. Select marca la casilla que está junto a la plantilla que desea compartir. Aparece una barra en la parte inferior de la página.
 1. En la barra, haga clic en **Compartir**. Se abre el cuadro de diálogo **Compartir plantilla de aprobación**.
 1. Haga clic en la lista desplegable de uso compartido y, a continuación, seleccione una de las siguientes opciones:
 
@@ -95,7 +95,7 @@ Para compartir una plantilla:
    </tr>
    <tr>
    <td><strong>Solo pueden acceder las personas invitadas</strong></td>
-   <td>Solo usted y los usuarios que agregue pueden ver y utilizar la plantilla. Esta es la opción predeterminada para las plantillas nuevas.</td>
+   <td>Solo usted y los usuarios que agregue pueden ver, editar y utilizar la plantilla. Esta es la opción predeterminada para las plantillas nuevas.</td>
    </tr>
    </table>
 
@@ -111,7 +111,7 @@ Puede eliminar una plantilla que haya creado. Los administradores del sistema pu
 Para eliminar una o varias plantillas:
 
 1. En el panel izquierdo, haga clic en **Revisar y aprobar** > **Plantillas de aprobación**.
-1. Seleccione la casilla de verificación situada junto a una o varias plantillas.
+1. Select marca la casilla de verificación que hay junto a una o varias plantillas.
 1. En la barra situada en la parte inferior de la página, haga clic en **Eliminar** y confirme la eliminación.
 
 >[!WARNING]
