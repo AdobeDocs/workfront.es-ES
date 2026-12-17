@@ -12,9 +12,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '377'
 ht-degree: 0%
 ---
 
@@ -27,6 +27,23 @@ ht-degree: 0%
 Este artículo describe las características que se están lanzando para el espacio de ideación de Workfront Planning durante el período **Beta del espacio de ideación**. El espacio Abrir Beta para ideación está programado para ejecutarse entre el 12 de noviembre de 2026 y el 1 de febrero de 2027.
 
 Para las versiones de Adobe Workfront Planning, consulte [Actividad de la versión de Adobe Workfront Planning: índice de artículo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Página de inicio del espacio de ideación rediseñada
+
+>[!NOTE]
+>
+>Disponible para entornos de vista previa y producción para clientes de Ideation Space beta: 16 de diciembre de 2026
+
+La página de inicio del espacio de ideación tiene un nuevo diseño. Se incluyen las siguientes actualizaciones:
+
+* Se reproduce un vídeo con una breve demostración de cómo utilizar el espacio de ideación al crear un lienzo.
+* Ahora aparece el mosaico &quot;Crear nuevo lienzo&quot; a la izquierda de Lienzos recientes, que sustituye al botón centrado &quot;Iniciar un nuevo lienzo&quot;.
+* El título y la descripción de la página ahora están alineados a la izquierda.
+* La lista All canvases también muestra un recuento de elementos y añade una opción de filtro. Tiene nuevas columnas Conectado y Compartido con, para que pueda ver qué lienzos están vinculados a registros y con quién se comparten.
+* La columna Tamaño se ha eliminado de la lista Todos los lienzos.
+
+Para obtener más información, consulte [Crear informes en el espacio de ideación](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).
+
 
 ## Nueva área de inicio para el espacio de ideación en Adobe Workfront Planning
 

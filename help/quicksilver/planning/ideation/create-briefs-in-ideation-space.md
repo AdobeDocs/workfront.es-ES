@@ -18,9 +18,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '2386'
+source-wordcount: '2414'
 ht-degree: 2%
 ---
 
@@ -179,7 +179,7 @@ Puede crear informes para crear o editar registros de Planning o para crear arch
 
    * Vaya al **Menú principal** ![Menú principal](assets/main-menu-lines.png) > haga clic en **Espacio de ideas**
 
-     Se abre el área **Página principal del espacio de ideas**.
+     Se abre el área principal **Espacio de ideas**.
 
      ![Espacio de ideación en el menú principal](assets/ideation-space-area-icon-in-main-menu.png)
 
@@ -208,10 +208,10 @@ Puede crear informes para crear o editar registros de Planning o para crear arch
      >* Al iniciarlo desde el menú principal de Workfront, la información breve contiene campos e información de los archivos que se cargan en el lienzo.
 
 1. Lea el contrato de versión beta y haga clic en **Aceptar**. Debe firmar el acuerdo para utilizar el espacio de ideación.
-1. (Condicional) Si ha accedido al espacio de ideación desde el **Menú principal** y ha abierto el área de la **Página principal del espacio de ideación**, siga uno de estos procedimientos para abrir un lienzo de ideación:
+1. (Condicional) Si ha accedido al espacio de ideación desde el **Menú principal**, realice una de las siguientes acciones para abrir un lienzo de ideación:
 
-   * Haga clic en un lienzo abierto recientemente en la parte superior de la página para abrirlo
-   * Haga clic en **Iniciar un lienzo nuevo** para abrir un lienzo nuevo y comenzar a crear un informe de ideación
+   * Haga clic en un lienzo abierto recientemente.
+   * Haga clic en **Crear nuevo lienzo** para abrir un lienzo nuevo y comenzar a crear un informe de ideación.
 
      El lienzo del espacio de ideación se abre y la nueva ideación se titula automáticamente después del siguiente formato:
 
@@ -228,10 +228,14 @@ Puede crear informes para crear o editar registros de Planning o para crear arch
 
 1. (Opcional) En el área **Todos los lienzos**, realice una de las siguientes acciones:
 
+   * Haga clic en el icono **Filtro** ![Icono de filtro](assets/filter-icon.png) para aplicar un filtro a la lista de lienzos. Puede filtrar por los siguientes criterios:
+
+     * Tipos de registro conectados a un lienzo de espacio de ideación
+     * Fecha de la última modificación o creación para la última vez que se modificó o creó el lienzo.
    * Haga clic en **Actualizar** ![Actualizar icono](assets/refresh-icon.png) para renovar la lista de todos los lienzos disponibles.
    * Haga clic en el **icono de tarjeta** ![icono de tarjeta](assets/card-icon.png) para mostrar los lienzos disponibles como tarjetas.
    * Haga clic en el **icono de lista** ![icono de lista](assets/list-icon.png) para mostrar los lienzos disponibles en una vista de lista.
-1. (Opcional) Desde un lienzo abierto, haga clic en el icono **Inicio** ![Icono de inicio del espacio de ideación](assets/ideation-space-home-icon.png) en el área superior izquierda de la pantalla para regresar al área **Inicio del espacio de ideación**.
+1. (Opcional) Desde un lienzo abierto, haga clic en el icono **Inicio** ![Icono de inicio del espacio de ideación](assets/ideation-space-home-icon.png) en el área superior izquierda de la pantalla para regresar al área principal de **Espacio de ideación**.
 
    >[!TIP]
    >
@@ -248,9 +252,9 @@ Puede crear informes para crear o editar registros de Planning o para crear arch
 
    * **Comandos**: Use un comando de la lista para solicitar contenido a Coworker.
    * **Adjuntar archivo**: adjunte un archivo al cuadro de mensaje para agregarlo o su información al lienzo de ideación. Debe pedir a su compañero que cree tarjetas basadas en el archivo para posteriormente enviar las tarjetas al informe.
-   * **Hacer referencia a un objeto**: seleccione un objeto de la lista para hacer referencia a él en su ideación. El objeto debe existir en Workfront.
+   * **Hacer referencia a un objeto**: Select usa un objeto de la lista para hacer referencia a él en su ideación. El objeto debe existir en Workfront.
 
-1. Haga clic en Entrar.
+1. Pulse Intro.
 
 1. Responda a las preguntas del compañero para continuar con la idea y luego haga clic en **Enviar**
 
@@ -322,7 +326,7 @@ Puede crear informes para crear o editar registros de Planning o para crear arch
 1. (Opcional) Haga clic en el menú **Más** ![Más menú](assets/more-menu.png) en la tarjeta de registro conectada y haga clic en **Ver en Workfront**.
 
    La página de detalles del registro se abre en otra ficha del explorador de Workfront Planning.
-1. (Opcional) Seleccione el marco de ideación o una tarjeta, haga clic en el icono **Eliminar** y, a continuación, haga clic en **Eliminar** para confirmar. La tarjeta se eliminará del lienzo del espacio de ideación.
+1. (Opcional) Select el marco de ideación o una tarjeta, haga clic en el icono **Eliminar** y, a continuación, haga clic en **Eliminar** para confirmar. La tarjeta se eliminará del lienzo del espacio de ideación.
 
    Al eliminar las tarjetas correspondientes a un documento almacenado o a un registro, los elementos se quitan del lienzo, pero permanecen en sus aplicaciones respectivas.
 
