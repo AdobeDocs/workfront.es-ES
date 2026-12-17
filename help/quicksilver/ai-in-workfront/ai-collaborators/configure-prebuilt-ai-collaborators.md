@@ -6,9 +6,9 @@ description: Como administrador de Adobe Workfront, puede configurar los colabor
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 5%
 ---
 # Configuración de colaboradores de IA pregenerados
@@ -70,7 +70,7 @@ Para ver los pasos completos, consulte [Configurar un agente de trabajo en el en
 
 <div class="preview">
 
-Activa un colaborador de IA creado previamente desde la página **Agregar colaborador**. En **Colaboradores nativos de Adobe**, haga clic en el colaborador que desee configurar, como **Revisor de solicitudes** o **CX Coworker**. Algunos colaboradores creados previamente se enumeran en **Listo para usar**, donde se activan mediante un conmutador.
+Activa un colaborador de IA creado previamente desde la página **Agregar colaborador**. En **Colaboradores nativos de Adobe**, haga clic en el colaborador que desee configurar, como **Revisor de solicitudes** o **CX Enterprise Coworker**. Algunos colaboradores creados previamente se enumeran en **Listo para usar**, donde se activan mediante un conmutador.
 
 Para ver los pasos de las áreas Detalles y Déclencheur, consulte [Configuración de un colaborador en el entorno de vista previa](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -82,13 +82,13 @@ Una vez configurado el Collaborator, los usuarios podrán asignarlo a tareas o p
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Un agente de CX Enterprise Coworker con tecnología de Adobe Agent Orchestrator.
+Utiliza Adobe CX Enterprise Coworker para satisfacer las solicitudes de trabajo.
 
 Para obtener más información, consulte [Información general sobre CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Revisor de solicitudes {#request-reviewer}
 
-El revisor de solicitudes comprueba los detalles, los formularios personalizados y los archivos adjuntos de las solicitudes en busca de información que falte, que no sea clara o incoherente. Publica comentarios o realiza cambios con la aprobación del usuario.
+El revisor de solicitudes comprueba los detalles, los formularios personalizados y los archivos adjuntos de las solicitudes en busca de información que falte o sea incoherente. Publica comentarios o realiza cambios con la aprobación del usuario.
 
 Para obtener más información, consulte [Revisor de solicitudes](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
@@ -113,7 +113,7 @@ Los siguientes colaboradores de IA están listos para usar. En la página **Agre
 
 ### Generador de resumen de contexto {#context-summarizer}
 
-El resumen de contexto resume una campaña y publica el resumen como una actualización de sus proyectos conectados. Mantiene información breve fluyendo río abajo para que el contexto no se disperse. Ayuda a los administradores de campaña y de proyecto a mantener al equipo de proyecto actualizado sin tener que escribir informes.
+El resumen de contexto resume los cambios realizados en un registro de Workfront Planning y publica el resumen en los proyectos conectados de ese registro. Mantiene información breve fluyendo río abajo para que el contexto no se disperse. Ayuda a los jefes de registro y a los jefes de proyecto a mantener actualizado el equipo de proyecto sin necesidad de escribir informes.
 
 Requisitos: Un proyecto de Workfront y un proyecto de Workfront Planning deben estar conectados a un registro de Planning. El generador de resumen de contexto debe activarse para ejecutarse.
 
@@ -121,7 +121,7 @@ Para obtener más información, consulte [Resumen de contexto](/help/quicksilver
 
 ### Especialista en producción {#production-specialist}
 
-El especialista en producción produce imágenes en todos los tamaños que necesite, por lo que los diseñadores no tienen que cambiar su tamaño manualmente. Crea versiones redimensionadas en los tamaños que enumera la tarea.
+El especialista en producción produce imágenes en todos los tamaños que necesite, por lo que los diseñadores no tienen que cambiar su tamaño manualmente. Redimensiona las imágenes cargadas según las especificaciones de la descripción de la tarea.
 
 Requisito: los usuarios deben asignar el especialista en producción a una tarea o un problema.
 
@@ -129,7 +129,7 @@ Para obtener más información, consulte [Especialista en producción](/help/qui
 
 ### Comparador de versiones {#version-comparer}
 
-El comparador de versiones compara dos versiones de un documento para que los equipos de proyecto puedan mover el contenido más rápido en lugar de ver las diferencias a mano. Comenta con un breve resumen de lo que ha cambiado.
+El comparador de versiones compara dos versiones de un documento para que los equipos de proyecto puedan mover el contenido más rápido en lugar de ver las diferencias a mano. Compara la última versión del documento con la versión anterior y los comentarios con un resumen de los cambios.
 
 Requisito: el documento debe tener más de una versión.
 
@@ -137,7 +137,7 @@ Para obtener más información, consulte [Comparador de versiones](/help/quicksi
 
 ### Administrador de metadatos {#metadata-manager}
 
-El administrador de metadatos ayuda a los equipos de marketing a encontrar, etiquetar y etiquetar documentos mientras el trabajo está en curso en lugar de más adelante en el proceso. Sugiere metadatos de imagen en los que se pueden buscar y pregunta antes de aplicarlos.
+El administrador de metadatos ayuda a los equipos de marketing a encontrar, etiquetar y etiquetar documentos mientras el trabajo está en curso en lugar de más adelante en el proceso. Sugiere metadatos de imagen en los que se pueden buscar y luego los aplica después de la aprobación del usuario.
 
 Requisito: el administrador de metadatos está disponible al cargar un documento. Los usuarios deben almacenarlo en déclencheur desde la barra de herramientas.
 

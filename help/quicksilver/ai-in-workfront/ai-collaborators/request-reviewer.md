@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Revisor de solicitudes
-description: Obtenga información sobre cómo el revisor de solicitudes, un colaborador de IA creado previamente, comprueba las solicitudes para detectar información que falte, que no sea clara o incoherente.
+description: Descubra cómo el Revisor de solicitudes, un colaborador de IA creado previamente, comprueba las solicitudes para detectar información incoherente o que falte.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 5%
 ---
 # Revisor de solicitudes
 
 <div class="preview">La información de esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
-El revisor de solicitudes es un colaborador de IA creado previamente que comprueba los detalles, los formularios personalizados y los archivos adjuntos de las solicitudes en busca de información que falte, que no sea clara o incoherente. Publica comentarios o realiza cambios con la aprobación del usuario.
+El revisor de solicitudes es un colaborador de IA creado previamente que comprueba los detalles, los formularios personalizados y los archivos adjuntos de las solicitudes en busca de información que falte o sea incoherente. Publica comentarios o realiza cambios con la aprobación del usuario.
 
 Para obtener más información sobre los colaboradores de IA pregenerados, consulte [Configuración de colaboradores de IA pregenerados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
@@ -57,7 +57,7 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 1. En el panel de navegación izquierdo, haga clic en **Colaboradores de IA**.
 1. Haga clic en **Nuevo colaborador** en la esquina superior derecha de la pantalla.
-1. En la página **Agregar colaborador**, en **Colaboradores nativos de Adobe**, haga clic en **Revisor de solicitudes**.
+1. En la página **Agregar colaborador**, en **Colaboradores nativos de Adobe**, haga clic en **Solicitar revisor**.
 1. En el campo **Nombre de colaborador de IA**, escriba un nombre para el colaborador. Este es el nombre que aparece en la lista de usuarios asignados disponibles en una tarea.
 1. En el campo **Descripción del colaborador de IA**, escriba una descripción del propósito del colaborador o de las acciones que realiza.
 1. En el campo **Nivel de acceso**, seleccione un nivel de acceso para este colaborador. Este nivel de acceso controla lo que puede hacer el colaborador, del mismo modo que un nivel de acceso controla lo que un usuario puede hacer.
