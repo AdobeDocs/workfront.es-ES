@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Generador de resumen de contexto
-description: Obtenga información sobre cómo el generador de resumen de contexto, un colaborador de IA creado previamente, resume un registro de Workfront Planning y publica el resumen como una actualización de sus objetos de Workfront conectados.
+description: Obtenga información sobre cómo Context Summarizer, un colaborador de IA creado previamente, resume los cambios en un registro de Workfront Planning y publica el resumen en los proyectos conectados de ese registro.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 16%
 ---
 # Generador de resumen de contexto
 
 <div class="preview">La información de esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
-El generador de resumen de contexto es un colaborador de IA creado previamente que resume un registro de Workfront Planning y publica el resumen como una actualización de sus objetos de Workfront conectados. Cada vez que resume el registro de Planning, el objeto conectado recibe una actualización sobre los cambios. Esto mantiene una breve información que fluye hacia abajo para que el contexto no se pierda entre Workfront Planning y Workfront.
+El generador de resumen de contexto es un colaborador de IA creado previamente que resume los cambios realizados en un registro de Workfront Planning y publica el resumen en los proyectos conectados de ese registro. Cada vez que resume el registro de Planning, el objeto conectado recibe una actualización sobre los cambios. Esto mantiene una breve información que fluye hacia abajo para que el contexto no se pierda entre Workfront Planning y Workfront.
 
 Para obtener más información sobre los colaboradores de IA pregenerados, consulte [Configuración de colaboradores de IA pregenerados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Administrador de metadatos
-description: Descubra cómo el administrador de metadatos, un colaborador de IA creado previamente, sugiere metadatos en los que se pueden buscar imágenes y tareas antes de aplicarlo.
+description: Descubra cómo el administrador de metadatos, un colaborador de IA creado previamente, sugiere metadatos de imagen en los que se puede buscar y luego los aplica después de la aprobación del usuario.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 7%
 ---
 # Administrador de metadatos
 
 <div class="preview">La información de esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
-El administrador de metadatos es un colaborador de IA creado previamente que ayuda a los equipos de marketing a encontrar, etiquetar y etiquetar documentos mientras el trabajo está en curso en lugar de más adelante en el proceso. Sugiere metadatos de imagen en los que se pueden buscar y pregunta antes de aplicarlos.
+El administrador de metadatos es un colaborador de IA creado previamente que ayuda a los equipos de marketing a encontrar, etiquetar y etiquetar documentos mientras el trabajo está en curso en lugar de más adelante en el proceso. Sugiere metadatos de imagen en los que se pueden buscar y luego los aplica después de la aprobación del usuario.
 
 Para obtener más información sobre los colaboradores de IA pregenerados, consulte [Configuración de colaboradores de IA pregenerados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
