@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb8e99bec12b161958e9127e28ef208de7a0c2cf
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '552'
 ht-degree: 6%
 ---
 # Instalar Adobe Cloud Drive
@@ -91,7 +91,7 @@ Para asegurarse de que Adobe Cloud Drive puede llegar a los servicios de los que
 
 1. Inicie sesión con su Adobe ID.
 1. En la lista de descargas de **General**, busque **Adobe Cloud Drive**.
-1. Seleccione el instalador para su sistema operativo:
+1. Select instala el instalador para su sistema operativo:
 
    * **macOS:** Adobe Cloud Drive para Mac (ARM64 o Intel)
    * **Windows:** Adobe Cloud Drive para Windows (x64 o ARM64)
@@ -131,6 +131,11 @@ Después de la instalación, Adobe Cloud Drive aparecerá como una unidad montad
 
 * **macOS:** en la barra lateral del Finder en **Ubicaciones**, como **Adobe Cloud Drive**.
 * **Windows:** en el Explorador de archivos bajo **Este equipo**, como **Adobe Cloud Drive**.
+
+>[!NOTE]
+>
+>En Mac, los usuarios deben hacer clic en Habilitar en Finder la primera vez que seleccionan Adobe Cloud Drive en Ubicaciones después de la instalación.
+
 
 Debería ver los proyectos de almacenamiento en la nube de Adobe enumerados como carpetas dentro de la unidad.
 

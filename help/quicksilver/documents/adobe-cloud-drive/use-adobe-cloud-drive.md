@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 973e66b9cc729b72980b3dacef52fc0ee38dc898
 workflow-type: tm+mt
-source-wordcount: '3955'
+source-wordcount: '3968'
 ht-degree: 1%
 ---
 # Usar Adobe Cloud Drive
@@ -190,14 +190,14 @@ Cuando un archivo o carpeta está disponible sin conexión, puede abrirlo y edit
 ### Mantener un archivo o una carpeta en el dispositivo
 
 1. Haga clic con el botón derecho en el archivo o la carpeta en Adobe Cloud Drive.
-1. Seleccione **Mantener siempre en este dispositivo**.
+1. Select **Mantén Siempre En Este Dispositivo**.
 
    El archivo o la carpeta se descarga en la caché local y puede trabajar con él incluso cuando esté sin conexión.
 
 ### Eliminar el acceso sin conexión para liberar espacio
 
 1. Haga clic con el botón secundario en el archivo o carpeta sin conexión.
-1. Seleccione **Espacio Libre**.
+1. Select **Espacio Libre**.
 
    El archivo o la carpeta permanece en el almacenamiento de la nube, pero se elimina de la caché local.
 
@@ -210,7 +210,7 @@ Cuando un archivo o carpeta está disponible sin conexión, puede abrirlo y edit
 Puede copiar un archivo de Adobe Cloud Drive en la unidad local. El original permanece en Adobe Cloud Drive y la copia se convierte en un archivo local independiente.
 
 1. Haga clic con el botón derecho en el archivo en Adobe Cloud Drive.
-1. Seleccione **Copiar** y pegue el archivo en la ubicación de la unidad local donde lo desee.
+1. Select **Copie** y luego pegue el archivo en la ubicación de la unidad local donde lo desee.
 
    El archivo se copia en el destino. El original permanece en Adobe Cloud Drive.
 
@@ -231,7 +231,7 @@ La carga directa envía archivos desde el equipo directamente al almacenamiento 
 ### Cargar archivos
 
 1. Haga clic con el botón secundario en un archivo de Finder (Mac) o Explorador de archivos (Windows).
-1. Seleccione **Cargar a la nube**.
+1. Select **Cargar a la nube**.
 1. En el selector de destino, seleccione una ubicación dentro de uno de los proyectos de Adobe Cloud Drive y, a continuación, haga clic en **Cargar aquí**.
 1. Monitorice el progreso en la sección **Carga directa** de la ventana Actividad de sincronización.
 
@@ -246,7 +246,7 @@ La carga directa envía archivos desde el equipo directamente al almacenamiento 
 * Si sale de Adobe Cloud Drive durante una carga, las cargas en curso se marcan como canceladas. Las cargas en cola se reanudan automáticamente al reiniciar la aplicación.
 * Los archivos ocultos, los vínculos simbólicos y los alias no son compatibles.
 * Adobe Cloud Drive controla cuántas cargas se ejecutan al mismo tiempo. Las cargas restantes permanecen en cola hasta que haya una ranura disponible.
-* Se muestra un recuento activo de las cargas, incluidas las cargas fallidas, por ejemplo &quot;Carga de 3 archivos&quot;. Cuando todas las cargas se completan correctamente, el recuento cambia a un resumen como &quot;3 archivos cargados&quot;. Seleccione **Descartar** para eliminarlo.
+* Se muestra un recuento activo de las cargas, incluidas las cargas fallidas, por ejemplo &quot;Carga de 3 archivos&quot;. Cuando todas las cargas se completan correctamente, el recuento cambia a un resumen como &quot;3 archivos cargados&quot;. Select **Descartar** para eliminarlo.
 
 <!-- Courtney check me: "Pausing sync cancels uploads in progress" and the quit behavior are from the PDF. Confirm with dev that both are intended. -->
 
@@ -281,7 +281,7 @@ Puede pausar Adobe Cloud Drive cuando no desee que cargue o descargue archivos, 
 
 1. Haga clic en el icono de Adobe Cloud Drive en la bandeja del sistema (Windows) o en la barra de menús (Mac).
 1. Haga clic en el icono **Menú** (≡) en la esquina superior derecha de la ventana Adobe Cloud Drive.
-1. Seleccionar **Pausar sincronización**.
+1. Select **Pausar sincronización**.
 
    >[!TIP]
    >
@@ -310,27 +310,34 @@ Puede usar el Historial de versiones en Adobe Cloud Drive para examinar las vers
 ### Ver historial de versiones
 
 1. Navegue hasta la carpeta Adobe Cloud Drive en el Finder o el Explorador de archivos.
-1. Seleccione un archivo compatible.
+1. Select es un archivo compatible.
 1. Haga clic con el botón derecho en el archivo y seleccione **Historial de versiones**.
-1. Seleccione una versión para ver los detalles y las miniaturas disponibles.
+1. Select muestra una versión para ver los detalles y las miniaturas disponibles.
 
-   Si el archivo no tiene versiones anteriores, se muestra **No hay versiones anteriores**. Es posible que las miniaturas no estén disponibles para cada archivo o versión.
+>[!TIP]
+>
+>Haga clic en el botón Actualizar ![Icono de botón Actualizar](assets/refresh-icon.png) en la parte superior del panel Historial de versiones para ver las actualizaciones más recientes.
+
 
 ### Editar información de versión
 
 1. Abra el Historial de versiones del archivo.
-1. Seleccione la versión que desee actualizar.
+1. Select tiene la versión que desea actualizar.
 1. Abra el menú de opciones de la versión y seleccione **Editar información de versión**.
 1. Escriba un **nombre de versión** o **descripción**.
 1. Seleccione **Guardar**.
 
-   La información actualizada se guarda y aparece cuando se vuelve a abrir el Historial de versiones.
+>[!TIP]
+>
+>Haga clic en el icono de marcador ![icono de marcador](assets/bookmark-icon.png) para marcar una versión. El nombre de archivo se usa como nombre de versión, que se puede cambiar más adelante mediante **Editar información de versión**.
+
+
 
 ### Revertir a una versión anterior
 
 1. Abra el Historial de versiones del archivo.
-1. Seleccione la versión que desea restaurar.
-1. Seleccione **Revertir a esta versión**, si está disponible.
+1. Select es la versión que desea restaurar.
+1. Select **Revertir a esta versión**, si está disponible.
 1. Espere a que se complete la sincronización.
 1. Vuelva a abrir el archivo para comprobar que el contenido de la versión seleccionada está actualizado.
 
@@ -342,8 +349,8 @@ Puede usar Administrar almacenamiento local en Adobe Cloud Drive para supervisar
 
 ### Ver uso del almacenamiento local
 
-1. Seleccione el icono Adobe Cloud Drive y abra su menú de opciones.
-1. Seleccione **Administrar almacenamiento local**.
+1. Select utiliza el icono Adobe Cloud Drive y abre su menú de opciones.
+1. Select **Administrar almacenamiento local**.
 1. Revise el uso actual del almacenamiento y la lista de archivos marcados como **Siempre en este dispositivo**.
 1. Ordene la lista de archivos por **Nombre** o **Tamaño** para encontrar archivos específicos.
 
@@ -351,7 +358,7 @@ Puede usar Administrar almacenamiento local en Adobe Cloud Drive para supervisar
 
 1. Abra **Administrar almacenamiento local** desde el menú de opciones de Adobe Cloud Drive.
 1. Introduzca el límite de almacenamiento deseado.
-1. Seleccione **Guardar** para aplicar el cambio.
+1. Select **Guardar** para aplicar el cambio.
 
 >[!NOTE]
 >
@@ -363,10 +370,10 @@ La actividad de sincronización muestra la actividad reciente entre la carpeta A
 
 ### Ver actividad de sincronización
 
-1. Seleccione el icono Adobe Cloud Drive en la barra de menús (Mac) o en la bandeja del sistema (Windows).
+1. Select el icono de Adobe Cloud Drive en la barra de menús (Mac) o en la bandeja del sistema (Windows).
 1. Expanda la sección de actividad de sincronización mediante la flecha situada junto al resumen de estado.
 1. Revise los elementos enumerados y sus indicadores de estado. Pase el ratón sobre un indicador de estado para ver el progreso de la transferencia, la operación completada o un mensaje de error.
-1. Seleccione el menú más acciones situado junto a un elemento para ver las acciones disponibles para dicho elemento.
+1. Select muestra el menú más acciones junto a un elemento para ver las acciones disponibles para ese elemento.
 
 ### Cosas que hay que saber sobre Sync Activity
 
@@ -398,7 +405,7 @@ Los elementos eliminados no se pueden mostrar localmente ni abrir en Workfront d
 | Mostrar en el buscador / Mostrar en el explorador | Busque un elemento no eliminado en la carpeta Adobe Cloud Drive. |
 | Abrir en Workfront | Abre un artículo completado que cumpla los requisitos en Workfront en tu navegador. Esta acción no está disponible para entradas de sincronización normal activas, con errores o eliminadas. |
 | Borrar | Disponible cuando no hay elementos de sincronización normales activos. Borra las entradas finalizadas, incluidas las entradas con errores, de la vista de actividad. Borrar el historial no elimina los archivos locales ni el contenido de la nube y no resuelve un error de sincronización. |
-| Descartar | Después de borrar un lote completado, es posible que se muestre un resumen de elementos sincronizados. Seleccione el botón Cerrar para cerrar el resumen. |
+| Descartar | Después de borrar un lote completado, es posible que se muestre un resumen de elementos sincronizados. Select pulsa el botón Cerrar para cerrar el resumen. |
 
 >[!NOTE]
 >
@@ -411,21 +418,21 @@ Abrir en Workfront le lleva desde un elemento de Adobe Cloud Drive a su ubicaci�
 ### Abrir un elemento desde Finder o el Explorador de archivos
 
 1. Abra la carpeta Adobe Cloud Drive en Finder (Mac) o el Explorador de archivos (Windows).
-1. Seleccione un solo archivo o carpeta asociado a un elemento de Workfront.
+1. Select contiene un solo archivo o carpeta asociado a un elemento de Workfront.
 1. Haga clic con el botón derecho en el elemento y seleccione **Abrir en Workfront**.
 
    El explorador abre la ubicación de Workfront correspondiente. Si se le solicita, inicie sesión con una cuenta que tenga acceso a ese elemento.
 
 ### Abrir un elemento desde Actividad de sincronización
 
-1. Seleccione el icono Adobe Cloud Drive en la barra de menús (Mac) o en la bandeja del sistema (Windows).
+1. Select el icono de Adobe Cloud Drive en la barra de menús (Mac) o en la bandeja del sistema (Windows).
 1. Expanda la sección de actividad de sincronización.
 1. Para un elemento elegible completado y no eliminado, abre el menú de más acciones y selecciona **Abrir en Workfront**.
 1. Para un archivo cargado mediante carga directa, use la misma acción en la entrada completada en la sección **Carga directa**.
 
 ### Cosas que hay que saber sobre Open en Workfront
 
-* Seleccionar solo un elemento a la vez. No se admite la apertura de varios elementos seleccionados en Workfront.
+* Select solo muestra un elemento a la vez. No se admite la apertura de varios elementos seleccionados en Workfront.
 * En el Explorador de archivos, el comando está oculto para los elementos que no están en la carpeta de Adobe Cloud Drive y para la propia raíz de la unidad. Se desactiva cuando se seleccionan varios elementos.
 * Un elemento debe tener una ubicación de Workfront correspondiente. Es posible que algunas carpetas u otros elementos no tengan una asignación de Workfront, aunque estén visibles en Adobe Cloud Drive.
 * Es posible que un nuevo elemento local que no haya terminado de cargarse aún no tenga un vínculo de Workfront. Espere a que se complete la carga antes de intentarlo de nuevo.
@@ -439,8 +446,8 @@ Abrir en Workfront le lleva desde un elemento de Adobe Cloud Drive a su ubicaci�
 
 | Elemento o estado | Comportamiento de Abrir en Workfront | Qué hacer |
 | --- | --- | --- |
-| Un solo artículo apto en Adobe Cloud Drive | Abre la ubicación de Workfront correspondiente. | Seleccione **Abrir en Workfront**. |
-| Varios elementos seleccionados | No se admite la apertura de varios elementos. El Explorador de archivos desactiva el comando. | Seleccione un solo elemento. |
+| Un solo artículo apto en Adobe Cloud Drive | Abre la ubicación de Workfront correspondiente. | Select **Abrir en Workfront**. |
+| Varios elementos seleccionados | No se admite la apertura de varios elementos. El Explorador de archivos desactiva el comando. | Select un solo elemento. |
 | El nuevo elemento se sigue cargando | Es posible que el vínculo de Workfront aún no esté disponible. | Espere a que se complete la carga e inténtelo de nuevo. |
 | Entrada de sincronización normal finalizada | Disponible cuando el artículo cumple los requisitos y no se ha eliminado. | Utilice el menú de más acciones de la entrada. |
 | Entrada de carga directa completada | Disponible una vez finalizada la carga. | Utilice el menú de más acciones de la entrada. |
