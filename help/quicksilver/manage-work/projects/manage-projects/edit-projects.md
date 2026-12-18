@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
-ht-degree: 86%
+source-wordcount: '8290'
+ht-degree: 87%
 ---
 # Editar proyectos
 
@@ -205,7 +205,7 @@ Para obtener información sobre cómo crear un proyecto a partir de una plantill
 
    O
 
-   En una lista de proyectos, selecciona uno o varios y luego haz clic en el icono **Editar** ![Editar icono](assets/edit-icon.png) que se encuentra en la parte superior de la lista.
+   En una lista de proyectos, selecciona uno o varios y luego haz clic en **Editar** ![Editar icono](assets/edit-icon.png).
 
    Para obtener más información sobre la edición masiva de proyectos, consulte la sección [Editar proyectos de forma masiva](#edit-projects-in-bulk) en este artículo.
 

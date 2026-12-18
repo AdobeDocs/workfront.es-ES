@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 5%
 ---
 <!--add also Group and Company when they are available-->
@@ -346,7 +346,7 @@ Tenga en cuenta lo siguiente cuando vea los registros de Workfront Planning desd
 Se abre el cuadro de vista previa de detalles del registro de Workfront Planning.
 1. Revise o edite la información sobre el registro o haga clic en el icono **Abrir en una ficha nueva** ![Abrir registro en una ficha nueva](assets/open-details-in-a-new-tab-icon.png) para abrir la página de detalles del registro.
 
-1. (Opcional) En el formulario personalizado de Workfront, haga clic en el icono **Quitar** ![Quitar icono](assets/remove-icon.png) de un registro para quitarlo del campo de conexión de Planning y desconectarlo del objeto de Workfront.
+1. (Opcional) En el formulario personalizado de Workfront, haga clic en el icono **Quitar** ![Quitar icono](assets/remove-icon.png) situado junto al nombre del registro para quitarlo del campo de conexión de Planning y desconectarlo del objeto de Workfront.
 El objeto Workfront se desconecta del registro de Planning y cualquier información de búsqueda de Workfront se quita del registro.
 
 1. Haga clic en **Guardar cambios** para guardar el formulario personalizado y cualquier otro cambio que haya realizado en el objeto de Workfront.
