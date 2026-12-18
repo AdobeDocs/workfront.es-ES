@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 97%
 ---
 # Glosario de terminología de [!DNL Adobe Workfront]
@@ -412,7 +412,7 @@ La siguiente tabla es una lista de los términos más utilizados en Adobe Workfr
        </tr> 
        <tr> 
         <td>[!UICONTROL Bud. Hours]</td> 
-        <td> <p>Informe de [!UICONTROL Budgeted Hour]</p><p>El objeto [!UICONTROL Budgeted Hour] del informe de Hora presupuestada hace referencia a información relacionada con una herramienta de administración de recursos obsoleta. Solo el campo "[!UICONTROL . Hours]" en este informe hace referencia a las horas presupuestadas en el área de [!UICONTROL Resource Planner] o [!UICONTROL Resource Budgeting] del [!UICONTROL Business Case] del proyecto. </p> <p>Para obtener más información acerca de cómo crear un informe, consulte el artículo <a href="../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md" class="MCXref xref">Crear un informe personalizado</a>.</p> </td> 
+        <td> <p>Informe de [!UICONTROL Budgeted Hour]</p><p>El objeto [!UICONTROL Budgeted Hour] del informe de Hora presupuestada hace referencia a información relacionada con una herramienta de administración de recursos obsoleta. Solo el campo "[!UICONTROL. Hours]" en este informe hace referencia a las horas presupuestadas en el área de [!UICONTROL Resource Planner] o [!UICONTROL Resource Budgeting] del [!UICONTROL Business Case] del proyecto. </p> <p>Para obtener más información acerca de cómo crear un informe, consulte el artículo <a href="../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md" class="MCXref xref">Crear un informe personalizado</a>.</p> </td> 
        </tr> 
        <tr> 
         <td>[!UICONTROL Resource Planner Budgeted Hours] </td> 
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>Al convertir un problema en una tarea o un proyecto, el usuario designado como [!UICONTROL Primary Contact] del problema se convierte en el [!UICONTROL Converted Issue Originator] del proyecto o tarea. Si el [!UICONTROL Primary Contact] del problema se actualiza después de convertirlo, el [!UICONTROL Converted Issue Originator] se conservará como el [!UICONTROL Primary Contact] del problema en el momento en el que se produjo la conversión. Consulte también “[!UICONTROL Converted Issue Originator]” en este artículo.</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL Carpeta principal]</p>
+</td>
+<td>
+<p>La carpeta de documentos principal asociada con una tarea o un proyecto de problema que almacena documentos de almacenamiento en la nube de Adobe.</p>
+<p>Los registros de auditoría registran cualquier cambio en una carpeta principal.</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL Priority]</td> 
    <td>Un valor que se puede asignar a una tarea, problema o proyecto para designar la importancia que tiene. </td> 

@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
+source-wordcount: '1661'
 ht-degree: 6%
 ---
 # Información general de registros de auditoría
@@ -92,10 +92,13 @@ En cada entrada de registro de auditoría se registran los campos siguientes:
 * [Tasa de cambio](#exchange-rate)
 * [Grupo](#group)
 * [Función](#job-role)
+* [Conversión de Portfolio](#portfolio-conversion)
+* [Carpeta principal](#primary-folder)
 * [Prioridad](#priority)
 * [Preferencia del proyecto](#project-preference)
 * [Gravedad](#severity)
 * [Estado](#status)
+* [Actualización de la zona protegida](#sandbox-refresh)
 * [Preferencias de tareas y problemas](#tasks-issues-preferences)
 * [Usuario](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ El sistema genera una entrada de registro de auditoría de funciones de trabajo 
 
 Para obtener más información acerca de cómo configurar los roles, consulte [Crear y administrar los roles](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+### Conversión del portafolio
+
+Registra cuándo se convierte un portafolio para utilizar el almacenamiento empresarial.
+
+Para obtener más información, consulte [Información general sobre el almacenamiento en la nube de Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+
+### Carpeta principal
+
+Registra la creación, el cambio de nombre, la transferencia, la eliminación y el uso compartido de cambios en la carpeta de documentos principal asociada con una tarea o un proyecto de problema que almacena documentos de almacenamiento en la nube de Adobe.
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ El sistema genera una entrada de registro de auditoría de gravedad cuando un us
 * Elimina una gravedad del problema
 
 Para obtener más información acerca de cómo configurar los roles, consulte [Crear o personalizar gravedades de problemas](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+
+### Actualización de la zona protegida
+
+Registra la programación y la cancelación de una actualización de zona protegida. No registra la finalización de la actualización.
 
 ### Estado {#status}
 
