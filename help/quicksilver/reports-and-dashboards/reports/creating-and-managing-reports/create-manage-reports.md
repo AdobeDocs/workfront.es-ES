@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '131'
-ht-degree: 89%
+source-wordcount: '123'
+ht-degree: 88%
 ---
 # Crear y administrar informes
 
@@ -46,7 +46,6 @@ Esta sección contiene los siguientes artículos:
 * [Programar una entrega automática de informes](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
 * [Compartir un informe en Adobe Workfront](../../../reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
 * [Ejecutar y enviar un informe con los derechos de acceso de otro usuario](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-* [Enviar un informe en el entorno de zona protegida de vista previa](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
 * [Referenciar un formulario personalizado en un informe](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
 * [Exportar datos](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
 * [Crear informes de datos financieros con tipos de cambio únicos](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)

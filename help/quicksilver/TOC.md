@@ -3,9 +3,9 @@ user-guide-title: Guía de Workfront
 user-guide-description: Utilice los siguientes documentos, tutoriales y recursos adicionales para aprender a implementar y utilizar Adobe Workfront de forma eficaz en su organización.
 role: User
 feature-set: Workfront
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '14833'
+source-wordcount: '14825'
 ht-degree: 90%
 ---
 # Guía de Workfront {#using}
@@ -1725,7 +1725,6 @@ ht-degree: 90%
       * [Programar una entrega automática de informes](reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
       * [Uso compartido de informes en Adobe Workfront](reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
       * [Ejecutar y enviar un informe con los derechos de acceso de otro usuario](reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-      * [Enviar un informe en el entorno de zona protegida de vista previa](reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
       * [Hacer referencia a un formulario personalizado en un informe](reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
       * [Exportación de datos](reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
       * [Cree informes de datos financieros con tipos de cambio únicos](reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)
@@ -2706,7 +2705,7 @@ ht-degree: 90%
     * [Configure y utilice las aplicaciones OAuth 2 personalizadas de la organización mediante el flujo JWT](wf-api/api/oauth-app-jwt-flow.md)
     * [Configure y utilice las aplicaciones OAuth 2 personalizadas de su organización mediante el flujo PKCE](wf-api/api/oauth-app-pkce-flow.md)
     * [Obsolescencia de la API interna](wf-api/api/deprecation-api-internal.md)
-    * [Novedades de la versión 22 de la API](/help/quicksilver/wf-api/api/new-api-version-22.md)
+    * [Novedades de la versión 22](/help/quicksilver/wf-api/api/new-api-version-22.md) de la API
     * [Novedades de la versión 21 de la API](/help/quicksilver/wf-api/api/new-api-version-21.md)
     * [Novedades de la versión 20 de la API](/help/quicksilver/wf-api/api/new-api-version-20.md)
     * [Novedades de la versión 19 de la API](wf-api/api/new-api-version-19.md)
