@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 5%
 ---
 
@@ -122,7 +122,12 @@ La lógica se admite en los campos de opción, fecha y escritura anticipada.
 | Formularios personalizados | |
 | Prioridad | |
 
-> **Nota:** Al cambiar **Acción**, se borrarán los campos que ya haya configurado y solo se mostrarán los campos de la nueva selección. Elija la acción antes de rellenar el resto de la configuración.
+> **Nota:** Al cambiar la acción entre &quot;Crear una sola tarea&quot; y &quot;Crear un solo problema&quot; se conservan intencionalmente los campos compartidos compatibles (Proyecto principal, Usuario asignado, Prioridad) y solo se borran los campos no válidos para el tipo de objeto de destino. <!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. Compartir el formulario
 

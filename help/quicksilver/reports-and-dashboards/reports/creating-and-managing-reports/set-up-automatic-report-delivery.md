@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3e9220d91f998644cd5b2a7e1ec83cdd903119af
+source-git-commit: 675f08797e28f3006fe11a0dec10e595d325d6b5
 workflow-type: tm+mt
-source-wordcount: '1355'
-ht-degree: 59%
+source-wordcount: '1424'
+ht-degree: 56%
 ---
 # Programar una entrega automática de informes
 
@@ -150,7 +150,7 @@ Para programar un informe para su envío automático:&#x200B;
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Se repite</p> </td> 
-      <td> <p>Seleccione si el informe debe entregarse diariamente, semanalmente o mensualmente.</p> </td> 
+      <td> <p>Select especifica si el informe debe entregarse diariamente, semanalmente o mensualmente.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>Se repite cada</p> </td> 
@@ -191,7 +191,7 @@ Para programar un informe para su envío automático:&#x200B;
 >
 >Los informes programados están sujetos a un límite de tiempo interno cuando se procesan para su envío. En el caso de que el envío de un informe tarde más tiempo que el límite, se le enviará una notificación y el informe dejará de entregarse, independientemente de las entregas programadas restantes. Para continuar enviando el informe, primero intente reducir el tamaño del informe mediante filtros y vistas y, a continuación, cree un nuevo envío programado.
 >
->Si está utilizando una entrega de informes programada para analizar los datos de Workfront a través de una herramienta de BI, le recomendamos que utilice Workfront Data Connect en su lugar. Para obtener más información, consulte [Información general sobre Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md).
+>Si está utilizando una entrega de informes programada para analizar los datos de Workfront a través de una herramienta de BI, le recomendamos que utilice Workfront Data Connect en su lugar. Para obtener más información, consulte [Descripción general de Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md).
 
 ## Eliminación de una entrega de informe programada
 
@@ -209,25 +209,10 @@ Para eliminar una entrega de informe programada:&#x200B;
 
 1. Haga clic en **Eliminar** para confirmar.
 
-<!--
-## Video walk-through
+## Programar un informe para su envío en un entorno de zona protegida
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+Programar informes para su envío en el entorno de zona protegida es idéntico a programar informes en el entorno de producción.
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-<!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-<!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>Puede configurar los envíos de informes programados en un entorno de zona protegida y moverlos a otro entorno con la promoción del entorno. No puede enviar informes para su envío directamente desde un entorno de zona protegida. Para obtener más información, vea [Información general sobre cómo mover objetos entre entornos de Workfront (Promoción de entornos)](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md).

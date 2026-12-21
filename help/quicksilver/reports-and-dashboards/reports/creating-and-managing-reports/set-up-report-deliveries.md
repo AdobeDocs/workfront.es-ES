@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cde4790120ba508fc1745ff720964f00e45082
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '1582'
-ht-degree: 25%
+source-wordcount: '1558'
+ht-degree: 26%
 ---
 # Información general sobre la entrega de informes
 
@@ -45,8 +45,8 @@ Los informes se pueden programar para que se envíen automáticamente a los usua
 
 Para obtener información sobre cómo configurar un informe para su entrega, consulte el artículo [Programar una entrega automática de informes](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
 
-No puede programar informes para su envío ni entregarlos manualmente en el entorno de vista previa de espacio aislado. Para obtener más información sobre la vista previa de espacio aislado, consulte el artículo [Entorno de espacio aislado de vista previa de Adobe Workfront](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).\
-Para obtener más información sobre la entrega de informes en el entorno de vista previa de espacio aislado, consulte el artículo [Enviar un informe en el entorno de vista previa de espacio aislado](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md).
+No puede programar informes para su envío ni entregarlos manualmente en el entorno de vista previa de espacio aislado. Para obtener más información sobre la vista previa de espacio aislado, consulte el artículo [Entorno de espacio aislado de vista previa de Adobe Workfront](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).
+
 
 ## Límites de entrega de informes
 
@@ -58,7 +58,7 @@ Tenga en cuenta lo siguiente al programar informes para su envío:
 
 * Puede programar hasta 10 envíos repetidos de informes para cualquier informe determinado.
 * Puede programar la entrega de un informe solamente si es usted el creador del informe. Si necesita enviar un informe que no ha creado, puede enviarlo de forma manual.
-* <span class="preview">En la vista previa, cada envío de informe programado debe tener una fecha de finalización definida. Si una entrega se estableció anteriormente como Nunca, Workfront establece automáticamente la fecha de finalización en 13 meses a partir de la siguiente fecha en que se envíe el informe.</span>
+* Cada envío programado de informe debe tener una fecha de finalización definida. Si una entrega se estableció anteriormente en Nunca, Workfront establece automáticamente la fecha de finalización en 13 meses desde la siguiente fecha en que se envía el informe.
 
 ## Límites de exportación
 

@@ -1,7 +1,7 @@
 ---
-title: Aptitudes de Workfront en CX Enterprise Coworker
+title: Aptitudes y capacidades de Workfront en CX Enterprise Coworker
 content-type: reference
-description: Obtenga información acerca de las habilidades disponibles para el colaborador en Adobe Workfront.
+description: Obtenga información acerca de las habilidades y capacidades disponibles para el colaborador en Adobe Workfront.
 author: Becky
 feature: Get Started with Workfront
 product_v2:
@@ -10,26 +10,54 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 67d5ab98bdddbf4ed82724c2c0138d70ee3d2793
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 4%
+source-wordcount: '672'
+ht-degree: 3%
 ---
-# Aptitudes de Workfront en CX Enterprise Coworker
+# Aptitudes y capacidades de Workfront en CX Enterprise Coworker
 
 >[!IMPORTANT]
 >
 >El asistente de IA no estará disponible después del 15 de abril de 2027.
 
-Este artículo enumera las aptitudes que están disponibles actualmente para CX Enterprise Coworker en Workfront.
+Este artículo enumera las funciones y habilidades que están disponibles actualmente para CX Enterprise Coworker en Workfront.
+
+## Competencias
+
+Las siguientes son funciones generales de Coworker en Workfront. Para que el Compañero de trabajo proponga un plan paso a paso y le haga una pausa para su aprobación antes de que actúe, active el modo de Plan en el cuadro de entrada de chat.
+
+* **Buscar e informar sobre el trabajo.** Busque y enumere proyectos, tareas, problemas, usuarios y portafolios en un lenguaje sencillo.
+* **Resumir trabajo.** Resumir proyectos, tareas y problemas, incluida la &quot;última semana de este proyecto&quot;.
+* **Crear y administrar trabajo.** Crear, actualizar y eliminar proyectos, tareas y asignaciones, incluidos proyectos creados a partir de plantillas.
+* **Administrar aprobaciones.** Agregar o quitar participantes y etapas, establecer plazos, enviar recordatorios y crear o aplicar plantillas de aprobación.
+<!--
+Pushed to the Jan 7 release. Uncomment at release.
+* **Make approval decisions.** Approve or reject approvals on your behalf.
+* **Manage grouped approvals.** Create and update grouped approvals.
+-->
+* **Trabajar con Workfront Planning.** Consulte y administre registros, tipos de registros y vistas, incluso con Planning Designer.
+* **Usar espacio de ideación (beta).** Haga una lluvia de ideas, elabore informes de campaña y realice investigaciones.
+* **Responder preguntas sobre el producto.** Recupere instrucciones e información de referencia de la documentación de Workfront.
+* **Trabajar en Adobe.** Acceda a otros productos de Adobe desde el panel derecho o acceda a la interfaz de Coworker completa.
+* **Respetar permisos.** Limite las acciones a lo que ya puede hacer en Workfront, con acceso de solo lectura de forma predeterminada.
+
+## Habilidades
 
 Las habilidades cubiertas por estas habilidades están disponibles en Coworker a través de la interfaz conversacional, y no es necesario llamar a estas habilidades directamente. Sin embargo, si desea llamar a las aptitudes directamente, puede hacerlo en el panel Compañero de trabajo escribiendo una barra `/` y el nombre de la aptitud.
 
 Por ejemplo, consulte las indicaciones en el artículo [Usar el servidor MCP de Adobe Workfront](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 
-## Aptitudes de planificación de Workfront
+* [Aptitudes de planificación de Workfront](#workfront-planning-skills)
+* [Aptitudes de Workfront](#workfront-skills)
 
-### Arquitecto de soluciones de Workfront Planning
+### Aptitudes de planificación de Workfront
+
+* [Arquitecto de soluciones de Workfront Planning](#workfront-planning-solution-architect)
+* [Administrar la planificación de Workfront](#manage-workfront-planning)
+* [Aptitudes de espacio de ideación (beta)](#ideation-space-beta-skills)
+
+#### Arquitecto de soluciones de Workfront Planning
 
 Nombre: `wf-planning-solution-architect`
 
@@ -45,7 +73,7 @@ Esta aptitud puede responder preguntas relacionadas con la planificación de Wor
 * Integraciones
 * Límites de productos por nivel de precios
 
-### Administrar la planificación de Workfront
+#### Administrar la planificación de Workfront
 
 Nombre: `manage-workfront-planning`
 
@@ -59,7 +87,7 @@ Esta aptitud consulta y administra objetos de Workfront Planning como:
 * Registros
 * Reglas empresariales
 
-### Aptitudes de espacio de ideación (beta)
+#### Aptitudes de espacio de ideación (beta)
 
 >[!NOTE]
 >
@@ -81,9 +109,12 @@ Su compañero tiene diversas habilidades para trabajar con el espacio de Workfro
 * Indicadores de inicio: obtenga sugerencias para iniciar o expandir su idea.
 * Abrir lienzo: inicie o salte a un lienzo del espacio de ideas (utilizado al comenzar desde un chat normal fuera de la aplicación).
 
-## Aptitudes de Workfront
+### Aptitudes de Workfront
 
-### Administrar objetos de Workfront
+* [Administrar objetos de Workfront](#manage-workfront-objects)
+* [Consulta de datos de Workfront](#query-workfront-data)
+
+#### Administrar objetos de Workfront
 
 Nombre: `manage-workfront-objects`
 
@@ -94,7 +125,7 @@ Esta aptitud crea y actualiza proyectos, tareas, problemas, portafolios y progra
 * Configuración de fechas planificadas
 * Asignar una tarea
 
-### Consulta de datos de Workfront
+#### Consulta de datos de Workfront
 
 Nombre: `query-workfront-data`
 
@@ -105,5 +136,6 @@ Esta aptitud busca, enumera e informa sobre objetos de Workfront. A continuació
 * Problemas
 * Usuarios
 * Portafolios
+
 
 
