@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
 workflow-type: tm+mt
-source-wordcount: '287'
+source-wordcount: '291'
 ht-degree: 0%
 ---
 # Información general sobre CX Enterprise Coworker en Workfront
@@ -29,11 +29,11 @@ Sus compañeros respetan los controles de acceso existentes a nivel de Workfront
 
 Los compañeros de trabajo forman parte del ecosistema de Adobe y no se limitan a Workfront.
 
-Para obtener más información sobre Coworker y sus funcionalidades, consulte [Descripción general de Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/es/docs/coworker/content/chat/overview).
+Para obtener más información sobre Coworker y sus funcionalidades, consulte [Descripción general de Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
 
 Para obtener información sobre cómo usar Coworker en Workfront, consulte [Usar CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
-Para ver las aptitudes disponibles en Colaborador en Workfront, consulte [Aptitudes de Workfront en CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
+Para ver las aptitudes y capacidades disponibles en Colaborador en Workfront, consulte [Aptitudes y capacidades de Workfront en CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Por ejemplo, le pide ayuda para Trabajador en Workfront; consulte las solicitudes del artículo [Usar el servidor MCP de Adobe Workfront](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 
