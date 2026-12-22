@@ -31,7 +31,7 @@ Sus compañeros respetan los controles de acceso existentes a nivel de Workfront
 
 Los compañeros de trabajo forman parte del ecosistema de Adobe y no se limitan a Workfront.
 
-Para obtener más información sobre Coworker y sus funcionalidades, consulte [Descripción general de Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
+Para obtener más información sobre Coworker y sus funcionalidades, consulte [Descripción general de Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/es/docs/coworker/content/chat/overview).
 
 <div class="preview">Puede iniciar Colaborador desde el icono Colaborador que aparece en la parte superior de cualquier página de Workfront o desde el cuadro de mensaje que aparece en la parte superior de la página principal.</div>
 
