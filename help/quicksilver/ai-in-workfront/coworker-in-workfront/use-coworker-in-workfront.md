@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 8%
+source-wordcount: '587'
+ht-degree: 6%
 ---
 # Uso de CX Enterprise Coworker en Workfront
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
 Puede acceder a CX Enterprise Coworker desde Workfront.
 
@@ -62,8 +64,12 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 ## Uso de compañeros de trabajo en Workfront
 
-1. En la parte superior de cualquier página de Workfront, haz clic en el ícono de Compañero de trabajo ![Icono de Compañero de trabajo](assets/coworker-icon.png).
-1. Escriba su pregunta o indicación en el panel situado a la derecha de la pantalla.
+1. Realice una de las siguientes acciones:
+
+   * En la parte superior de cualquier página de Workfront, haz clic en el ícono de Compañero de trabajo ![Icono de Compañero de trabajo](assets/coworker-icon.png).
+   * <span class="preview">En la página de inicio, escriba una pregunta o un aviso en el cuadro **Preguntar al compañero** que se encuentra en la parte superior de la página, o bien haga clic en un aviso sugerido. Para obtener más información, consulte [Preguntar a un compañero de trabajo desde casa](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>
+
+1. (Condicional) Si ha hecho clic en el icono Compañero de trabajo, escriba su pregunta o mensaje en el panel situado a la derecha de la pantalla.
 
 1. Si el Compañero de trabajo no le proporciona la respuesta que necesita, refine el mensaje e inténtelo de nuevo.
 
