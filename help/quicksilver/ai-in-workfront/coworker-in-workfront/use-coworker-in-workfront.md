@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 8%
+source-wordcount: '587'
+ht-degree: 6%
 ---
 # Uso de CX Enterprise Coworker en Workfront
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
 
 Puede acceder a CX Enterprise Coworker desde Workfront.
 
@@ -26,7 +28,7 @@ Al utilizar Compañero de trabajo en Workfront, puede trabajar con información 
 
 Como Coworker forma parte del ecosistema de Adobe CX Enterprise más amplio, puede utilizarlo para trabajar con información y objetos en otros productos de Adobe, ya sea en el carril derecho de Workfront o puede saltar de Workfront a la interfaz de Adobe Coworker.
 
-Para obtener más información sobre el Compañero de trabajo y sus capacidades fuera de Workfront, consulte [Resumen de chat de Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/es/docs/coworker/content/chat/overview).
+Para obtener más información sobre el Compañero de trabajo y sus capacidades fuera de Workfront, consulte [Resumen de chat de Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
 
 
 ## Requisitos de acceso
@@ -62,8 +64,12 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
 
 ## Uso de compañeros de trabajo en Workfront
 
-1. En la parte superior de cualquier página de Workfront, haz clic en el ícono de Compañero de trabajo ![Icono de Compañero de trabajo](assets/coworker-icon.png).
-1. Escriba su pregunta o indicación en el panel situado a la derecha de la pantalla.
+1. Realice una de las siguientes acciones:
+
+   * En la parte superior de cualquier página de Workfront, haz clic en el ícono de Compañero de trabajo ![Icono de Compañero de trabajo](assets/coworker-icon.png).
+   * <span class="preview">En la página de inicio, escriba una pregunta o un aviso en el cuadro **Preguntar al compañero** que se encuentra en la parte superior de la página, o bien haga clic en un aviso sugerido. Para obtener más información, consulte [Preguntar a un compañero de trabajo desde casa](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>
+
+1. (Condicional) Si ha hecho clic en el icono Compañero de trabajo, escriba su pregunta o mensaje en el panel situado a la derecha de la pantalla.
 
 1. Si el Compañero de trabajo no le proporciona la respuesta que necesita, refine el mensaje e inténtelo de nuevo.
 
@@ -79,11 +85,11 @@ Para obtener más información, consulte [Requisitos de acceso en la documentaci
    * **Micrófono**: dicta tu mensaje con la entrada de voz. Select para detener la grabación.
    * **Enviar**: envía el mensaje. Mientras Coworker Chat está respondiendo, esto se convierte en un control Stop que puede utilizar para interrumpir.
 
-   Para obtener detalles sobre estas acciones, consulte [El cuadro de entrada de chat](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) en la documentación de Adobe CX Enterprise Coworker.
+   Para obtener detalles sobre estas acciones, consulte [El cuadro de entrada de chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) en la documentación de Adobe CX Enterprise Coworker.
 
 1. Para ver y administrar los chats anteriores, haz clic en el icono de chats ![Icono de chats](assets/ai-icon.png) en el panel Compañero de trabajo.
 
-   Para obtener más información sobre chats, consulta [Administrar tus chats](https://experienceleague.adobe.com/es/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) en la documentación de Adobe CX Enterprise Coworker.
+   Para obtener más información sobre chats, consulta [Administrar tus chats](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) en la documentación de Adobe CX Enterprise Coworker.
 1. Para expandir el panel Compañero de trabajo, haga clic en el icono Expandir ![Icono Expandir](assets/coworker-expand-icon.png).
 1. Para entrar a la interfaz de Adobe CX Enterprise Coworker, haga clic en el icono de aplicaciones ![Icono de aplicaciones](assets/apps-icon.png) en la esquina superior derecha de la página y seleccione Compañero de trabajo en la lista de aplicaciones disponibles.
 

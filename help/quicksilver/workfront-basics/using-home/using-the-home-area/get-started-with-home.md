@@ -18,10 +18,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
-ht-degree: 76%
+source-wordcount: '1106'
+ht-degree: 69%
 ---
 # Introducción a Inicio
 
@@ -37,6 +37,9 @@ ht-degree: 76%
 >
 >El contenido de este artículo se ha sustituido por el contenido del nuevo artículo Introducción a la página de inicio. La nueva página de inicio ahora se denominará Página de inicio.
 
+
+<div class="preview">La información resaltada en esta página hace referencia a funcionalidades que aún no están disponibles de forma general. Solo está disponible en el entorno de vista previa para todos los clientes.</div>
+
 La experiencia de la nueva página Inicio en Adobe Workfront tiene como objetivo mejorar la experiencia de inicio actual y, al mismo tiempo, proporcionar una forma más flexible de centrarse en el trabajo adecuado.
 
 La nueva página Inicio es una nueva y potente función para administrar su trabajo. Puede personalizar este espacio flexible para resaltar el trabajo que más le importa y optimizar la administración de tareas, problemas, solicitudes y aprobaciones.
@@ -44,6 +47,19 @@ La nueva página Inicio es una nueva y potente función para administrar su trab
 ## Personalizar la nueva página Inicio
 
 La nueva página Inicio está diseñada para ser altamente personalizable, lo que le permite seleccionar los widgets que rastrean el trabajo de más importancia, filtrar el alcance de ese trabajo en función del momento en que vence e incluso añadir un toque de color.
+
+
+<div class="preview">
+
+### Cuadro de mensaje de compañeros {#coworker-prompt-box}
+
+En la parte superior de Inicio, debajo del saludo, un cuadro de mensaje le permite iniciar una conversación con CX Enterprise Coworker sin salir de Inicio. Escriba una pregunta, una idea o una tarea en el cuadro, o haga clic en uno de los mensajes sugeridos, y el Compañero de trabajo se abrirá en el panel lateral para responder al mensaje.
+
+Si este cuadro no está visible, el Compañero de trabajo no está habilitado para su organización.
+
+Para obtener más información, consulte [Usar CX Enterprise Coworker en Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
+
+</div>
 
 ### Widgets
 
@@ -73,7 +89,7 @@ A continuación se muestran los 11 widgets disponibles actualmente para elegir, 
 
 
 * **Solicitudes de equipo**\
-    Muestra todas las solicitudes pendientes de los equipos en los que se encuentra, ordenadas por equipos, así como botones para asignar directamente una solicitud a alguien o para trabajar en ella usted mismo.
+    Muestra todas las solicitudes pendientes de los equipos en los que se encuentra, ordenadas por equipos, así como botones para asignar directamente una solicitud a un usuario o para trabajar en ella usted mismo.
 
 * **Mi aprobación**\
     Muestra todas las aprobaciones pendientes, asignadas, delegadas y enviadas; un botón para delegar aprobaciones y botones para tomar decisiones de aprobación directamente dentro del widget.
